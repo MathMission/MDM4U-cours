@@ -38,4 +38,17 @@ for U in $units; do
   echo "$U : $(ls $OUT | wc -l) PDF, dist/${C}_Unite$n.zip"
 done
 zip -q -FS -r dist/${C}_Cours_complet.zip pdf/unite*
+
+# Volet facultatif : fiches du portfolio numérique (dossier portfolio/), à part du cours
+for f in portfolio/unite*/*.tex; do
+  [ -f "$f" ] || continue
+  U=$(basename $(dirname $f)); OUT=pdf/portfolio/$U; mkdir -p $OUT
+  b=$(basename $f .tex); num=${b%%_*}
+  [ "$num" = 0 ] && job="${C}_Portfolio_Demarrage" || job="${C}_${num}_Portfolio"
+  run "$job" "\input{$f}" $f
+done
+if ls pdf/portfolio/unite*/*.pdf >/dev/null 2>&1; then
+  zip -q -FS -r dist/${C}_Portfolio.zip pdf/portfolio portfolio/gabarits
+  echo "Portfolio : dist/${C}_Portfolio.zip"
+fi
 echo "Cours complet : dist/${C}_Cours_complet.zip"

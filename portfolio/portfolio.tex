@@ -1,0 +1,8 @@
+% Outils communs des fiches « Portfolio numérique » (volet facultatif du cours)
+AtBeginDocument{\hypersetup{hidelinks}}
+\newcommand{\gab}{https://github.com/MathMission/MDM4U-cours/blob/main/portfolio/gabarits/}
+\newcommand{\lien}[2]{\href{#1}{\textcolor{bleu}{\underline{#2}}}}
+\newenvironment{alist}{\begin{itemize}[label=$\square$,leftmargin=22pt,itemsep=3pt]}{\end{itemize}}
+\newtcolorbox{remise}{enhanced,colback=papier,colframe=sarcelle,boxrule=0.8pt,arc=2pt,left=8pt,right=8pt,top=12pt,bottom=6pt,before={\par\vspace{10pt}},
+  overlay={\node[anchor=west,fill=soleil,text=encre,font=\sffamily\bfseries\small,inner sep=3pt,rounded corners=1pt] at ([xshift=10pt]frame.north west) {Remise};}}
+\newcommand{\etape}[1]{\par\vspace{8pt}{\titrefont\large\color{sarcelle}#1}\par\nobreak\vspace{2pt}}
