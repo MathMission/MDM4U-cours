@@ -1,0 +1,85 @@
+\documentclass{mmebernatchez}
+\lecon{4.3}\titrelecon{Les combinaisons}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}De combien de façons un entraîneur de volleyball peut-il choisir six joueurs parmi 12 pour former l'équipe de départ ?
+\rep{16pt}{L'ordre ne compte pas : $_{12}C_6=924$}
+\end{question}
+
+\begin{question}Une équipe de baseball a trois lanceurs partants et deux receveurs. De combien de façons peut-on choisir un lanceur partant et un receveur ?
+\rep{16pt}{$_3C_1\times{}_2C_1=6$}
+\end{question}
+
+\begin{question}Jérémie a trois pantalons, quatre chemises, cinq cravates et deux paires de souliers. De combien de façons peut-il choisir un élément de chaque sorte ?
+\rep{16pt}{$3\times4\times5\times2=120$}
+\end{question}
+
+\begin{question}Une directrice forme un comité de remise des diplômes de deux enseignants et quatre élèves parmi six enseignants et dix élèves qui se sont proposés. Combien de comités sont possibles ?
+\rep{16pt}{$_6C_2\times{}_{10}C_4=15\times210=3150$}
+\end{question}
+
+\begin{question}Combien de mains différentes de huit cartes peut-on recevoir d'un jeu de 52 cartes ?
+\rep{16pt}{$_{52}C_8=752\,538\,150$}
+\end{question}
+
+\begin{question}À partir d'un groupe de cinq hommes et quatre femmes, trouve le nombre de comités de cinq personnes qu'on peut former :\par
+a) sans restriction \quad b) avec exactement 3 femmes \quad c) avec exactement 4 hommes\par
+d) sans femme \quad e) avec au moins 2 hommes \quad f) avec au moins 3 femmes
+\rep{50pt}{a) $_9C_5=126$ \quad b) $_4C_3\,{}_5C_2=40$ \quad c) $_5C_4\,{}_4C_1=20$ \quad d) $_5C_5=1$\par
+e) total moins « exactement 1 homme » ($_5C_1\,{}_4C_4=5$) : $126-5=121$ \ (0 homme est impossible)\par
+f) 3 ou 4 femmes : $40+{}_4C_4\,{}_5C_1=45$}
+\end{question}
+
+\begin{question}Une maison compte trois chambres de quatre, trois et deux lits. De combien de façons peut-on répartir neuf invités dans ces chambres ?
+\rep{20pt}{$_9C_4\times{}_5C_3\times{}_2C_2=126\times10\times1=1260$}
+\end{question}
+
+\begin{question}On tire trois cartes d'un jeu de 52 cartes. Détermine la probabilité que les trois cartes soient :\par
+a) des c\oe urs \quad b) des cartes noires \quad c) des as \quad d) des figures
+\rep{30pt}{Cas possibles : $_{52}C_3=22\,100$.\par a) $\frac{286}{22\,100}=\frac{11}{850}$ \quad b) $\frac{2600}{22\,100}=\frac2{17}$ \quad c) $\frac4{22\,100}=\frac1{5525}$ \quad d) $\frac{220}{22\,100}=\frac{11}{1105}$}
+\end{question}
+
+\begin{question}Un sac contient dix boules de gomme, sept barres de bonbon et trois sachets de caramels. On retire deux friandises \textbf{sans remise}. Tu les gardes seulement si elles sont semblables. Calcule la probabilité :\par
+a) de garder des boules de gomme \quad b) de garder n'importe quelle friandise \quad c) de ne rien garder
+\rep{30pt}{Cas possibles : $_{20}C_2=190$. \ a) $\frac{45}{190}=\frac9{38}$ \quad b) $\frac{45+21+3}{190}=\frac{69}{190}$ \quad c) $\frac{121}{190}$}
+\end{question}
+
+\begin{question}Une liste de lecture contient cinq albums : 13, 15, 11, 12 et 16 chansons. Le lecteur choisit des chansons au hasard (sans répétition). Calcule la probabilité que les cinq premières chansons :\par
+a) proviennent chacune d'un album différent \quad b) proviennent toutes du premier album ou toutes du cinquième
+\rep{40pt}{67 chansons ; cas possibles : $_{67}C_5=9\,657\,648$.\par a) $\frac{13\cdot15\cdot11\cdot12\cdot16}{9\,657\,648}=\frac{411\,840}{9\,657\,648}=\frac{20}{469}$ \quad b) $\frac{_{13}C_5+{}_{16}C_5}{9\,657\,648}=\frac{5655}{9\,657\,648}=\frac{145}{247\,632}$}
+\end{question}
+
+\begin{question}Tu lances une pièce de monnaie.\par
+a) Quelle est la probabilité d'obtenir face ? pile ? \quad b) Quelles sont les possibilités d'obtenir face ? pile ?
+\rep{16pt}{a) $\frac12$ et $\frac12$ \quad b) $1:1$ et $1:1$}
+\end{question}
+
+\begin{question}Denis a cinq pièces de 25 ¢ et six pièces de 10 ¢ dans sa poche. Il en retire une. Quelles sont les possibilités qu'il s'agisse : \ a) d'une pièce de 25 ¢ ? \quad b) d'une pièce de 10 ¢ ?
+\rep{16pt}{a) $5:6$ \quad b) $6:5$}
+\end{question}
+
+\begin{question}L'entraîneur dit que la probabilité de gagner la prochaine partie est de 40 \%. Quelles sont les possibilités que l'équipe gagne ?
+\rep{16pt}{$40:60=2:3$}
+\end{question}
+
+\begin{question}Les possibilités qu'un cheval gagne la course sont de $100:1$. Quelle est la probabilité qu'il gagne ?
+\rep{16pt}{$\frac{100}{101}$}
+\end{question}
+
+\begin{reponses}
+\item 924
+\item 6
+\item 120
+\item 3150
+\item 752 538 150
+\item a) 126 b) 40 c) 20 d) 1 e) 121 f) 45
+\item 1260
+\item a) $\frac{11}{850}$ b) $\frac2{17}$ c) $\frac1{5525}$ d) $\frac{11}{1105}$
+\item a) $\frac9{38}$ b) $\frac{69}{190}$ c) $\frac{121}{190}$
+\item a) $\frac{20}{469}$ b) $\frac{145}{247\,632}$
+\item a) $\frac12$ ; $\frac12$ b) $1:1$ ; $1:1$
+\item a) $5:6$ b) $6:5$
+\item $2:3$
+\item $\frac{100}{101}$
+\end{reponses}
+\end{document}

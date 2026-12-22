@@ -1,0 +1,79 @@
+\lecon{4.1}\titrelecon{Le dénombrement}
+
+\partie{A}{Les arbres et le principe de la multiplication}
+
+\begin{diapo}{Les arbres de dénombrement}
+Les arbres de dénombrement montrent comment des événements \blanc{2cm}{simples} s'enchaînent, les uns après les autres, pour former des événements plus \blanc{2.2cm}{complexes}.\par
+Chaque \blanc{1.6cm}{niveau} d'un arbre correspond à une \blanc{1.4cm}{étape} nécessaire pour obtenir les résultats d'une expérience.
+\begin{deuxcol}[0.5]
+\textbf{Exemple 1} : on lance deux pièces. Dessine l'arbre et trouve le nombre de résultats possibles.
+\autrecol[0.46]
+\begin{center}\begin{tikzpicture}[font=\small,level distance=1.2cm,grow=right,
+level 1/.style={sibling distance=1.2cm},level 2/.style={sibling distance=0.6cm}]
+\node {}
+ child {node {F} child {node {F}} child {node {P}}}
+ child {node {P} child {node {F}} child {node {P}}};
+\end{tikzpicture}\end{center}
+\rep{14pt}{PP, PF, FP, FF : 4 résultats}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Le principe de la multiplication}
+Si le résultat d'un événement n'influence \blanc{1.4cm}{pas} le résultat d'un autre, ces événements sont \blanc{2.4cm}{indépendants}.
+\begin{aretenir}[Le principe de la multiplication]
+Le nombre total de résultats est le \blanc{1.6cm}{produit} des résultats possibles de chaque étape :\qquad $\text{card}(A,B)=\text{card}(A)\times\text{card}(B)$
+\end{aretenir}
+\begin{exemple}[]
+On lance un dé, puis une pièce de monnaie. Combien y a-t-il de résultats ?
+\rep{20pt}{$\text{card}(\text{dé},\text{pièce})=6\times2=12$ résultats.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Le menu de la cafétéria}
+\begin{deuxcol}[0.56]
+{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}[t]{|l|l|l|}\hline Repas chauds & Boissons & Desserts\\\hline Lasagne végé & Jus de fruit & Yogourt\\ Spaghetti & Lait & Salade de fruits\\ Poulet et riz & & Biscuits\\ & & Crème glacée\\\hline\end{tabular}}
+\autrecol[0.4]
+Combien de repas différents peut-on commander si on choisit un élément de chaque catégorie ?
+\end{deuxcol}
+\rep{24pt}{$\text{card}(\text{repas},\text{boisson},\text{dessert})=3\times2\times4=24$ repas différents.}
+\end{diapo}
+
+\partie{B}{La probabilité d'événements successifs}
+
+\begin{diapo}{Événements successifs}
+\begin{aretenir}[Événements indépendants]
+La probabilité d'événements qui s'enchaînent est le \blanc{1.6cm}{produit} des probabilités de chaque étape :\qquad $P(A\cap B)=P(A)\times P(B)$
+\end{aretenir}
+\textbf{ET} $\to$ on \blanc{1.8cm}{multiplie} \qquad \textbf{OU} $\to$ on \blanc{1.8cm}{additionne}\par
+Sur un arbre : on multiplie le long d'une branche, puis on additionne les branches retenues.
+\begin{exemple}[Les deux pièces]
+a) $P(\text{pile, puis face})$ \qquad b) $P(\text{au moins un côté face})$
+\rep{20pt}{a) $\frac12\times\frac12=\frac14$ \qquad b) $1-P(\text{PP})=1-\frac14=\frac34$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Exemples}
+\begin{exemple}[Le dé et la pièce]
+Quelle est la probabilité d'obtenir un nombre pair et le côté pile ?
+\rep{20pt}{Pairs : 2, 4, 6. \quad $P=\frac36\times\frac12=\frac14$}
+\end{exemple}
+\begin{exemple}[La cafétéria]
+Si on choisit un repas au hasard, quelle est la probabilité qu'il contienne du spaghetti et des biscuits ?
+\rep{20pt}{$P=\frac13\times\frac14=\frac1{12}$ \ (la boisson n'a pas d'importance).}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Le soccer et la météo}
+\begin{deuxcol}[0.48]
+Ton équipe de soccer a gagné 50 \% de ses parties les jours de pluie et 60 \% les jours ensoleillés. La probabilité de pluie le jour de la prochaine partie est de 80 \%.\par\smallskip
+a) Dessine l'arbre. \ b) Quelle est la probabilité que ton équipe gagne ?\par\smallskip
+{\scriptsize Attention : pas de \% dans un arbre, seulement des décimales ou des fractions.}
+\autrecol[0.48]
+\begin{center}\begin{tikzpicture}[font=\small,grow=right,level distance=1.7cm,level 1/.style={sibling distance=1.8cm},level 2/.style={sibling distance=0.9cm},edge from parent/.style={draw},every node/.style={inner sep=2pt}]
+\node {}
+ child {node {Soleil} child {node {P} edge from parent node[below,font=\scriptsize]{0,4}} child {node {G} edge from parent node[above,font=\scriptsize]{0,6}} edge from parent node[below,font=\scriptsize]{0,2}}
+ child {node {Pluie} child {node {P} edge from parent node[below,font=\scriptsize]{0,5}} child {node {G} edge from parent node[above,font=\scriptsize]{0,5}} edge from parent node[above,font=\scriptsize]{0,8}};
+\end{tikzpicture}\end{center}
+\end{deuxcol}
+\rep{20pt}{b) $P(G)=0{,}8(0{,}5)+0{,}2(0{,}6)=0{,}40+0{,}12=0{,}52$ : 52 \% de chances de gagner.}
+\end{diapo}

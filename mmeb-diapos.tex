@@ -85,8 +85,8 @@
 
 
 % ---------- Deux colonnes (notes et diapos) ----------
-\newenvironment{deuxcol}[1][0.48]{\par\noindent\begin{minipage}[t]{#1\linewidth}\raggedright\tikzset{every picture/.append style={baseline=(current bounding box.north)}}}{\end{minipage}\par}
-\newcommand{\autrecol}[1][0.48]{\end{minipage}\hfill\begin{minipage}[t]{#1\linewidth}\raggedright\tikzset{every picture/.append style={baseline=(current bounding box.north)}}}
+\newenvironment{deuxcol}[1][0.48]{\par\noindent\begin{minipage}[t]{#1\linewidth}\vspace{0pt}\raggedright\tikzset{every picture/.append style={baseline=(current bounding box.north)}}}{\end{minipage}\par}
+\newcommand{\autrecol}[1][0.48]{\end{minipage}\hfill\begin{minipage}[t]{#1\linewidth}\vspace{0pt}\raggedright\tikzset{every picture/.append style={baseline=(current bounding box.north)}}}
 
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \AtBeginDocument{\diapotitre}

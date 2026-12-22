@@ -1,0 +1,114 @@
+\lecon{4.2}\titrelecon{Les permutations}
+
+\partie{A}{La notation factorielle}
+
+\begin{diapo}{Introduction}
+Cette leçon te permettra de compter des résultats et de calculer des probabilités lorsque l'\blanc{1.4cm}{ordre} des éléments compte.\par\smallskip
+\textbf{Q1} : De combien de façons peut-on placer 8 photos dans un cadre à 8 espaces ?\par
+\textbf{Q2} : De combien de façons peut-on choisir et placer 5 des 8 photos dans un cadre à 5 espaces ?\par\smallskip
+On répondra à ces deux questions plus loin dans la leçon !
+\end{diapo}
+
+\begin{diapo}{Mise en situation : trois enfants}
+\begin{deuxcol}[0.5]
+On veut placer trois enfants (A, B et C) en file. Combien d'arrangements sont possibles ?
+\rep{50pt}{1\textsuperscript{re} place : 3 choix ; 2\textsuperscript{e} : 2 choix ; 3\textsuperscript{e} : 1 choix.\par Total : $3\times2\times1=6$}
+Quelle est la probabilité qu'un arrangement au hasard donne l'ordre A, B, C ?
+\rep{14pt}{$P=\frac16$}
+\autrecol[0.46]
+\begin{center}\begin{tikzpicture}[font=\small,grow=right,level distance=1.1cm,level 1/.style={sibling distance=1.3cm},level 2/.style={sibling distance=0.6cm}]
+\node {}
+ child {node {C} child {node {B} child {node {A}}} child {node {A} child {node {B}}}}
+ child {node {B} child {node {C} child {node {A}}} child {node {A} child {node {C}}}}
+ child {node {A} child {node {C} child {node {B}}} child {node {B} child {node {C}}}};
+\end{tikzpicture}\end{center}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{La notation factorielle}
+La factorielle représente le nombre de façons de placer en ordre $n$ objets \blanc{2cm}{différents}. Elle s'écrit $n!$ et se lit « $n$ factorielle ».
+\begin{aretenir}[La factorielle]
+$n!=n\times(n-1)\times(n-2)\times\dots\times2\times1$ \qquad Par convention, $0!=1$.
+\end{aretenir}
+Ex. : $6!=6\times5\times4\times3\times2\times1=720$ \qquad \textbf{Q1} : \blanc{3.4cm}{$8!=40\,320$ façons}
+\begin{exemple}[À la caisse]
+Quatre amies, Évelyne, Farah, Guylaine et Hélène, s'alignent à la caisse. De combien de façons peuvent-elles s'aligner ?
+\rep{16pt}{$4!=4\times3\times2\times1=24$ façons}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{Les permutations}
+
+\begin{diapo}{Les permutations}
+Parfois, on ne place pas tous les objets : on en choisit seulement quelques-uns, \blanc{1.6cm}{en ordre}. Une \textbf{permutation} est un ensemble ordonné d'objets choisis dans un autre ensemble.
+\begin{aretenir}[Les permutations]
+$_nP_r=P(n,r)=\dfrac{n!}{(n-r)!}$ \qquad $n$ : nombre d'objets différents \quad $r$ : nombre d'objets choisis
+\end{aretenir}
+L'ordre compte : choisir A puis B, ce n'est pas la même chose que B puis A.
+\begin{exemple}[Q2 : 5 des 8 photos]
+\rep{20pt}{$_8P_5=\dfrac{8!}{3!}=8\times7\times6\times5\times4=6720$ façons}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Exemples}
+\begin{exemple}[L'ordre des frappeurs]
+L'équipe de baseball compte 15 joueurs. De combien de façons l'entraîneur peut-il former un ordre de neuf frappeurs ?
+\rep{20pt}{$_{15}P_9=\dfrac{15!}{6!}=1\,816\,214\,400$ façons}
+\end{exemple}
+\begin{exemple}[Président, secrétaire, trésorier]
+On choisit ces trois postes parmi Amélie, Béatrice (filles), Clément et David (garçons). Personne n'occupe deux postes. De combien de façons si :\par
+a) le président est une fille ? \qquad b) le président et le trésorier sont des garçons ?
+\rep{20pt}{a) $2\times3\times2=12$ \qquad b) président : 2, trésorier : 1, secrétaire : 2 : \ $2\times1\times2=4$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Avec ou sans remise ; le code morse}
+\begin{deuxcol}
+\begin{exemple}[]
+De combien de façons peut-on tirer deux cartes d'un jeu de 52 cartes : a) sans remise ? b) avec remise ?
+\rep{30pt}{a) Permutation : $52\times51=2652$\par b) Multiplication : $52\times52=2704$}
+\end{exemple}
+\autrecol
+\begin{exemple}[]
+Le code morse utilise des séquences de 1 à 4 symboles (points ou traits). Combien de séquences ont : a) exactement 4 symboles ? b) de 1 à 4 symboles ?
+\rep{30pt}{a) $2^4=16$ \quad b) $2+4+8+16=30$}
+\end{exemple}
+\end{deuxcol}
+\montre{Sans remise $\to$ permutation. \quad Avec remise $\to$ principe de la multiplication.}
+\end{diapo}
+
+\begin{diapo}{Nombres à six chiffres}
+\begin{exemple}[]
+Combien de nombres à six chiffres peut-on former (10 chiffres : 0 à 9) :\par
+a) qui commencent par 9, sans répétition ? \qquad b) qui commencent par un chiffre impair, avec répétition ?
+\rep{30pt}{a) $1\times9\times8\times7\times6\times5=15\,120$ \qquad b) $5\times10^5=500\,000$}
+\end{exemple}
+\end{diapo}
+
+\partie{C}{Les objets identiques}
+
+\begin{diapo}{Quand certains objets sont identiques}
+Combien y a-t-il de permutations des lettres du mot KIWI ? Si les 4 lettres étaient différentes, il y en aurait $4!=24$. Mais les deux I peuvent être échangés sans changer le mot : chaque mot est compté \blanc{1.4cm}{2 fois}.
+\begin{aretenir}[Permutations avec objets identiques]
+$\dfrac{n!}{a!\,b!\,c!\cdots}$ \qquad $n$ : nombre total d'objets ; $a,b,c,\dots$ : nombre de fois que chaque objet est répété
+\end{aretenir}
+\rep{14pt}{KIWI : $\dfrac{4!}{2!}=12$ mots}
+\end{diapo}
+
+\begin{diapo}{Exemples}
+\begin{deuxcol}
+\begin{exemple}[OTTAWA]
+Combien de permutations des lettres du mot OTTAWA ?
+\rep{24pt}{T (2), A (2) : $\dfrac{6!}{2!\,2!}=180$}
+\end{exemple}
+\autrecol
+\begin{exemple}[MATHÉMATIQUES]
+(É et E sont la même lettre.)
+\rep{24pt}{M, A, T, E (2 chacune) : $\dfrac{13!}{2!\,2!\,2!\,2!}=389\,188\,800$}
+\end{exemple}
+\end{deuxcol}
+\begin{exemple}[Les bâtonnets]
+Un chapeau contient deux bâtonnets bleus identiques et trois rouges identiques. On les aligne tous au hasard. Combien d'arrangements différents peut-on faire ?
+\rep{20pt}{$\dfrac{5!}{2!\,3!}=10$ arrangements}
+\end{exemple}
+\end{diapo}

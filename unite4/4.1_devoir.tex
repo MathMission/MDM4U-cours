@@ -1,0 +1,70 @@
+\documentclass{mmebernatchez}
+\lecon{4.1}\titrelecon{Le dénombrement}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Une conductrice de camion peut choisir parmi quatre routes entre Toronto et Oakville, deux routes entre Oakville et Hamilton et trois routes entre Hamilton et Guelph. Combien de trajets sont possibles pour aller de Toronto à Guelph en passant par Oakville et Hamilton ?
+\rep{20pt}{$4\times2\times3=24$ trajets}
+\end{question}
+
+\begin{question}Un test compte quatre questions de type vrai ou faux.\par
+a) Dessine un arbre de dénombrement de toutes les façons de répondre au test.
+\rep{70pt}{4 niveaux de 2 branches (V ou F) : $2\times2\times2\times2=16$ résultats.}
+b) Quelle est la probabilité qu'un élève qui répond au hasard ait les quatre bonnes réponses ?
+\rep{16pt}{$\left(\frac12\right)^4=\frac1{16}$}
+c) Quelle est la probabilité qu'il ait exactement trois bonnes réponses ?
+\rep{24pt}{La réponse fausse peut être à la question 1, 2, 3 ou 4 : 4 résultats sur 16. \ $P=\frac4{16}=\frac14$}
+\end{question}
+
+\begin{question}On a retiré toutes les figures (valets, dames, rois) d'un jeu de cartes : il reste les as (valeur 1) et les cartes de 2 à 10. Le jeu consiste à tirer une carte et à lancer un dé.\par
+a) Combien de résultats ce jeu permet-il d'obtenir ?
+\rep{16pt}{40 cartes : $40\times6=240$ résultats}
+b) Détermine la probabilité que :\par
+i) la carte soit paire et le dé pair \quad ii) la carte soit paire et le dé impair \quad iii) la carte soit un 3 et le dé donne 3 ou moins \quad iv) la somme de la carte et du dé soit 7
+\rep{40pt}{i) $\frac12\times\frac12=\frac14$ \quad ii) $\frac14$ \quad iii) $\frac4{40}\times\frac36=\frac1{20}$\par iv) (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1) : $6\times4=24$ résultats ; $P=\frac{24}{240}=\frac1{10}$}
+\end{question}
+
+\begin{question}Un avion peut atterrir sans danger si au moins la moitié de ses moteurs fonctionnent. La probabilité qu'un moteur tombe en panne est de 0,5. Un bimoteur (2 moteurs) est-il plus sécuritaire qu'un quadrimoteur (4 moteurs) ?
+\rep{60pt}{Bimoteur : il s'écrase seulement si les 2 moteurs tombent en panne : $P(\text{atterrir})=1-\frac14=\frac34=\frac{12}{16}$.\par
+Quadrimoteur : il s'écrase si 0 ou 1 moteur fonctionne : $\frac1{16}+\frac4{16}=\frac5{16}$ ; $P(\text{atterrir})=\frac{11}{16}$.\par
+Le bimoteur est (un peu) plus sécuritaire.}
+\end{question}
+
+\begin{question}On laisse les deux jokers dans le jeu (54 cartes). On tire une carte, on la \textbf{remet}, puis on en tire une deuxième. Détermine la probabilité de tirer :\par
+a) d'abord un joker, puis un as \quad b) d'abord une carte numérotée (2 à 10), puis le joker rouge \quad c) deux rois\par
+d) deux cartes noires \quad e) une carte numérotée de 2 à 9, puis une carte du même numéro
+\rep{40pt}{Avec remise : 54 cartes à chaque tirage.\par a) $\frac2{54}\cdot\frac4{54}=\frac2{729}$ \quad b) $\frac{36}{54}\cdot\frac1{54}=\frac1{81}$ \quad c) $\frac4{54}\cdot\frac4{54}=\frac4{729}$ \quad d) $\frac{27}{54}\cdot\frac{27}{54}=\frac14$ \quad e) $\frac{32}{54}\cdot\frac4{54}=\frac{32}{729}$}
+\end{question}
+
+\begin{question}Un comité de santé et sécurité de quatre membres sera choisi au hasard parmi dix noms : cinq femmes et cinq hommes.\par
+a) Quelle est la probabilité que la première personne choisie soit une femme ? \quad b) que les deux premières soient des hommes ?\par
+c) que tous les membres soient des femmes ? \quad d) que trois des quatre membres soient des hommes ?
+\rep{50pt}{Sans remise. \ a) $\frac5{10}=\frac12$ \quad b) $\frac5{10}\cdot\frac49=\frac29$ \quad c) $\frac5{10}\cdot\frac49\cdot\frac38\cdot\frac27=\frac1{42}$\par d) un ordre (H, H, H, F) : $\frac5{10}\cdot\frac49\cdot\frac38\cdot\frac57=\frac5{84}$ ; la femme peut être à 4 places : $4\cdot\frac5{84}=\frac5{21}$}
+\end{question}
+
+\begin{question}Un sac contient 10 tablettes de chocolat, 7 barres aux fruits et 3 sachets de caramels. On retire une friandise, on la \textbf{remet}, puis on en retire une autre. Tu peux garder la deuxième seulement si elle est semblable à la première. Calcule la probabilité :\par
+a) de garder une tablette de chocolat \quad b) de garder n'importe quelle friandise \quad c) de ne rien garder
+\rep{30pt}{a) $\frac{10}{20}\cdot\frac{10}{20}=\frac14$ \quad b) $\frac{100+49+9}{400}=\frac{158}{400}=\frac{79}{200}$ \quad c) $1-\frac{79}{200}=\frac{121}{200}$}
+\end{question}
+
+\begin{question}Chaque mois, la présidente d'une entreprise dépense 1000 \$ ou 2000 \$ en publicité, selon un tirage à pile ou face. Quelle est la probabilité qu'elle dépense, pendant les trois premiers mois :\par
+a) 3000 \$ au total ? \quad b) 4000 \$ au total ? \quad c) plus de 4000 \$ au total ?
+\rep{30pt}{8 suites, chacune de probabilité $\frac18$. \ a) (1000, 1000, 1000) : $\frac18$ \quad b) un seul mois à 2000 \$ : $\frac38$ \quad c) 5000 \$ (3 suites) ou 6000 \$ (1 suite) : $\frac48=\frac12$}
+\end{question}
+
+\begin{question}Un contenant renferme 100 balles numérotées de 0 à 9 (10 balles par chiffre). On tire une balle, on note le chiffre et on la remet. On fait trois tirages pour former un numéro à trois chiffres.\par
+a) Combien de numéros peut-on créer ? \quad b) Quelle est la probabilité que le numéro se termine par 5 ? \quad c) qu'il commence par 1 ou 2 ?
+\rep{24pt}{a) $10\times10\times10=1000$ \quad b) $\frac1{10}$ \quad c) $\frac1{10}+\frac1{10}=\frac15$}
+\end{question}
+
+\begin{reponses}
+\item 24
+\item a) 16 b) $\frac1{16}$ c) $\frac14$
+\item a) 240 b) $\frac14$ ; $\frac14$ ; $\frac1{20}$ ; $\frac1{10}$
+\item le bimoteur ($\frac34>\frac{11}{16}$)
+\item a) $\frac2{729}$ b) $\frac1{81}$ c) $\frac4{729}$ d) $\frac14$ e) $\frac{32}{729}$
+\item a) $\frac12$ b) $\frac29$ c) $\frac1{42}$ d) $\frac5{21}$
+\item a) $\frac14$ b) $\frac{79}{200}$ c) $\frac{121}{200}$
+\item a) $\frac18$ b) $\frac38$ c) $\frac12$
+\item a) 1000 b) $\frac1{10}$ c) $\frac15$
+\end{reponses}
+\end{document}

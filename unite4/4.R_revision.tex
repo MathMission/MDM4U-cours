@@ -1,0 +1,121 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 4}\titrelecon{Révision — Dénombrement, permutations et combinaisons}\typedoc{Révision}
+\begin{document}
+
+\section*{Vrai ou faux \normalsize(si c'est faux, corrige l'énoncé)}
+
+\begin{question}Former le code d'un casier de 3 chiffres différents est une combinaison.
+\rep{16pt}{Faux : c'est une permutation ; 123 et 321 sont deux codes différents.}
+\end{question}
+
+\begin{question}Lorsqu'on tire des cartes sans remise, le nombre de cartes dans le jeu diminue à chaque tirage.
+\rep{14pt}{Vrai.}
+\end{question}
+
+\begin{question}$\dfrac{5!}{4!}=1!$
+\rep{16pt}{Faux : $\frac{5!}{4!}=\frac{5\times4!}{4!}=5$}
+\end{question}
+
+\begin{question}Si les possibilités en faveur d'un événement sont de $2:3$, la probabilité de cet événement est de $\frac25$.
+\rep{14pt}{Vrai : 2 favorables + 3 défavorables = 5 cas.}
+\end{question}
+
+\section*{Réponses courtes}
+
+\begin{question}Écris la bonne réponse sur le trait.\par
+a) $6!=$ \blanc{2cm}{720}\par
+b) $10\times9\times8$ s'écrit à l'aide de factorielles : \blanc{2cm}{$\frac{10!}{7!}$}\par
+c) Dans une permutation, l'ordre des objets choisis \blanc{3cm}{compte}.\par
+d) $C(9,2)=$ \blanc{1.4cm}{36}
+\end{question}
+
+\section*{Choix multiples}
+
+\begin{question}De combien de façons peut-on choisir 3 garnitures de pizza parmi 10 ? \quad a) 720 \quad b) 120 \quad c) 1000 \quad d) 30
+\rep{14pt}{b) L'ordre ne compte pas : $_{10}C_3=120$}
+\end{question}
+
+\begin{question}Combien d'arrangements peut-on obtenir avec toutes les lettres du mot ÉCOLE (É et E sont la même lettre) ? \quad a) 120 \quad b) 60 \quad c) 30 \quad d) 24
+\rep{14pt}{b) $\frac{5!}{2!}=60$}
+\end{question}
+
+\begin{question}La probabilité qu'il neige demain est de 60 \%. Les possibilités qu'il neige sont : \quad a) $3:5$ \quad b) $3:2$ \quad c) $2:3$ \quad d) $6:10$
+\rep{14pt}{b) $60:40=3:2$}
+\end{question}
+
+\section*{Réponses construites \normalsize(laisse les probabilités en fraction simplifiée)}
+
+\begin{question}Combien d'arrangements peut-on obtenir avec toutes les lettres du mot TORONTO :\par
+a) sans restriction ? \quad b) si l'arrangement commence et se termine par O ?
+\rep{24pt}{a) T (2), O (3) : $\frac{7!}{2!\,3!}=420$ \quad b) O \_ \_ \_ \_ \_ O : il reste T, R, O, N, T : $\frac{5!}{2!}=60$}
+\end{question}
+
+\begin{question}Un sac contient 5 billes rouges et 3 bleues. On tire deux billes. Calcule la probabilité :\par
+a) de deux rouges, avec remise \quad b) de deux rouges, sans remise \quad c) d'une bille de chaque couleur, sans remise
+\rep{30pt}{a) $\frac58\cdot\frac58=\frac{25}{64}$ \quad b) $\frac58\cdot\frac47=\frac5{14}$ \quad c) (R, B) ou (B, R) : $\frac{15}{56}+\frac{15}{56}=\frac{15}{28}$}
+\end{question}
+
+\begin{question}Le club d'improvisation compte 12 membres : 5 filles et 7 garçons. On choisit une présidence, une vice-présidence et une trésorerie (une personne par poste). De combien de façons si :\par
+a) il n'y a aucune restriction ? \quad b) la présidence doit être occupée par une fille ?
+\rep{20pt}{a) $_{12}P_3=1320$ \quad b) $5\times11\times10=550$}
+\end{question}
+
+\begin{question}On forme un comité de 5 personnes parmi 6 enseignants et 8 élèves. Combien de comités peut-on former :\par
+a) sans restriction ? \quad b) avec exactement 2 enseignants ? \quad c) avec au moins 4 élèves ?
+\rep{24pt}{a) $_{14}C_5=2002$ \quad b) $_6C_2\,{}_8C_3=15\times56=840$ \quad c) $_8C_4\,{}_6C_1+{}_8C_5=420+56=476$}
+\end{question}
+
+\begin{question}On tire une carte d'un jeu de 52 cartes et on lance un dé.\par
+a) Combien y a-t-il de résultats possibles ? \quad b) Quelle est la probabilité d'une carte rouge et d'un 5 ou plus ?\par
+c) d'une figure et d'un nombre pair ? \quad d) d'un as et d'un 6 ?
+\rep{24pt}{a) $52\times6=312$ \quad b) $\frac12\cdot\frac13=\frac16$ \quad c) $\frac3{13}\cdot\frac12=\frac3{26}$ \quad d) $\frac1{13}\cdot\frac16=\frac1{78}$}
+\end{question}
+
+\begin{question}Permutation ou combinaison ? Justifie, puis calcule.\par
+a) Choisir 3 élèves d'une classe de 25 pour une conférence. \quad b) Remettre les 1\textsuperscript{er}, 2\textsuperscript{e} et 3\textsuperscript{e} prix d'un concours d'art (18 élèves).\par
+c) Créer le code d'un cadenas de 4 chiffres différents. \quad d) Recevoir une main de 6 cartes d'un jeu de 52 cartes.
+\rep{40pt}{a) Combinaison (même rôle) : $_{25}C_3=2300$ \quad b) Permutation (prix différents) : $_{18}P_3=4896$\par c) Permutation (1234 $\ne$ 4321) : $_{10}P_4=5040$ \quad d) Combinaison (l'ordre ne change pas la main) : $_{52}C_6=20\,358\,520$}
+\end{question}
+
+\begin{question}On reçoit une main de 5 cartes d'un jeu de 52 cartes.\par
+a) Combien de mains sont possibles ? \quad b) Combien ne contiennent que des figures ? \quad c) Combien contiennent exactement 2 as ?\par
+d) Quelle est la probabilité d'exactement 2 as ? \quad e) Quelle est la probabilité d'une main de c\oe urs seulement ?
+\rep{40pt}{a) $_{52}C_5=2\,598\,960$ \quad b) $_{12}C_5=792$ \quad c) $_4C_2\,{}_{48}C_3=6\times17\,296=103\,776$\par d) $\frac{103\,776}{2\,598\,960}=\frac{2162}{54\,145}\approx0{,}040$ \quad e) $\frac{1287}{2\,598\,960}=\frac{33}{66\,640}\approx0{,}0005$}
+\end{question}
+
+\begin{question}Un test compte 4 questions à choix multiples de 4 choix chacune. Un élève répond au hasard.\par
+a) De combien de façons peut-il remplir sa feuille ? \quad b) Quelle est la probabilité de 4 bonnes réponses ?\par
+c) d'exactement 3 bonnes réponses ? \quad d) d'au moins 3 bonnes réponses ?
+\rep{30pt}{a) $4^4=256$ \quad b) $\frac1{256}$ \quad c) $4\times\frac14\cdot\frac14\cdot\frac14\cdot\frac34=\frac{12}{256}=\frac3{64}$ \quad d) $\frac{12}{256}+\frac1{256}=\frac{13}{256}$}
+\end{question}
+
+\begin{question}Un comité de 4 personnes est choisi au hasard parmi 7 filles et 5 garçons. Quelle est la probabilité qu'il comprenne :\par
+a) exactement 2 filles ? \quad b) aucun garçon ? \quad c) au moins un garçon ?
+\rep{30pt}{$_{12}C_4=495$ comités. \ a) $\frac{_7C_2\,{}_5C_2}{495}=\frac{210}{495}=\frac{14}{33}$ \quad b) $\frac{_7C_4}{495}=\frac{35}{495}=\frac7{99}$ \quad c) $1-\frac7{99}=\frac{92}{99}$}
+\end{question}
+
+\begin{question}Dix bénévoles aident à la remise des diplômes : 5 à la cuisine, 3 à l'accueil et 2 au nettoyage. De combien de façons peut-on former les équipes ?
+\rep{20pt}{$_{10}C_5\times{}_5C_3\times{}_2C_2=252\times10\times1=2520$}
+\end{question}
+
+\begin{reponses}
+\item Faux (permutation)
+\item Vrai
+\item Faux (5)
+\item Vrai
+\item 720 ; $\frac{10!}{7!}$ ; compte ; 36
+\item b) 120
+\item b) 60
+\item b) $3:2$
+\item a) 420 b) 60
+\item a) $\frac{25}{64}$ b) $\frac5{14}$ c) $\frac{15}{28}$
+\item a) 1320 b) 550
+\item a) 2002 b) 840 c) 476
+\item a) 312 b) $\frac16$ c) $\frac3{26}$ d) $\frac1{78}$
+\item a) 2300 b) 4896 c) 5040 d) 20 358 520
+\item a) 2 598 960 b) 792 c) 103 776 d) $\frac{2162}{54\,145}$ e) $\frac{33}{66\,640}$
+\item a) 256 b) $\frac1{256}$ c) $\frac3{64}$ d) $\frac{13}{256}$
+\item a) $\frac{14}{33}$ b) $\frac7{99}$ c) $\frac{92}{99}$
+\item 2520
+\end{reponses}
+\end{document}
