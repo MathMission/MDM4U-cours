@@ -1,0 +1,41 @@
+\documentclass{mmebernatchez}
+\lecon{2.1}\titrelecon{Les distributions des données}\typedoc{Devoir}
+\pgfplotsset{h/.style={ybar interval,ymin=0,width=9.5cm,height=4.4cm,axis x line*=bottom,axis y line*=left,ticklabel style={font=\scriptsize},ylabel={\scriptsize Fréquence}}}
+\begin{document}
+Pour chaque ensemble de données, construis un histogramme (à la main, avec Desmos ou avec un tableur) avec le nombre d'intervalles indiqué, puis nomme le type de distribution : en U, uniforme, en cloche ou asymétrique.
+
+\begin{question}Voici les pointages d'un jeu de patience joué plusieurs fois. Histogramme sur 9 intervalles.\par\smallskip
+{\small 825, 849, 430, 455, 460, 575, 525, 410, 515, 430, 455, 765, 795, 805, 460, 790, 510, 560, 415, 580, 755, 780, 430, 420, 480, 835, 425, 815, 590, 760, 695, 445, 690, 725, 805, 520, 845, 470, 705, 770, 810, 675, 435, 745, 460, 475, 401, 505, 685, 550, 445, 735, 755, 760, 725, 810, 415, 490, 845, 745, 655, 425, 840, 775, 815, 825, 840, 410, 425, 495, 825}
+\rep{140pt}{Étendue : $849-401=448$ ; largeur : $448\div9\approx49{,}8$, donc 50. \ Distribution \textbf{en U} (bimodale).\par
+\begin{center}\begin{tikzpicture}\begin{axis}[h,ymax=17,xtick={401,451,...,851},xlabel={\scriptsize Pointage}]
+\addplot[fill=reponse!25,draw=reponse] coordinates {(401,15)(451,10)(501,6)(551,4)(601,0)(651,5)(701,6)(751,10)(801,15)(851,0)};\end{axis}\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{question}Voici les résultats d'un jeu de solitaire joué plusieurs fois. Histogramme sur 8 intervalles.\par\smallskip
+{\small 49, 98, 39, 127, 63, 59, 2, 19, 29, 87, 57, 11, 120, 150, 26, 3, 83, 28, 19, 69, 18, 66, 32, 6, 37, 38, 27, 18, 33, 41, 43, 74, 90, 22, 21, 97, 59, 46, 14, 57, 78, 22, 5, 56, 72, 9, 12, 37, 5, 17, 105, 17, 52, 13, 11, 55, 6, 23, 45, 61, 32, 12}
+\rep{140pt}{Étendue : $150-2=148$ ; largeur : $148\div8=18{,}5$, donc 19. \ Distribution \textbf{asymétrique à droite}.\par
+\begin{center}\begin{tikzpicture}\begin{axis}[h,ymax=21,xtick={2,21,...,154},xlabel={\scriptsize Résultat}]
+\addplot[fill=reponse!25,draw=reponse] coordinates {(2,19)(21,15)(40,10)(59,8)(78,4)(97,3)(116,2)(135,1)(154,0)};\end{axis}\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{question}On lance un dé plusieurs fois. Voici les résultats. Trace un diagramme à bandes des six résultats possibles.\par\smallskip
+{\small 2, 5, 2, 6, 6, 2, 2, 6, 6, 2, 4, 4, 3, 6, 1, 1, 5, 2, 3, 3, 6, 3, 1, 2, 6, 6, 1, 1, 5, 2, 5, 6, 4, 1, 3, 6, 2, 6, 1, 1, 6, 1, 5, 1, 4, 6, 6, 6, 1, 4, 3, 2, 5, 1, 4, 4, 2, 6, 3, 6, 1, 2, 5, 5, 6, 4, 3, 4, 4, 4, 3, 5, 5, 1, 5, 4, 3, 5, 5, 5, 3, 2, 1, 3, 3, 5, 4, 4, 3, 5, 3, 6, 2, 1, 1, 2, 3, 2, 3, 4, 5, 4, 2, 1, 3}
+\rep{140pt}{Fréquences : 1 : 18 ; 2 : 17 ; 3 : 18 ; 4 : 16 ; 5 : 17 ; 6 : 19. \ Distribution \textbf{uniforme}.\par
+\begin{center}\begin{tikzpicture}\begin{axis}[ybar,ymin=0,ymax=21,width=9.5cm,height=4.4cm,bar width=16pt,xtick={1,...,6},axis x line*=bottom,axis y line*=left,ticklabel style={font=\scriptsize},xlabel={\scriptsize Résultat}]
+\addplot[fill=reponse!25,draw=reponse] coordinates {(1,18)(2,17)(3,18)(4,16)(5,17)(6,19)};\end{axis}\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{question}On lance deux dés plusieurs fois. Voici la somme des deux dés. Trace un diagramme à bandes des sommes.\par\smallskip
+{\small 4, 7, 8, 6, 8, 8, 7, 3, 8, 5, 11, 6, 9, 5, 10, 6, 7, 7, 9, 8, 7, 8, 10, 2, 5, 3, 5, 7, 6, 4, 4, 7, 7, 8, 6, 9}
+\rep{140pt}{Fréquences de 2 à 12 : 1, 2, 3, 4, 5, 8, 7, 3, 2, 1, 0. \ Distribution \textbf{en cloche}.\par
+\begin{center}\begin{tikzpicture}\begin{axis}[ybar,ymin=0,ymax=9,width=9.5cm,height=4.4cm,bar width=10pt,xtick={2,...,12},axis x line*=bottom,axis y line*=left,ticklabel style={font=\scriptsize},xlabel={\scriptsize Somme}]
+\addplot[fill=reponse!25,draw=reponse] coordinates {(2,1)(3,2)(4,3)(5,4)(6,5)(7,8)(8,7)(9,3)(10,2)(11,1)(12,0)};\end{axis}\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{reponses}
+\item en U (largeur 50)
+\item asymétrique à droite (largeur 19)
+\item uniforme
+\item en cloche
+\end{reponses}
+\end{document}

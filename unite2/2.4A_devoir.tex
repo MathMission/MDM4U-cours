@@ -1,0 +1,51 @@
+\documentclass{mmebernatchez}
+\lecon{2.4A}\titrelecon{La distribution normale}\typedoc{Devoir}
+\newcommand{\cloche}{\begin{tikzpicture}[x=0.55cm,y=1.6cm]\draw[sarcelle,thick] plot[domain=-3.5:3.5,samples=60] (\x,{exp(-\x*\x/2)});\draw (-3.6,0)--(3.6,0);\foreach \k in {-3,...,3}{\draw (\k,0.04)--(\k,-0.04);}\end{tikzpicture}}
+\begin{document}
+
+\begin{question}\textbf{Avec la technologie.} Pour chaque ensemble : calcule la moyenne, la médiane et l'écart type, puis explique pourquoi la distribution est ou n'est pas à peu près normale.\par
+a) 41,5 ; 42,4 ; 42,6 ; 42,7 ; 42,9 ; 43,0 ; 43,6 ; 44,0 ; 44,5 ; 44,6 ; 44,8 ; 45,0 ; 45,3 ; 45,5 ; 45,5 ; 45,6 ; 45,7 ; 45,8 ; 46,1 ; 46,3 ; 46,4 ; 46,5 ; 46,6 ; 46,8 ; 47,0 ; 47,2 ; 47,6 ; 47,9
+\rep{44pt}{$\bar x\approx45{,}1$ ; médiane : 45,5 ; $\sigma\approx1{,}70$. Environ 64 \% des données à moins de $1\sigma$ et 96 \% à moins de $2\sigma$ : à peu près normale (la moyenne un peu sous la médiane montre une légère asymétrie à gauche).}
+b) 2, 4, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8, 8, 8, 8, 9, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 15
+\rep{44pt}{$\bar x\approx8{,}6$ ; médiane : 8 ; $\sigma\approx2{,}90$. Environ 70 \% des données à moins de $1\sigma$ et 93 \% à moins de $2\sigma$ ; la forme est en cloche : à peu près normale.}
+\end{question}
+
+\begin{question}Lesquels de ces ensembles définissent une distribution à peu près normale ? Justifie.\par\smallskip
+{\small\renewcommand{\arraystretch}{1.1}
+a) \begin{tabular}{|*{6}{c|}}\hline 10 à 19 & 20 à 29 & 30 à 39 & 40 à 49 & 50 à 59 & 60 à 69\\\hline 3 & 5 & 17 & 20 & 11 & 4\\\hline\end{tabular}\par\smallskip
+b) \begin{tabular}{|*{6}{c|}}\hline 2 à 5 & 6 à 9 & 10 à 13 & 14 à 17 & 18 à 21 & 22 à 25\\\hline 2 & 8 & 8 & 3 & 4 & 5\\\hline\end{tabular}\par\smallskip
+c) \begin{tabular}{|*{6}{c|}}\hline 10 à 24 & 25 à 39 & 40 à 54 & 55 à 69 & 70 à 84 & 85 à 99\\\hline 2 & 7 & 16 & 10 & 4 & 1\\\hline\end{tabular}}
+\rep{40pt}{a) Oui : une forme en cloche, à peu près symétrique, avec un maximum au centre. \ b) Non : pas de maximum central ni de symétrie. \ c) Oui : en cloche, à peu près symétrique.}
+\end{question}
+
+\begin{question}Sur 100 sachets de bonbons, 68 en contiennent entre 120 et 150. À l'aide des propriétés de la distribution normale, évalue le nombre moyen de bonbons et l'écart type.
+\rep{36pt}{68 \% des données sont à $\bar x\pm\sigma$ : $\bar x=\frac{120+150}2=135$ bonbons et $\sigma=150-135=15$ bonbons.}
+\end{question}
+
+\begin{question}Des poutres seront installées au plafond des couloirs de ton école. On prévoit que 16 \% des élèves pourraient s'y cogner la tête. La taille moyenne des élèves est de 173 cm avec un écart type de 7,7 cm. Estime l'intervalle des tailles à risque.
+\rep{36pt}{16 \% des données sont au-dessus de $\bar x+\sigma=173+7{,}7=180{,}7$ cm : les élèves de 180,7 cm ou plus.}
+\end{question}
+
+\begin{question}La distribution $X\sim N(10{,}2;\ 0{,}36)$ représente la quantité de café (en onces) versée par un distributeur automatique.\par
+a) Quel est l'intervalle dans lequel se situent 68 \% des quantités versées ?
+\rep{24pt}{$\sigma=\sqrt{0{,}36}=0{,}6$ : entre $10{,}2-0{,}6=9{,}6$ oz et $10{,}2+0{,}6=10{,}8$ oz.}
+b) Esquisse une courbe normale et ombre la région qui représente : \ i) plus de 10,8 oz \ ii) entre 9,6 et 10,2 oz \ iii) moins de 9 oz. Donne chaque pourcentage.\par
+\begin{center}\cloche\hfill\cloche\hfill\cloche\end{center}
+\rep{18pt}{i) $\bar x+\sigma$ : 16 \% \quad ii) de $\bar x-\sigma$ à $\bar x$ : 34 \% \quad iii) $9=\bar x-2\sigma$ : 2,5 \%}
+c) Existe-t-il un risque important que le café déborde d'une tasse de 12 oz ? Justifie.
+\rep{30pt}{Non : $12=10{,}2+3(0{,}6)=\bar x+3\sigma$. Seulement 0,15 \% des tasses dépassent 12 oz.}
+\end{question}
+
+\begin{question}La durée de vie moyenne des fours grille-pain Lebrun est de 8,5 ans avec un écart type de 0,8 an. Quelle doit être la durée de la garantie si l'entreprise ne veut remplacer que 2,5 \% des fours ou moins ?
+\rep{36pt}{2,5 \% des données sont sous $\bar x-2\sigma=8{,}5-1{,}6=6{,}9$ ans : une garantie de 6,9 ans (au plus).}
+\end{question}
+
+\begin{reponses}
+\item a) 45,1 ; 45,5 ; 1,70 b) 8,6 ; 8 ; 2,90 ; les deux à peu près normales
+\item a) et c)
+\item $\bar x=135$ ; $\sigma=15$
+\item 180,7 cm ou plus
+\item a) de 9,6 à 10,8 oz b) 16 \%, 34 \%, 2,5 \% c) non (0,15 \%)
+\item 6,9 ans
+\end{reponses}
+\end{document}

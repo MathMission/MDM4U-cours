@@ -1,0 +1,92 @@
+\lecon{2.3}\titrelecon{Les mesures de dispersion}
+
+\partie{A}{Pourquoi mesurer la dispersion ?}
+
+\begin{diapo}{Même centre, distributions différentes}
+Les salaires des employés de deux entreprises :\par\smallskip
+\begin{deuxcol}
+\textbf{Entreprise A :} 40 000 \$, 45 000 \$, 45 000 \$, 45 000 \$, 50 000 \$\par
+{\small Moyenne : 45 000 \$ \quad Médiane : 45 000 \$ \quad Mode : 45 000 \$}
+\autrecol
+\textbf{Entreprise B :} 10 000 \$, 45 000 \$, 45 000 \$, 55 000 \$, 70 000 \$\par
+{\small Moyenne : 45 000 \$ \quad Médiane : 45 000 \$ \quad Mode : 45 000 \$}
+\end{deuxcol}\par\medskip
+De quelle façon décrirais-tu la différence entre ces deux ensembles ?
+\rep{24pt}{Les trois mesures de tendance centrale sont égales, mais les salaires de l'entreprise B sont beaucoup plus dispersés.}
+\begin{aretenir}[Mesures de dispersion]
+Une description complète d'un ensemble de données exige des mesures tant du \blanc{1.6cm}{centre} que de la \blanc{2.2cm}{dispersion}. Les mesures de dispersion sont : l'\blanc{1.8cm}{étendue}, les quartiles et l'écart interquartile, la \blanc{1.8cm}{variance} et l'écart type.
+\end{aretenir}
+\end{diapo}
+
+\partie{B}{L'étendue, les quartiles et l'écart interquartile}
+
+\begin{diapo}{L'étendue et les quartiles}
+L'\textbf{étendue} est la différence entre la valeur la plus \blanc{1.6cm}{grande} et la plus \blanc{1.6cm}{petite}.\par\smallskip
+Les \textbf{quartiles} divisent un ensemble ordonné en \blanc{1.6cm}{quatre} parties égales :
+\begin{itemize}\setlength\itemsep{0pt}
+\item $Q_2$ : la \blanc{1.8cm}{médiane} de l'ensemble ;
+\item $Q_1$ : la médiane de la moitié \blanc{2cm}{inférieure} ; \ $Q_3$ : la médiane de la moitié \blanc{2cm}{supérieure}.
+\end{itemize}
+L'\textbf{écart interquartile} $Q_3-Q_1$ mesure la dispersion de la \blanc{2.6cm}{moitié centrale} des données.
+\begin{exemple}[]
+Pour l'ensemble 6, 47, 49, 15, 43, 41, 7, 39, 43, 43, 36, trouve l'étendue, les quartiles et l'écart interquartile.
+\rep{32pt}{En ordre : 6, 7, 15, 36, 39, \textbf{41}, 43, 43, 43, 47, 49. \ Étendue : $49-6=43$.\par $Q_2=41$ ; $Q_1=15$ (médiane de 6, 7, 15, 36, 39) ; $Q_3=43$ ; écart interquartile : $43-15=28$.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Le diagramme de quartiles}
+Le diagramme de quartiles (boîte à moustaches) permet de visualiser l'étendue, les quartiles et l'écart interquartile.\par
+\begin{center}\begin{tikzpicture}[x=0.17cm]
+\draw[->] (0,0)--(55,0); \foreach \v in {0,10,...,50}{\draw (\v,0.1)--(\v,-0.1) node[below,font=\scriptsize]{\v};}
+\draw[thick,sarcelle] (6,1)--(15,1); \draw[thick,sarcelle] (43,1)--(49,1);
+\draw[thick,sarcelle,fill=papier] (15,0.6) rectangle (43,1.4); \draw[thick,sarcelle] (41,0.6)--(41,1.4);
+\draw[sarcelle] (6,0.8)--(6,1.2); \draw[sarcelle] (49,0.8)--(49,1.2);
+\node[font=\scriptsize,above] at (6,1.2) {min};\node[font=\scriptsize,above] at (15,1.4) {$Q_1$};\node[font=\scriptsize,above] at (41,1.4) {$Q_2$};
+\node[font=\scriptsize,above] at (44.5,1.4) {$Q_3$};\node[font=\scriptsize,above] at (49,1.2) {max};
+\end{tikzpicture}\end{center}
+Identifie sur ce diagramme :\par
+a) la valeur minimale et la valeur maximale \hfill \blanc{4.4cm}{6 et 49}\par
+b) l'étendue \hfill \blanc{4.4cm}{43}\par
+c) la médiane, $Q_1$ et $Q_3$ \hfill \blanc{4.4cm}{41 ; 15 ; 43}\par
+d) l'écart interquartile (la longueur de la boîte) \hfill \blanc{4.4cm}{28}
+\end{diapo}
+
+\partie{C}{La variance et l'écart type}
+
+\begin{diapo}{L'écart type}
+Un \textbf{écart} est la distance qui sépare une valeur de la \blanc{1.8cm}{moyenne} : $x_i-\bar x$.\par\smallskip
+L'\textbf{écart type} est une mesure de la dispersion des données autour de la moyenne :
+\begin{itemize}\setlength\itemsep{0pt}
+\item si la plupart des valeurs sont proches de la moyenne, l'écart type est \blanc{1.6cm}{petit} ;
+\item si les valeurs sont très dispersées, l'écart type est \blanc{1.6cm}{grand}.
+\end{itemize}
+\begin{aretenir}[Calculer l'écart type]
+1) Trouve la \blanc{1.8cm}{moyenne}. \quad 2) Soustrais la moyenne de chaque valeur. \quad 3) Élève chaque différence au \blanc{1.6cm}{carré}.\par
+4) Trouve la moyenne de ces carrés : c'est la \blanc{1.8cm}{variance}. \quad 5) Prends la \blanc{2.6cm}{racine carrée} : c'est l'écart type.\par\smallskip
+$\sigma^2=\dfrac{\sum(x_i-\bar x)^2}{n}$ \qquad $\sigma=\sqrt{\dfrac{\sum(x_i-\bar x)^2}{n}}$
+\end{aretenir}
+\end{diapo}
+
+\begin{diapo}{Calculer l'écart type : un exemple}
+\begin{exemple}[]
+Hana et Yassine posent des dalles pour une terrasse. Le tableau donne le nombre de dalles posées chaque heure.\par\smallskip
+{\footnotesize\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|c|c|c|c|c|}\hline
+Heure & 13 h–14 h & 14 h–15 h & 15 h–16 h & 16 h–17 h & 17 h–18 h & 18 h–19 h\\\hline
+Yassine & 34 & 41 & 40 & 38 & 38 & 45\\ Hana & 51 & 28 & 36 & 44 & 41 & 46\\\hline\end{tabular}}\par\smallskip
+a) Qui pose le plus grand nombre de dalles ? \rep{14pt}{Yassine : 236 dalles ; Hana : 246 dalles. Hana en pose le plus.}
+b) Calcule le nombre moyen de dalles posées par heure. \rep{14pt}{Yassine : $\bar x=\frac{236}6\approx39{,}3$ ; \ Hana : $\bar x=\frac{246}6=41$}
+c) Calcule l'écart type pour chaque personne. Que nous dit-il ?
+\rep{32pt}{Yassine : $\sigma\approx3{,}35$ ; \ Hana : $\sigma\approx7{,}39$. Yassine travaille à un rythme plus régulier ; le rythme de Hana varie beaucoup plus d'une heure à l'autre.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{L'écart type avec des fréquences}
+$\sigma=\sqrt{\dfrac{\sum f_i(x_i-\bar x)^2}{\sum f_i}}$
+\begin{exemple}[]
+Le personnel d'une compagnie de chemin de fer a compté les sachets d'arachides de 31 petits sachets.\par\smallskip
+{\footnotesize\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|c|c|c|c|c|}\hline Arachides par sachet & 28 & 29 & 30 & 31 & 32 & 33\\\hline Fréquence & 2 & 5 & 10 & 9 & 4 & 1\\\hline\end{tabular}}\par\smallskip
+Quel est l'écart type de cet ensemble de données ?
+\rep{40pt}{$\bar x=\dfrac{28(2)+29(5)+30(10)+31(9)+32(4)+33(1)}{31}=\dfrac{941}{31}\approx30{,}35$\par
+$\sigma=\sqrt{\dfrac{\sum f_i(x_i-\bar x)^2}{31}}=\sqrt{\dfrac{43{,}10}{31}}\approx1{,}18$ arachide}
+\end{exemple}
+\end{diapo}

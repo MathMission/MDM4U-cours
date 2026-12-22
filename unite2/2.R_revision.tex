@@ -1,0 +1,75 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 2}\titrelecon{Révision — Statistiques à une et à deux variables}\typedoc{Révision}\credit{N. Turpin}
+\begin{document}
+
+\begin{question}Encercle les propriétés de la distribution normale.\par
+a) La moyenne est plus grande que la médiane. \quad b) La moyenne, la médiane et le mode sont égaux.\par
+c) Elle est aussi appelée loi normale. \quad d) 50 \% des données sont à moins d'un écart type de la moyenne.\par
+e) Toutes les données sont à moins de trois écarts types de la moyenne. \quad f) Elle est symétrique.\par
+g) 95 \% des données sont à deux écarts types ou moins de la moyenne.
+\rep{24pt}{b), c), f) et g). \ (d : c'est 68 \% ; e : 99,7 \%, pas toutes.)}
+\end{question}
+
+\begin{question}Détermine la moyenne, la médiane et le mode. Arrondis à l'unité.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|*{6}{c|}}\hline Valeur & 35 & 37 & 45 & 50 & 52 & 53\\\hline Effectif & 3 & 9 & 6 & 9 & 5 & 7\\\hline\end{tabular}}\end{center}
+\rep{30pt}{$n=39$ ; $\bar x=\frac{1789}{39}\approx46$ ; médiane (20\textsuperscript{e} donnée) : 50 ; modes : 37 et 50 (bimodale).}
+\end{question}
+
+\begin{question}Examine l'ensemble de données ci-dessous.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|*{6}{c|}}\hline Masse (g) & [10, 16[ & [16, 22[ & [22, 28[ & [28, 34[ & [34, 40[ & [40, 46[\\\hline Effectif & 5 & 4 & 6 & 11 & 12 & 10\\\hline\end{tabular}}\end{center}
+a) Détermine la moyenne, l'intervalle médian et l'intervalle modal. Arrondis à l'unité.
+\rep{30pt}{Avec les points milieux : $\bar x=\frac{1506}{48}\approx31$ g ; médiane (24\textsuperscript{e}--25\textsuperscript{e} données) dans $[28, 34[$ ; intervalle modal : $[34, 40[$.}
+b) D'après ces mesures, de quel genre de distribution s'agit-il ? Justifie.
+\rep{30pt}{Asymétrique à gauche : la moyenne est plus petite que la médiane et le mode ; la queue est du côté des petites masses.}
+\end{question}
+
+\begin{question}L'ensemble suivant représente un \textbf{échantillon}.\par\smallskip
+\begin{center}{\small 74, 126, 80, 166, 156, 82, 54, 63, 67, 121, 128, 66, 139, 133, 52, 117, 59, 71, 163, 90}\end{center}
+Détermine : a) la moyenne \ b) la médiane \ c) le mode \ d) les valeurs minimale et maximale \ e) l'étendue \ f) les trois quartiles \ g) l'écart interquartile \ h) la variance, au centième \ i) l'écart type, au centième
+\rep{50pt}{a) $\frac{2007}{20}=100{,}35$ \quad b) 86 \quad c) aucun \quad d) 52 et 166 \quad e) 114\par
+f) $Q_1=66{,}5$ ; $Q_2=86$ ; $Q_3=130{,}5$ \quad g) 64\par
+h) échantillon : $s^2\approx1490{,}24$ \quad i) $s\approx38{,}60$ \ (population : 1415,73 et 37,63)}
+\end{question}
+
+\begin{question}Calcule la cote $z$ de chaque valeur. Arrondis au centième.\par
+a) $\mu=65$, $\sigma=4$ : \ i) $x=80$ \ ii) $x=55$ \ iii) $x=65$ \qquad b) $\mu=45$, $\sigma=11{,}5$ : \ i) $x=20$ \ ii) $x=2$ \ iii) $x=46$
+\rep{24pt}{a) 3,75 ; $-2{,}5$ ; 0 \qquad b) $-2{,}17$ ; $-3{,}74$ ; 0,09}
+\end{question}
+
+\begin{question}Le bébé de Manon pèse 8,18 kg à 4 mois, ce qui le place au 97\textsuperscript{e} centile. Dans un groupe de 1200 bébés, combien ont une masse supérieure à la sienne ?
+\rep{20pt}{3 \% des bébés : $0{,}03\times1200=36$ bébés.}
+\end{question}
+
+\begin{question}Un élève veut se classer au 90\textsuperscript{e} centile à un test normalisé. La moyenne est de 325 et l'écart type, de 75. Quelle note doit-il obtenir ?
+\rep{24pt}{$z\approx1{,}28$ ; $x=325+1{,}28(75)\approx421$.}
+\end{question}
+
+\begin{question}La moyenne des élèves d'une école est de 66 \% avec un écart type de 11 \%. On suppose une distribution normale. Quel pourcentage des élèves a une moyenne :\par
+a) de 60 \% ou moins ? \quad b) entre 85 \% et 90 \% ? \quad c) de 90 \% ou plus ? \quad d) de moins de 20 \% ?\par
+Fais ce numéro avec un tableur (\texttt{LOI.NORMALE.N}) ou Desmos (\texttt{normalcdf}).
+\rep{30pt}{a) $z\approx-0{,}55$ : 29,3 \% \quad b) $z$ de 1,73 à 2,18 : 2,7 \% \quad c) $z\approx2{,}18$ : 1,5 \% \quad d) $z\approx-4{,}18$ : environ 0 \%}
+\end{question}
+
+\begin{question}La musique est-elle un loisir réservé aux plus fortunés ? Mélanie a recueilli des données auprès d'un échantillon aléatoire d'élèves de son école.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\setlength{\tabcolsep}{4pt}\begin{tabular}{|l|*{10}{c|}}\hline Collection (nombre de chansons achetées) & 11 & 24 & 65 & 43 & 86 & 67 & 29 & 55 & 92 & 71\\\hline Temps d'écoute (h/semaine) & 5 & 7 & 17 & 14 & 21 & 14 & 13 & 26 & 30 & 19\\\hline Emploi à temps partiel (h/semaine) & 10 & 12 & 25 & 20 & 14 & 15 & 20 & 0 & 30 & 18\\\hline\end{tabular}}\end{center}
+a) Détermine la moyenne, la médiane et l'écart type de chaque variable.
+\rep{36pt}{Collection : 54,3 ; 60 ; 25,6 \quad Écoute : 16,6 ; 15,5 ; 7,4 \quad Emploi : 16,4 ; 16,5 ; 7,9 \ (écarts types de population)}
+b) Pour chacune des trois paires de variables, trace le diagramme de dispersion avec un tableur et calcule $r$ et $r^2$. Interprète et tire une conclusion.
+\rep{60pt}{Collection et écoute : $r\approx0{,}83$, $r^2\approx0{,}70$ : corrélation positive forte.\par
+Emploi et collection : $r\approx0{,}40$, $r^2\approx0{,}16$ : corrélation positive faible.\par
+Emploi et écoute : $r\approx0{,}21$, $r^2\approx0{,}04$ : corrélation très faible.\par
+Conclusion : les élèves qui écoutent beaucoup de musique en achètent plus, mais le revenu d'un emploi explique peu la taille de la collection : la musique ne semble pas réservée aux plus fortunés.}
+\end{question}
+
+\begin{reponses}
+\item b, c, f, g
+\item 46 ; 50 ; 37 et 50
+\item a) 31 ; [28, 34[ ; [34, 40[ b) asymétrique à gauche
+\item a) 100,35 b) 86 c) aucun d) 52, 166 e) 114 f) 66,5 ; 86 ; 130,5 g) 64 h) 1490,24 i) 38,60
+\item a) 3,75 ; $-2{,}5$ ; 0 b) $-2{,}17$ ; $-3{,}74$ ; 0,09
+\item 36
+\item 421
+\item a) 29,3 \% b) 2,7 \% c) 1,5 \% d) 0 \%
+\item $r$ : 0,83 ; 0,40 ; 0,21
+\end{reponses}
+\end{document}

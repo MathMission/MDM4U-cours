@@ -1,0 +1,36 @@
+\documentclass{mmebernatchez}
+\lecon{2.5}\titrelecon{Les distributions à deux variables}\typedoc{Devoir}
+\newcommand{\nuage}[5]{\begin{center}\begin{tikzpicture}\begin{axis}[width=9cm,height=5cm,axis x line*=bottom,axis y line*=left,ticklabel style={font=\scriptsize},xlabel={\scriptsize #1},ylabel={\scriptsize #2},#3]
+\addplot[only marks,mark=*,mark size=1.6pt,reponse] coordinates {#4};\addplot[reponse,thick,domain=\pgfkeysvalueof{/pgfplots/xmin}:\pgfkeysvalueof{/pgfplots/xmax}] {#5};\end{axis}\end{tikzpicture}\end{center}}
+\begin{document}
+Pour chaque ensemble de données : a) trace le diagramme de dispersion à l'aide d'un tableur ou de Desmos ; b) trace la droite la mieux ajustée et donne son équation ; c) donne le coefficient de corrélation $r$ et décris la corrélation (direction et force) ; d) interprète le résultat dans le contexte.
+
+\begin{question}La quantité d'essence vendue selon le prix.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|*{8}{c|}}\hline Prix (¢/L) & 54,5 & 55,0 & 55,9 & 56,3 & 58,4 & 59,2 & 60,2 & 62,3\\\hline Quantité vendue (L/h) & 186 & 178 & 172 & 150 & 177 & 112 & 102 & 83\\\hline\end{tabular}}\end{center}
+\rep{170pt}{\nuage{Prix (¢/L)}{Quantité (L/h)}{xmin=54,xmax=63,ymin=60,ymax=200}{(54.5,186)(55.0,178)(55.9,172)(56.3,150)(58.4,177)(59.2,112)(60.2,102)(62.3,83)}{-13.157*x+904.51}
+$y\approx-13{,}16x+904{,}5$ ; $r\approx-0{,}90$ : corrélation négative forte. Plus le prix augmente, moins on vend d'essence : environ 13 L/h de moins par cent de plus.}
+\end{question}
+
+\begin{question}La taille et la masse d'un groupe de pompiers volontaires.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|*{7}{c|}}\hline Taille (cm) & 180 & 188 & 175 & 166 & 186 & 153 & 174\\\hline Masse (kg) & 94 & 91 & 85 & 76 & 85 & 86 & 78\\\hline\end{tabular}}\end{center}
+\rep{170pt}{\nuage{Taille (cm)}{Masse (kg)}{xmin=150,xmax=192,ymin=70,ymax=100}{(180,94)(188,91)(175,85)(166,76)(186,85)(153,86)(174,78)}{0.215*x+47.49}
+$y\approx0{,}22x+47{,}5$ ; $r\approx0{,}41$ : corrélation positive faible. La taille explique peu la masse dans ce petit groupe ($r^2\approx0{,}16$) ; le pompier de 153 cm et 86 kg affaiblit le lien.}
+\end{question}
+
+\begin{question}Les points marqués selon les minutes de jeu, pour une équipe de basketball.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\setlength{\tabcolsep}{4pt}\begin{tabular}{|l|*{11}{c|}}\hline Minutes & 151 & 19 & 164 & 87 & 135 & 111 & 54 & 163 & 192 & 98 & 71\\\hline Points & 50 & 11 & 38 & 28 & 39 & 39 & 8 & 61 & 52 & 33 & 26\\\hline\end{tabular}}\end{center}
+\rep{170pt}{\nuage{Minutes de jeu}{Points marqués}{xmin=0,xmax=200,ymin=0,ymax=70}{(151,50)(19,11)(164,38)(87,28)(135,39)(111,39)(54,8)(163,61)(192,52)(98,33)(71,26)}{0.279*x+3.42}
+$y\approx0{,}28x+3{,}4$ ; $r\approx0{,}91$ : corrélation positive forte. Plus un joueur joue, plus il marque : environ 0,28 point par minute.}
+\end{question}
+
+\begin{question}Un chercheur remarque une forte corrélation positive entre le nombre de ventes de crème glacée et le nombre de coups de soleil dans une ville. Peut-on conclure que la crème glacée cause les coups de soleil ? Explique.
+\rep{40pt}{Non : une corrélation ne prouve pas une causalité. Une troisième variable, la chaleur et le soleil en été, fait augmenter les deux.}
+\end{question}
+
+\begin{reponses}
+\item $y\approx-13{,}16x+904{,}5$ ; $r\approx-0{,}90$
+\item $y\approx0{,}22x+47{,}5$ ; $r\approx0{,}41$
+\item $y\approx0{,}28x+3{,}4$ ; $r\approx0{,}91$
+\item Non : une variable cachée.
+\end{reponses}
+\end{document}

@@ -1,0 +1,82 @@
+\lecon{2.4B}\titrelecon{L'écart réduit (cote z)}
+
+\partie{A}{Les cotes z}
+
+\begin{diapo}{Journée de neige}
+\begin{deuxcol}[0.55]
+\begin{tikzpicture}[x=1.15cm,y=2.6cm]
+\fill[papier] plot[domain=-3:3,samples=60] (\x,{exp(-\x*\x/2)}) -- (3,0) -- (-3,0) -- cycle;
+\draw[sarcelle,thick] plot[domain=-3:3,samples=60] (\x,{exp(-\x*\x/2)});
+\draw (-3.2,0)--(3.2,0);
+\fill[bleu] (0,1.05) circle (2pt) node[above,font=\scriptsize]{Ben};
+\fill[soleil!80!black] (2.67,0.05) circle (2pt) node[above,font=\scriptsize]{Max};
+\draw[<->,bleu] (-3,-0.15)--(0,-0.15) node[midway,below,font=\scriptsize]{7 m};
+\draw[<->,soleil!80!black] (-3,-0.4)--(2.67,-0.4) node[midway,below,font=\scriptsize]{11 m};
+\end{tikzpicture}
+\autrecol[0.42]
+Ben et Max pellettent un gros tas de neige. Ben est tout en haut ; Max est loin, sur le côté.\par\smallskip
+Un bâton de hockey mesure 1,5 m. Combien de bâtons de hockey séparent Ben et Max ?
+\rep{40pt}{$\dfrac{11-7}{1{,}5}\approx2{,}7$ bâtons de hockey.}
+\end{deuxcol}\par\medskip
+\textbf{Maintenant, en statistique :} tas de neige $\rightarrow$ \blanc{2.4cm}{courbe normale} ; \ Ben $\rightarrow$ la \blanc{1.8cm}{moyenne} $\bar x$ ; \ Max $\rightarrow$ une valeur $x$ ; \ bâton de hockey $\rightarrow$ l'\blanc{2cm}{écart type} $\sigma$.
+\end{diapo}
+
+\begin{diapo}{L'écart réduit (cote z)}
+\begin{aretenir}[Écart réduit]
+L'écart réduit $z$ représente le \blanc{1.6cm}{nombre} d'écarts types qui séparent une valeur $x$ de la moyenne $\bar x$ :
+\[z=\frac{x-\bar x}{\sigma}\]
+Si $z>0$, la valeur est \blanc{2cm}{au-dessus} de la moyenne ; si $z<0$, elle est \blanc{2cm}{au-dessous} ; si $z=0$, $x=\bar x$.
+\end{aretenir}
+La \textbf{distribution normale centrée réduite} $N(0,1^2)$ a une moyenne de \blanc{0.6cm}{0} et un écart type de \blanc{0.6cm}{1}. On l'utilise pour \blanc{2.2cm}{comparer} des données qui viennent de distributions normales différentes. \ Rappel : pour 99,7 \% des valeurs, $-3\le z\le3$.
+\end{diapo}
+
+\begin{diapo}{Calculer des cotes z}
+\begin{exemple}[]
+Pour la distribution $X\sim N(14,4^2)$, détermine le nombre d'écarts types qui séparent chaque valeur de la moyenne.\par
+a) $x=11$ \rep{18pt}{$z=\dfrac{11-14}{4}=-0{,}75$ : 0,75 écart type au-dessous de la moyenne.}
+b) $x=21{,}5$ \rep{18pt}{$z=\dfrac{21{,}5-14}{4}=1{,}875$ : 1,875 écart type au-dessus de la moyenne.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Comparer à l'aide des cotes z}
+\begin{exemple}[]
+Carl a obtenu 84 à son cours de maths ; la moyenne de sa classe est 74 avec un écart type de 8. Laurence a obtenu 83 dans une autre classe, où la moyenne est 70 avec un écart type de 9,8. Qui a la meilleure note relativement à sa classe ?
+\rep{26pt}{Carl : $z=\frac{84-74}{8}=1{,}25$. \ Laurence : $z=\frac{83-70}{9{,}8}\approx1{,}33$. Laurence a un résultat légèrement supérieur à celui de Carl.}
+\end{exemple}
+\begin{exemple}[]
+Trois finalistes à la bourse « Les mathématiques, j'aime ça ! » viennent d'écoles différentes. Adrien a 87 \% (classe : $N(71;6{,}3^2)$), Maxine a 88 \% (classe : $N(65;8{,}1^2)$) et Jasmin a 86 \% (classe : $N(72;4{,}6^2)$). Qui devrait recevoir la bourse ?
+\rep{26pt}{Adrien : $z\approx2{,}5$ ; Maxine : $z\approx2{,}8$ ; Jasmin : $z\approx3{,}0$. Même si Maxine a la meilleure note, Jasmin se situe à 3 écarts types au-dessus de la moyenne : il devrait recevoir la bourse.}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{Les centiles}
+
+\begin{diapo}{Le centile}
+Le \textbf{rang centile} indique le \blanc{2.4cm}{pourcentage} des données \blanc{3.2cm}{inférieures ou égales} à une valeur. On l'utilise pour déterminer le pourcentage de la population (ou la probabilité) inférieur ou égal à $z$.\par\smallskip
+On l'obtient à l'aide du \blanc{4.2cm}{tableau des écarts réduits} ou de la technologie (Desmos : \texttt{normalcdf}).\par\medskip
+\begin{deuxcol}
+\begin{tikzpicture}[x=0.8cm,y=2.2cm]
+\fill[sarcelle!45] plot[domain=-3:0.8,samples=50] (\x,{exp(-\x*\x/2)}) -- (0.8,0) -- (-3,0) -- cycle;
+\draw[sarcelle,thick] plot[domain=-3.2:3.2,samples=60] (\x,{exp(-\x*\x/2)}); \draw (-3.3,0)--(3.3,0);
+\draw (0.8,0)--(0.8,-0.08) node[below,font=\scriptsize]{$z$};
+\end{tikzpicture}
+\autrecol
+\textbf{Conclusion}
+\begin{itemize}\setlength\itemsep{1pt}
+\item Plus le rang centile est \blanc{1.4cm}{élevé}, plus la donnée occupe une position élevée dans la distribution.
+\item Pour une aire \textbf{supérieure} à $z$ : $1-$ \blanc{2.6cm}{l'aire à gauche}.
+\end{itemize}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Exemple : le frisbee ultime}
+\begin{exemple}[]
+À une compétition de frisbee ultime, en moyenne 74 \% des disques lancés par un compétiteur sont attrapés, avec un écart type de 8 \%. Les données sont normalement distribuées. Détermine l'écart réduit et le pourcentage des compétiteurs dont le taux de passes réussies est :\par\smallskip
+a) inférieur ou égal à 93 \%
+\rep{22pt}{$z=\frac{93-74}{8}\approx2{,}38$ ; tableau : 0,9913. Environ 99,13 \% des compétiteurs (99\textsuperscript{e} centile).}
+b) entre 88 \% et 97 \%
+\rep{22pt}{$z_1=\frac{88-74}8=1{,}75$ : 0,9599 ; \ $z_2=\frac{97-74}8\approx2{,}88$ : 0,9980. \ $0{,}9980-0{,}9599=0{,}0381$, soit 3,81 \%.}
+c) supérieur à 90 \%
+\rep{22pt}{$z=\frac{90-74}8=2$ : 0,9772 ; \ $1-0{,}9772=0{,}0228$, soit 2,28 \%.}
+\end{exemple}
+\end{diapo}

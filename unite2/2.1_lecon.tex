@@ -1,0 +1,65 @@
+\lecon{2.1}\titrelecon{Les distributions des données}
+
+\partie{A}{Construire un histogramme}
+
+\begin{diapo}{Combien d'intervalles ?}
+La taille, en centimètres, des élèves de deux classes :\par\smallskip
+{\footnotesize 136, 156, 172, 160, 175, 186, 187, 122, 186, 157, 153, 130, 164, 143, 181, 186, 176, 184, 193, 136, 122, 120, 184, 186, 176, 181, 167, 164, 149, 186, 155, 192, 174, 184, 156, 164, 181, 186, 172, 181, 163, 190, 188, 174, 157, 152, 183, 171, 156}\par\smallskip
+\begin{aretenir}[Largeur d'un intervalle]
+\textbf{Étendue} $=$ valeur \blanc{1.6cm}{maximale} $-$ valeur \blanc{1.6cm}{minimale}\par\smallskip
+\textbf{Largeur d'un intervalle} $=\dfrac{\text{étendue}}{\text{nombre d'intervalles}}$, arrondie à l'entier \blanc{2cm}{supérieur}.
+\end{aretenir}
+\begin{exemple}[]
+Dresse un histogramme de ces données avec 6 intervalles.
+\rep{30pt}{Étendue : $193-120=73$ cm. \ Largeur : $73\div6\approx12{,}2$, donc 13 cm. \ Intervalles : $[120,133[$, $[133,146[$, $[146,159[$, $[159,172[$, $[172,185[$, $[185,198[$.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{L'histogramme des tailles}
+\begin{deuxcol}[0.4]
+{\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|c|c|}\hline Taille (cm) & Effectif\\\hline
+$[120,133[$ & \blanc{0.8cm}{4}\\ $[133,146[$ & \blanc{0.8cm}{3}\\ $[146,159[$ & \blanc{0.8cm}{9}\\
+$[159,172[$ & \blanc{0.8cm}{7}\\ $[172,185[$ & \blanc{0.8cm}{15}\\ $[185,198[$ & \blanc{0.8cm}{11}\\\hline
+Total & 49\\\hline\end{tabular}}\par\medskip
+{\small Dans Desmos : \texttt{histogram(L, 13)} trace l'histogramme de la liste $L$ avec des intervalles de largeur 13.}
+\autrecol[0.56]
+\montre{\begin{tikzpicture}\begin{axis}[width=7.6cm,height=5cm,ybar interval,ymin=0,ymax=16,xtick={120,133,...,198},ticklabel style={font=\scriptsize},axis x line*=bottom,axis y line*=left,xlabel={\scriptsize Taille (cm)},ylabel={\scriptsize Effectif},title={\scriptsize Taille des élèves de deux classes}]
+\addplot[fill=sarcelle!55,draw=sarcelle] coordinates {(120,4)(133,3)(146,9)(159,7)(172,15)(185,11)(198,0)};\end{axis}\end{tikzpicture}}
+\end{deuxcol}
+\end{diapo}
+
+\partie{B}{Les formes de distribution}
+
+\begin{diapo}{La forme d'une distribution}
+La \textbf{distribution} des fréquences est définie par la \blanc{1.8cm}{forme} générale de son histogramme ou de son diagramme à bandes.\par\medskip
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \i/\h in {0/2.2,1/1.4,2/0.7,3/0.6,4/1.3,5/2.3}{\fill[sarcelle!45] (\i*0.45,0) rectangle ++(0.45,\h*0.55);}
+\node[font=\small\bfseries] at (1.35,-0.4) {en U (bimodale)};
+\begin{scope}[xshift=3.8cm]\foreach \i/\h in {0/1.6,1/1.5,2/1.6,3/1.55,4/1.5,5/1.6}{\fill[bleu!45] (\i*0.45,0) rectangle ++(0.45,\h*0.55);}\node[font=\small\bfseries] at (1.35,-0.4) {uniforme};\end{scope}
+\begin{scope}[xshift=7.6cm]\foreach \i/\h in {0/0.3,1/0.9,2/1.9,3/2.3,4/1.8,5/0.9,6/0.3}{\fill[soleil] (\i*0.4,0) rectangle ++(0.4,\h*0.55);}\node[font=\small\bfseries] at (1.4,-0.4) {en cloche};\end{scope}
+\begin{scope}[xshift=11.4cm]\foreach \i/\h in {0/2.4,1/1.8,2/1.2,3/0.8,4/0.5,5/0.3,6/0.2}{\fill[indigo!50] (\i*0.4,0) rectangle ++(0.4,\h*0.55);}\node[font=\small\bfseries] at (1.4,-0.4) {asymétrique};\end{scope}
+\end{tikzpicture}\par\smallskip
+\begin{itemize}\setlength\itemsep{1pt}
+\item \textbf{En U :} un \blanc{1.6cm}{pic} à chaque extrémité. Ex. : le résultat d'un jeu de patience.
+\item \textbf{Uniforme :} les fréquences sont à peu près \blanc{1.8cm}{égales}. Ex. : les lancers d'un dé.
+\item \textbf{En cloche :} une fréquence \blanc{2cm}{maximale} au centre qui décroît de chaque côté. Ex. : la somme de deux dés.
+\item \textbf{Asymétrique :} les grandes fréquences sont \blanc{1.8cm}{proches} d'une extrémité.
+\end{itemize}
+\end{diapo}
+
+\begin{diapo}{Asymétrique à droite ou à gauche ?}
+\begin{deuxcol}
+\begin{tikzpicture}\foreach \i/\h in {0/2.4,1/1.8,2/1.2,3/0.8,4/0.5,5/0.3,6/0.2}{\fill[indigo!50] (\i*0.5,0) rectangle ++(0.5,0.7*\h);}\draw[->] (2.4,1.1)--(3.4,0.6);\end{tikzpicture}\par
+Asymétrique \blanc{2.2cm}{à droite} : la « queue » s'étire vers la \blanc{1.6cm}{droite}.\par\smallskip
+{\small Ex. : les résultats d'une partie de solitaire, le revenu des familles.}
+\autrecol
+\begin{tikzpicture}\foreach \i/\h in {0/0.2,1/0.3,2/0.5,3/0.8,4/1.2,5/1.8,6/2.4}{\fill[indigo!50] (\i*0.5,0) rectangle ++(0.5,0.7*\h);}\draw[->] (1.2,1.1)--(0.2,0.6);\end{tikzpicture}\par
+Asymétrique \blanc{2.2cm}{à gauche} : la « queue » s'étire vers la \blanc{1.6cm}{gauche}.\par\smallskip
+{\small Ex. : les notes d'un test facile, l'âge au décès.}
+\end{deuxcol}\par\smallskip
+\begin{exemple}[]
+Quelle forme de distribution attends-tu ? a) La taille de tous les élèves de 12\textsuperscript{e} année. b) Le nombre de minutes de retard des autobus.
+\rep{26pt}{a) En cloche (la plupart des tailles près de la moyenne). \ b) Asymétrique à droite (beaucoup de petits retards, quelques longs retards).}
+\end{exemple}
+\end{diapo}

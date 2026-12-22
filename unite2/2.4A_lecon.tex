@@ -1,0 +1,99 @@
+\lecon{2.4A}\titrelecon{La distribution normale}
+
+\partie{A}{Commençons par un exemple}
+
+\begin{diapo}{Estimer la taille d'un enseignant}
+Marc a demandé à 30 camarades d'estimer la taille, en centimètres, d'un de ses enseignants.\par\smallskip
+{\footnotesize\renewcommand{\arraystretch}{1.05}\begin{tabular}{|*{10}{c|}}\hline
+183 & 183 & 174 & 212 & 178 & 207 & 186 & 178 & 204 & 172\\ 189 & 183 & 184 & 190 & 184 & 168 & 190 & 180 & 183 & 190\\ 185 & 162 & 200 & 206 & 196 & 187 & 204 & 185 & 206 & 175\\\hline\end{tabular}}\par\smallskip
+a) À l'aide de la technologie, calcule la moyenne et l'écart type. \rep{14pt}{$\bar x\approx187{,}5$ cm ; \ $\sigma\approx12{,}1$ cm}
+b) Crée un histogramme (intervalles de largeur 8, à partir de 162).
+\rep{90pt}{\begin{tikzpicture}\begin{axis}[width=7cm,height=3.6cm,ybar interval,ymin=0,ymax=12,xtick={162,170,...,218},ticklabel style={font=\tiny},axis x line*=bottom,axis y line*=left]
+\addplot[fill=reponse!25,draw=reponse] coordinates {(162,2)(170,3)(178,11)(186,6)(194,2)(202,5)(210,1)(218,0)};\end{axis}\end{tikzpicture}}
+\end{diapo}
+
+\begin{diapo}{Avec 120 estimations de plus}
+\begin{deuxcol}
+\begin{tikzpicture}\begin{axis}[width=7cm,height=4.6cm,ymin=0,ymax=52,xtick={154,170,186,202,218},ticklabel style={font=\scriptsize},axis x line*=bottom,axis y line*=left,xlabel={\scriptsize Taille estimée (cm)},ylabel={\scriptsize Nombre d'estimations}]
+\addplot[ybar interval,fill=soleil!60,draw=soleil!80!black] coordinates {(154,5)(162,6)(170,22)(178,38)(186,45)(194,22)(202,8)(210,4)(218,0)};
+\addplot[bleu,thick,domain=154:218,samples=80] {45.5*exp(-((x-187.5)^2)/(2*12.1^2))};
+\end{axis}\end{tikzpicture}
+\autrecol
+Marc recueille 120 autres estimations. L'histogramme prend une forme de \blanc{1.8cm}{cloche}.\par\smallskip
+Si on trace une courbe lisse aux extrémités supérieures des bandes, on obtient une courbe \blanc{2cm}{normale}.\par\smallskip
+Avec un plus \blanc{1.6cm}{grand} nombre de données et des intervalles plus petits, la courbe serait parfaitement symétrique.
+\end{deuxcol}
+\end{diapo}
+
+\partie{B}{La distribution normale}
+
+\begin{diapo}{Qu'est-ce que la distribution normale ?}
+Une distribution \blanc{2.2cm}{symétrique}, en forme de \blanc{1.6cm}{cloche}. On la retrouve partout : tailles, masses, résultats d'examens, durées de vie…\par\smallskip
+\begin{deuxcol}
+\begin{tikzpicture}\begin{axis}[width=6.6cm,height=3.8cm,axis lines=none,domain=-3.3:3.3,samples=80,ymin=0]
+\addplot[sarcelle,thick,fill=papier] {exp(-x^2/2)} \closedcycle;\draw[dashed,soleil!80!black,thick] (axis cs:0,0)--(axis cs:0,1);
+\draw[<->] (axis cs:0,0.6)--(axis cs:1,0.6) node[midway,above,font=\scriptsize]{$\sigma$};\node[font=\scriptsize] at (axis cs:0,-0.08) {$\bar x$};
+\end{axis}\end{tikzpicture}
+\autrecol
+La \textbf{position} de la courbe est définie par la \blanc{2cm}{moyenne}.\par\smallskip
+Sa \textbf{largeur} est définie par l'\blanc{2.2cm}{écart type}.\par\smallskip
+Plus l'écart type est grand, plus les données sont \blanc{2cm}{dispersées} et plus la courbe est aplatie.\par\smallskip
+Si la moyenne change, la courbe subit une \blanc{2.4cm}{translation} horizontale.
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Les propriétés de la distribution normale}
+\begin{itemize}\setlength\itemsep{2pt}
+\item Elle est \blanc{2.2cm}{symétrique} : la moyenne, la \blanc{1.8cm}{médiane} et le \blanc{1.4cm}{mode} sont égaux et définissent l'axe de symétrie.
+\item Elle a une forme de \blanc{1.6cm}{cloche} : un maximum au centre et une décroissance de chaque côté.
+\item L'aire totale sous la courbe est \blanc{0.8cm}{1} (100 \%). Le pourcentage des données entre deux valeurs est l'\blanc{1.2cm}{aire} sous la courbe entre ces valeurs.
+\end{itemize}
+\begin{aretenir}[La règle 68 – 95 – 99,7]
+Environ \blanc{1.2cm}{68 \%} des données sont à moins d'\textbf{un} écart type de la moyenne ;\par
+environ \blanc{1.2cm}{95 \%}, à moins de \textbf{deux} écarts types ; \ environ \blanc{1.4cm}{99,7 \%}, à moins de \textbf{trois} écarts types.
+\end{aretenir}
+\textbf{Notation :} $X\sim N(\bar x,\sigma^2)$ \quad Ex. : $X\sim N(174,12)$ : moyenne 174 et \blanc{1.6cm}{variance} 12.
+\end{diapo}
+
+\begin{diapo}{À connaître par cœur}
+\begin{center}\begin{tikzpicture}[x=1.7cm,y=9cm,declare function={f(\t)=exp(-(\t)^2/2)/sqrt(2*pi);}]
+\fill[soleil!90] plot[domain=-1:1,samples=40] (\x,{f(\x)}) -- (1,0) -- (-1,0) -- cycle;
+\fill[soleil!55] plot[domain=1:2,samples=30] (\x,{f(\x)}) -- (2,0) -- (1,0) -- cycle;
+\fill[soleil!55] plot[domain=-2:-1,samples=30] (\x,{f(\x)}) -- (-1,0) -- (-2,0) -- cycle;
+\fill[soleil!25] plot[domain=2:3,samples=30] (\x,{f(\x)}) -- (3,0) -- (2,0) -- cycle;
+\fill[soleil!25] plot[domain=-3:-2,samples=30] (\x,{f(\x)}) -- (-2,0) -- (-3,0) -- cycle;
+\draw[sarcelle,thick] plot[domain=-3.6:3.6,samples=120] (\x,{f(\x)});
+\draw (-3.7,0)--(3.7,0);
+\foreach \k in {-3,...,3}{\draw[encre!40] (\k,0)--(\k,{f(\k)});}
+\node[font=\small] at (-0.5,0.15) {\blanc{1cm}{34 \%}};\node[font=\small] at (0.5,0.15) {\blanc{1cm}{34 \%}};
+\node[font=\small] at (-1.5,0.045) {\blanc{1.1cm}{13,5 \%}};\node[font=\small] at (1.5,0.045) {\blanc{1.1cm}{13,5 \%}};
+\node[font=\small] at (-2.5,0.07) {\blanc{1.1cm}{2,35 \%}};\node[font=\small] at (2.5,0.07) {\blanc{1.1cm}{2,35 \%}};
+\node[font=\small] at (-3.4,0.03) {\blanc{1.1cm}{0,15 \%}};\node[font=\small] at (3.4,0.03) {\blanc{1.1cm}{0,15 \%}};
+\node[font=\scriptsize,below] at (-3,0) {$\bar x-3\sigma$};\node[font=\scriptsize,below] at (-2,0) {$\bar x-2\sigma$};\node[font=\scriptsize,below] at (-1,0) {$\bar x-\sigma$};
+\node[font=\scriptsize,below] at (0,0) {$\bar x$};\node[font=\scriptsize,below] at (1,0) {$\bar x+\sigma$};\node[font=\scriptsize,below] at (2,0) {$\bar x+2\sigma$};\node[font=\scriptsize,below] at (3,0) {$\bar x+3\sigma$};
+\end{tikzpicture}\end{center}
+\end{diapo}
+
+\partie{C}{Applications}
+
+\begin{diapo}{Exemple : les montagnes russes}
+\begin{exemple}[]
+Fatima conçoit des montagnes russes. Elle veut que le circuit convienne à 95 \% de la population. En Amérique du Nord, la masse moyenne d'un adulte est de 71,8 kg et l'écart type, de 13,6 kg.\par
+a) Quel est l'intervalle de masses dont elle doit tenir compte ?
+\rep{18pt}{95 \% : $\bar x\pm2\sigma$ : $71{,}8-2(13{,}6)=44{,}6$ et $71{,}8+2(13{,}6)=99{,}0$. Entre 44,6 kg et 99,0 kg.}
+b) Si elle voulait satisfaire 99,7 \% de la population, quel serait cet intervalle ?
+\rep{18pt}{$\bar x\pm3\sigma$ : entre $71{,}8-40{,}8=31{,}0$ kg et $71{,}8+40{,}8=112{,}6$ kg.}
+c) Quels problèmes pourrait causer l'hypothèse de Fatima ?
+\rep{24pt}{Elle ne tient pas compte de la différence entre les hommes et les femmes : deux groupes, deux courbes normales différentes.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Exemple : des pourcentages}
+\begin{exemple}[]
+Pour $X\sim N(50,25)$, détermine le pourcentage des données. Dessine la courbe et ombre la région.\par\smallskip
+$\bar x=50$ et $\sigma^2=25$, donc $\sigma=$ \blanc{0.8cm}{5}.\par\smallskip
+a) $X>55$ \rep{16pt}{$55=\bar x+\sigma$ : $50\,\%-34\,\%=16\,\%$}
+b) $40<X<65$ \rep{16pt}{$40=\bar x-2\sigma$ et $65=\bar x+3\sigma$ : $47{,}5\,\%+49{,}85\,\%=97{,}35\,\%$}
+c) $X<40$ \rep{16pt}{$40=\bar x-2\sigma$ : $50\,\%-47{,}5\,\%=2{,}5\,\%$}
+\end{exemple}
+\end{diapo}

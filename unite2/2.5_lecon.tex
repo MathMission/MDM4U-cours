@@ -1,0 +1,62 @@
+\lecon{2.5}\titrelecon{Les distributions à deux variables}
+
+\partie{A}{Le diagramme de dispersion}
+
+\begin{diapo}{Le diagramme de dispersion}
+Le diagramme de dispersion (nuage de points) représente graphiquement des données définies par \blanc{1.6cm}{deux} variables : la variable \blanc{2.6cm}{indépendante} ($x$) et la variable \blanc{2.4cm}{dépendante} ($y$). Il permet d'explorer des données, de révéler des \blanc{2cm}{tendances} et de faire des \blanc{2cm}{prévisions}.\par\medskip
+Lorsque le changement d'une variable est proportionnel au changement de l'autre, on parle de \blanc{3.6cm}{corrélation linéaire}.
+\begin{center}
+\begin{tikzpicture}[x=0.28cm,y=0.28cm]
+\draw[->] (0,0)--(10,0);\draw[->] (0,0)--(0,9);
+\foreach \p in {(1,1.5),(2,2.2),(2.8,3.4),(3.5,3),(4.3,4.6),(5,4.4),(5.8,5.9),(6.6,6.1),(7.4,7.3),(8.3,7.8)}{\fill[sarcelle] \p circle (3pt);}
+\node[font=\scriptsize] at (5,-1.2) {positive};
+\begin{scope}[xshift=4cm]\draw[->] (0,0)--(10,0);\draw[->] (0,0)--(0,9);
+\foreach \p in {(1,8),(2,7.1),(2.9,7.3),(3.7,5.8),(4.4,5.6),(5.2,4.4),(6,4.2),(6.8,2.9),(7.6,2.6),(8.4,1.5)}{\fill[bleu] \p circle (3pt);}
+\node[font=\scriptsize] at (5,-1.2) {négative};\end{scope}
+\begin{scope}[xshift=8cm]\draw[->] (0,0)--(10,0);\draw[->] (0,0)--(0,9);
+\foreach \p in {(1,4),(2,7),(2.5,2),(3.6,5.5),(4.2,1.5),(5,6.8),(5.8,3.2),(6.5,7.5),(7.3,4.3),(8.2,2.4)}{\fill[indigo] \p circle (3pt);}
+\node[font=\scriptsize] at (5,-1.2) {aucune};\end{scope}
+\end{tikzpicture}
+\end{center}
+\end{diapo}
+
+\begin{diapo}{La direction et la force de la corrélation}
+\begin{itemize}\setlength\itemsep{1pt}
+\item Si les points forment une ligne qui \blanc{1.6cm}{monte}, la corrélation est \blanc{2cm}{positive} : l'augmentation de $x$ provoque celle de $y$.
+\item Si les points forment une ligne qui \blanc{1.8cm}{descend}, la corrélation est \blanc{2cm}{négative} : l'augmentation de $x$ provoque la diminution de $y$.
+\item Si les points sont dispersés au hasard, il n'y a \blanc{2.6cm}{pas de relation}.
+\end{itemize}
+L'alignement des points détermine la \textbf{force} de la corrélation :\par\smallskip
+\begin{center}\begin{tikzpicture}\draw[->,thick] (0,0)--(11,0);
+\foreach \x/\t in {0.8/aucune,3/faible,5.2/modérée,7.4/forte,9.6/parfaite}{\node[font=\small,above] at (\x,0.05) {\t};}\end{tikzpicture}\end{center}
+Plus la corrélation est forte, plus le lien entre les deux variables est \blanc{1.6cm}{fort}.
+\end{diapo}
+
+\partie{B}{La droite la mieux ajustée et le coefficient de corrélation}
+
+\begin{diapo}{La droite la mieux ajustée}
+\begin{deuxcol}[0.5]
+\begin{tikzpicture}\begin{axis}[width=7.2cm,height=5cm,xmin=1975,xmax=2025,ymin=2.5,ymax=8,xtick={1980,1990,...,2020},xticklabel style={/pgf/number format/1000 sep=},ticklabel style={font=\tiny},axis x line*=bottom,axis y line*=left,xlabel={\scriptsize Année (septembre)},ylabel={\scriptsize Glace (millions de km²)},title={\scriptsize Superficie de la glace dans l'Arctique (données approximatives)}]
+\addplot[only marks,mark=*,mark size=1.4pt,sarcelle] coordinates {(1979,7.05)(1981,6.9)(1983,7.2)(1985,6.9)(1987,7.3)(1989,7.0)(1991,6.6)(1993,6.5)(1995,6.1)(1997,6.7)(1999,6.2)(2001,6.8)(2003,6.2)(2005,5.6)(2007,4.3)(2009,5.4)(2011,4.6)(2012,3.6)(2014,5.3)(2016,4.7)(2018,4.8)(2020,4.0)(2022,4.9)};
+\addplot[bleu,thick,domain=1977:2024] {7.1-0.073*(x-1979)};
+\end{axis}\end{tikzpicture}
+\autrecol[0.46]
+La \textbf{droite la mieux ajustée} (régression linéaire) passe le plus près possible de \blanc{1.6cm}{tous} les points. Elle sert à faire des \blanc{2cm}{prévisions}.\par\smallskip
+Équation : $y=mx+b$, obtenue avec un tableur ou Desmos (\texttt{y1 \textasciitilde{} m x1 + b}).\par\smallskip
+Quelle tendance observes-tu ?
+\rep{30pt}{Corrélation négative assez forte : la superficie de la glace diminue d'environ 0,07 million de km² par année.}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Le coefficient de corrélation}
+\begin{deuxcol}[0.42]
+{\small\renewcommand{\arraystretch}{1.15}\begin{tabular}[t]{|c|c|}\hline Valeur de $r$ & Force du lien\\\hline
+Près de 0 & \blanc{1.8cm}{nulle}\\ Près de $\pm0{,}50$ & \blanc{1.8cm}{faible}\\ Près de $\pm0{,}75$ & \blanc{1.8cm}{moyenne}\\
+Près de $\pm0{,}87$ & \blanc{1.8cm}{forte}\\ Près de $\pm1$ & \blanc{1.8cm}{très forte}\\ $\pm1$ & \blanc{1.8cm}{parfaite}\\\hline\end{tabular}}
+\autrecol[0.54]
+Le \textbf{coefficient de corrélation} $r$ donne la \blanc{2cm}{direction} (signe) et la \blanc{1.4cm}{force} d'une relation linéaire : $-1\le r\le1$.\par\smallskip
+Le \textbf{coefficient de détermination} $r^2$ indique la part de la variation de $y$ \blanc{2.4cm}{expliquée} par la variation de $x$.\par\smallskip
+Ex. : $r=-0{,}9$ : corrélation \blanc{3.4cm}{négative forte} ; $r^2=0{,}81$ : 81 \% de la variation de $y$ est expliquée par $x$.
+\end{deuxcol}\par\smallskip
+\textbf{Attention :} une corrélation ne prouve pas une \blanc{2.2cm}{causalité}. Une troisième variable peut expliquer le lien.
+\end{diapo}

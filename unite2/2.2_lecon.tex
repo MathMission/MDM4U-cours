@@ -1,0 +1,122 @@
+\lecon{2.2}\titrelecon{Les mesures de tendance centrale}
+
+\partie{A}{La moyenne}
+
+\begin{diapo}{Les mesures de tendance centrale}
+Les mesures de tendance centrale nous aident à saisir, à l'aide d'un \blanc{2.6cm}{nombre unique}, ce qui est \blanc{2cm}{typique} d'un ensemble de données. Les trois mesures sont : la \blanc{1.8cm}{moyenne}, la \blanc{1.8cm}{médiane} et le \blanc{1.4cm}{mode}.
+\begin{aretenir}[La moyenne arithmétique]
+$\bar x=\dfrac{\sum x_i}{n}$ \qquad où $x_i$ : chaque valeur de l'ensemble et $n$ : le nombre de valeurs.
+\end{aretenir}
+\begin{exemple}[]
+Lors de ses 10 derniers matchs de soccer, Abdillahi a compté 7, 5, 0, 7, 8, 5, 5, 4, 1 et 5 buts. Quelle est sa moyenne de buts ? Vérifie avec un tableur.
+\rep{24pt}{$\bar x=\dfrac{7+5+0+7+8+5+5+4+1+5}{10}=\dfrac{47}{10}=4{,}7$ buts par match.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{La moyenne arithmétique : un exemple}
+\begin{exemple}[]
+Le tableau indique le nombre de personnes décédées dans des accidents de la route durant 10 ans.\par\smallskip
+{\footnotesize\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|*{10}{c|}}\hline Année & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10\\\hline Décès & 959 & 1037 & 960 & 797 & 663 & 652 & 560 & 619 & 623 & 683\\\hline\end{tabular}}\par\smallskip
+a) Quel a été le nombre moyen de décès par année ?
+\rep{30pt}{$\bar d=\dfrac{959+1037+\dots+683}{10}=\dfrac{7553}{10}=755{,}3$ décès par année.}
+b) Combien de personnes sont mortes en moyenne chaque jour ?
+\rep{20pt}{$755{,}3\div365\approx2{,}07$ décès par jour.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{La moyenne pondérée}
+\begin{aretenir}[La moyenne pondérée]
+On l'utilise quand les valeurs ont un \blanc{1.4cm}{poids} ou une \blanc{2cm}{fréquence} différente : \qquad $\bar x=\dfrac{\sum x_if_i}{\sum f_i}$ \quad où $f_i$ : le poids (ou la fréquence) de $x_i$.
+\end{aretenir}
+\begin{exemple}[]
+Une enseignante pondère les résultats ainsi : connaissance 25 \%, application 15 \%, pensée 20 \%, communication 10 \%, examen final 30 \%. Calcule la note d'une élève qui a 78, 75, 80, 75 et 85.
+\rep{24pt}{$\bar x=0{,}25(78)+0{,}15(75)+0{,}20(80)+0{,}10(75)+0{,}30(85)=79{,}75\approx80\,\%$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{La moyenne pondérée : des fréquences}
+\begin{exemple}[]
+Dans une classe, 3 élèves ont le niveau 1, 5 le niveau 2, 13 le niveau 3 et 4 le niveau 4. Calcule le niveau moyen.
+\rep{20pt}{$\bar x=\dfrac{1(3)+2(5)+3(13)+4(4)}{3+5+13+4}=\dfrac{68}{25}=2{,}72$}
+\end{exemple}
+\textbf{Avec un tableur :} une colonne pour les valeurs, une pour les fréquences ; \texttt{=SOMMEPROD(A2:A5;B2:B5)/SOMME(B2:B5)}.
+\end{diapo}
+
+\begin{diapo}{La moyenne de données groupées}
+On utilise le \blanc{2.6cm}{point milieu} de chaque intervalle comme valeur $x_i$, puis on calcule une moyenne pondérée par les fréquences.
+\begin{exemple}[]
+On a demandé à des propriétaires d'une voiture à quel âge ils ont eu leur première voiture.\par\smallskip
+{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|c|c|c|c|}\hline
+Âge & 16 à 20 & 21 à 25 & 26 à 30 & 31 à 35 & 36 à 40\\\hline
+Point milieu & \blanc{0.8cm}{18} & \blanc{0.8cm}{23} & \blanc{0.8cm}{28} & \blanc{0.8cm}{33} & \blanc{0.8cm}{38}\\
+Fréquence & 10 & 18 & 12 & 8 & 2\\\hline\end{tabular}}\par\smallskip
+Calcule la moyenne de cette distribution.
+\rep{30pt}{$\bar x=\dfrac{18(10)+23(18)+28(12)+33(8)+38(2)}{10+18+12+8+2}=\dfrac{1270}{50}=25{,}4$ ans}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{La médiane et le mode}
+
+\begin{diapo}{La médiane}
+La \textbf{médiane} est la valeur qui divise un ensemble \blanc{2cm}{ordonné} de données en deux parties égales. Si le nombre de données est pair, c'est la \blanc{2cm}{moyenne} des deux valeurs du centre.\par
+Position de la médiane : \ $\dfrac{n+1}{2}$
+\begin{exemple}[]
+Calcule le loyer médian dans chaque zone.\par
+Centre-ville : 750 \$, 800 \$, 850 \$, 1000 \$, 1100 \$, 1225 \$, 3200 \$\par
+Banlieue : 220 \$, 500 \$, 550 \$, 585 \$, 625 \$, 750 \$, 800 \$, 900 \$
+\rep{36pt}{Centre-ville : $\frac{7+1}2=4$\textsuperscript{e} valeur, la médiane est 1000 \$. \quad Banlieue : $\frac{8+1}2=4{,}5$\textsuperscript{e} position, $\frac{585+625}{2}=605$ \$.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{La médiane à partir d'un tableau}
+\begin{deuxcol}
+\begin{exemple}[]
+Calcule la médiane.\par\smallskip
+{\footnotesize\renewcommand{\arraystretch}{0.9}\begin{tabular}{|c|c|}\hline Coups de circuit & Fréquence\\\hline 4 & 1\\ 5 & 2\\ 6 & 0\\ 7 & 2\\ 8 & 4\\ 9 & 1\\\hline\end{tabular}}
+\rep{40pt}{$n=10$ : position $5{,}5$. Données : 4, 5, 5, 7, \textbf{7}, \textbf{8}, 8, 8, 8, 9. Médiane : $\frac{7+8}2=7{,}5$}
+\end{exemple}
+\autrecol
+\begin{exemple}[]
+Trouve l'intervalle médian.\par\smallskip
+{\footnotesize\renewcommand{\arraystretch}{0.9}\begin{tabular}{|c|c|}\hline Taille (cm) & Fréquence\\\hline 150 à 155 & 4\\ 156 à 161 & 7\\ 162 à 167 & 18\\ 168 à 173 & 11\\ 174 à 179 & 6\\ 180 à 185 & 4\\\hline\end{tabular}}
+\rep{40pt}{$n=50$ : position $25{,}5$. Fréquences cumulées : 4, 11, 29 : l'intervalle médian est de 162 à 167 cm.}
+\end{exemple}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Le mode}
+Le \textbf{mode} est la valeur (ou l'intervalle) qui a la plus grande \blanc{2cm}{fréquence}. Dans un histogramme, c'est la bande la plus \blanc{1.4cm}{haute}.
+\begin{itemize}\setlength\itemsep{0pt}
+\item Deux fréquences plus élevées que les autres : l'ensemble est \blanc{2cm}{bimodal}.
+\item Plusieurs fréquences plus élevées : l'ensemble est \blanc{2.2cm}{multimodal}.
+\item Toutes les fréquences sont égales : l'ensemble n'a \blanc{2.2cm}{pas de mode}.
+\end{itemize}
+\end{diapo}
+
+\begin{diapo}{Le mode : exemples}
+\begin{exemple}[]
+a) Lors d'un tournoi de hockey, Rhéanna a compté 7, 5, 0, 7, 8, 5, 5, 4, 1 et 5 points. Calcule son mode.
+\rep{14pt}{Mode : 5 (il revient le plus souvent).}
+b) En 12 parties de basketball, Gabriel a compté 14, 14, 15, 16, 14, 16, 16, 18, 14, 16, 16 et 14 points.
+\rep{14pt}{14 et 16 reviennent chacun 5 fois : l'ensemble est bimodal (modes : 14 et 16).}
+\end{exemple}
+\end{diapo}
+
+\partie{C}{Quelle mesure choisir ?}
+
+\begin{diapo}{Quelle mesure de tendance centrale utiliser ?}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}>{\bfseries}L{0.22\linewidth}L{0.72\linewidth}@{}}
+\blanc{2.6cm}{Médiane} & Données \textbf{aberrantes} (extrêmes) ou distribution fortement asymétrique : la médiane est moins affectée par les extrêmes.\\
+\blanc{2.6cm}{Moyenne} & Distribution symétrique, sans valeurs extrêmes : la moyenne et la médiane sont proches ; on peut utiliser les deux.\\
+\blanc{2.6cm}{Mode} & Données qualitatives (non numériques), ou une valeur très fréquente qui représente au moins la moitié des données.\\
+\end{tabular}
+\end{diapo}
+
+\begin{diapo}{Choisir la mesure}
+\begin{exemple}[]
+Quelle mesure décrit le mieux les revenus de six vendeuses à commission ?\par
+{\small Janvier : 1241 \$, 1499 \$, 2020 \$, 1371 \$, 1622 \$, 1853 \$ \quad Février : 1529 \$, 5 \$, 2127 \$, 1933 \$, 1685 \$, 1893 \$}
+\rep{26pt}{Janvier : distribution assez uniforme sans extrême : la moyenne (ou la médiane). Février : une valeur extrême (5 \$) : la médiane.}
+\end{exemple}
+\end{diapo}
