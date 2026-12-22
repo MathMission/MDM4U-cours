@@ -1,0 +1,67 @@
+\lecon{5.3}\titrelecon{La distribution hypergéométrique}
+
+\partie{A}{L'expérience hypergéométrique}
+
+\begin{diapo}{Mise en situation}
+Une classe compte 15 garçons et 25 filles. On choisit au hasard 8 élèves. Quelle est la probabilité que 5 des 8 élèves soient des filles ?\par\smallskip
+Est-ce une expérience binomiale ?\par
+{\small\renewcommand{\arraystretch}{1.15}\begin{tabular}{|L{0.6\linewidth}|L{0.3\linewidth}|}\hline
+Le nombre d'essais est-il fixé ? & \rouge{Oui : 8 élèves.}\\
+Chaque essai a-t-il deux résultats ? & \rouge{Oui : fille ou garçon.}\\
+La probabilité reste-t-elle la même d'un essai à l'autre ? & \rouge{Non : sans remise.}\\
+Les essais sont-ils indépendants ? & \rouge{Non.}\\\hline\end{tabular}}\par\smallskip
+\montre{Ce n'est \textbf{pas} une expérience binomiale : c'est une expérience \textbf{hypergéométrique}.}
+\end{diapo}
+
+\begin{diapo}{La distribution hypergéométrique}
+Une expérience hypergéométrique a presque les mêmes propriétés qu'une expérience binomiale, sauf que la probabilité de succès \blanc{2cm}{change} d'un essai à l'autre, car les objets sont choisis \blanc{2.4cm}{sans remise}.
+\begin{aretenir}[La distribution hypergéométrique]
+$P(X=x)=\dfrac{_aC_x\cdot{}_bC_{n-x}}{_{a+b}C_n}$\par
+où $a$ : le nombre d'objets de type A (succès) ; $b$ : le nombre d'objets de type B ; $x$ : le nombre de succès voulus ; $n$ : le nombre d'objets choisis.
+\end{aretenir}
+\begin{aretenir}[Espérance]
+$E(X)=\dfrac{na}{a+b}$
+\end{aretenir}
+\end{diapo}
+
+\begin{diapo}{Exemples}
+\begin{exemple}[La mise en situation]
+\rep{24pt}{$a=25$ filles, $b=15$ garçons, $n=8$, $x=5$ :\ $P(X=5)=\dfrac{_{25}C_5\cdot{}_{15}C_3}{_{40}C_8}\approx0{,}3143$}
+\end{exemple}
+\begin{exemple}[Les tablettes de chocolat]
+Une boîte contient 30 tablettes : 20 au caramel et 10 aux amandes. On en prend 5 au hasard. Quelle est la probabilité de prendre exactement 4 tablettes aux amandes ?
+\rep{24pt}{$P(X=4)=\dfrac{_{10}C_4\cdot{}_{20}C_1}{_{30}C_5}=\dfrac{4200}{142\,506}=\dfrac{100}{3393}\approx0{,}0295$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{L'association de parents}
+\begin{exemple}[]
+L'association de parents compte 6 hommes et 9 femmes. On choisit trois personnes au hasard pour un sous-comité.\par
+a) Quelle est la probabilité de choisir un seul homme ?
+\rep{24pt}{$P(X=1)=\dfrac{_6C_1\cdot{}_9C_2}{_{15}C_3}=\dfrac{216}{455}\approx0{,}475$}
+b) Combien d'hommes peut-on s'attendre à avoir dans le sous-comité ?
+\rep{20pt}{$E(X)=\dfrac{3(6)}{15}=1{,}2$ homme}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{Binomiale ou hypergéométrique ?}
+
+\begin{diapo}{Estimer avec la binomiale}
+En pratique, on peut utiliser la distribution binomiale pour \textbf{estimer} une probabilité hypergéométrique si :
+\begin{itemize}\setlength\itemsep{1pt}
+\item le nombre total d'objets est plus grand que \blanc{0.8cm}{50} ;
+\item l'échantillon représente moins de \blanc{1cm}{10 \%} du nombre total d'objets.
+\end{itemize}
+\begin{exemple}[]
+Un garçon a 130 blocs : 80 rouges et 50 bleus. Il en prend 12 au hasard. Quelle est la probabilité que 10 soient rouges ? Compare avec l'estimation binomiale.
+\rep{36pt}{Exacte : $\dfrac{_{80}C_{10}\cdot{}_{50}C_2}{_{130}C_{12}}\approx0{,}0700$ \qquad Binomiale ($130>50$ et $\frac{12}{130}<10\,\%$) :\ ${}_{12}C_{10}\left(\frac8{13}\right)^{10}\left(\frac5{13}\right)^2\approx0{,}0760$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Résumé}
+{\small\renewcommand{\arraystretch}{1.4}\begin{tabular}{|l|L{0.36\linewidth}|L{0.36\linewidth}|}\hline & \textbf{Binomiale} & \textbf{Hypergéométrique}\\\hline
+Tirages & avec remise (ou indépendants) & sans remise\\
+$p$ & constant & change à chaque essai\\
+$P(X=x)$ & $_nC_x\,p^x(1-p)^{n-x}$ & $\dfrac{_aC_x\,{}_bC_{n-x}}{_{a+b}C_n}$\\
+$E(X)$ & $np$ & $\dfrac{na}{a+b}$\\\hline\end{tabular}}
+\end{diapo}

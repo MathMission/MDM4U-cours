@@ -1,0 +1,48 @@
+\documentclass{mmebernatchez}
+\lecon{5.3}\titrelecon{La distribution hypergéométrique}\typedoc{Devoir}\credit{N. Turpin}
+\begin{document}
+
+\begin{question}Une personne a cueilli 18 tomates ; une semaine plus tard, la moitié ne sont plus bonnes. Elle prend 3 tomates au hasard. $X$ : le nombre de tomates qui ne sont plus bonnes.\par
+a) Établis la distribution de $X$. \quad b) Trace l'histogramme.
+\rep{80pt}{$a=9$, $b=9$, $n=3$.\par
+{\small\begin{tabular}{|c|*{4}{c|}}\hline $x$ & 0 & 1 & 2 & 3\\\hline $P$ & $\frac{84}{816}\approx0{,}1029$ & $\frac{324}{816}\approx0{,}3971$ & $0{,}3971$ & $0{,}1029$\\\hline\end{tabular}}\par Histogramme symétrique.}
+\end{question}
+
+\begin{question}Une usine a fabriqué 35 puces, dont 2 sont défectueuses. On en prend 10 au hasard pour les vérifier.\par
+a) Établis la distribution du nombre de puces défectueuses. \quad b) Trace l'histogramme. \quad c) Quelle est la probabilité qu'au moins une soit défectueuse ?
+\rep{60pt}{a) $P(0)=\frac{_{33}C_{10}}{_{35}C_{10}}\approx0{,}5042$ ; $P(1)\approx0{,}4202$ ; $P(2)\approx0{,}0756$\par c) $1-0{,}5042=0{,}4958$}
+\end{question}
+
+\begin{question}On tire 4 cartes d'un jeu de 52 cartes. Quelle est la probabilité :\par
+a) que 2 des 4 cartes soient des rois ? \quad b) que les 4 cartes soient des c\oe urs ? \quad c) que les 4 cartes soient de la même sorte ?
+\rep{30pt}{a) $\frac{_4C_2\,_{48}C_2}{_{52}C_4}=\frac{6768}{270\,725}\approx0{,}0250$ \quad b) $\frac{_{13}C_4}{_{52}C_4}=\frac{11}{4165}\approx0{,}0026$ \quad c) $4\times\frac{11}{4165}\approx0{,}0106$}
+\end{question}
+
+\begin{question}Dans un groupe de 40 élèves, 28 ont un téléphone cellulaire. On choisit 15 élèves. Quelle est la probabilité que tous aient un cellulaire ?
+\rep{20pt}{$\frac{_{28}C_{15}}{_{40}C_{15}}\approx0{,}00093$}
+\end{question}
+
+\begin{question}Une classe compte 10 garçons et 13 filles. On choisit 7 personnes au hasard. Quelle est la probabilité de choisir au moins trois garçons et au moins trois filles ?
+\rep{24pt}{3 garçons et 4 filles OU 4 garçons et 3 filles : $\frac{_{10}C_3\,_{13}C_4+{}_{10}C_4\,_{13}C_3}{_{23}C_7}=\frac{260}{437}\approx0{,}595$}
+\end{question}
+
+\begin{question}Un garçon a 130 blocs : 80 rouges et 50 bleus. Il en prend 12 au hasard.\par
+a) Quelle est la probabilité que 10 des 12 blocs soient rouges ?\par
+b) Peut-on estimer cette probabilité avec une distribution binomiale ? Explique. \quad c) Fais l'estimation et compare.
+\rep{40pt}{a) $\frac{_{80}C_{10}\,_{50}C_2}{_{130}C_{12}}\approx0{,}0700$ \quad b) Oui : $130>50$ et $\frac{12}{130}\approx9\,\%<10\,\%$\par c) ${}_{12}C_{10}\left(\frac8{13}\right)^{10}\left(\frac5{13}\right)^2\approx0{,}0760$ : assez proche de la valeur exacte.}
+\end{question}
+
+\begin{question}Une école de 723 élèves veut changer de logo : 438 élèves préfèrent le logo A et les autres, le logo B. On interroge 25 élèves au hasard. Quelle est la probabilité que 14 préfèrent le logo B ?
+\rep{24pt}{285 préfèrent B : $\frac{_{285}C_{14}\,_{438}C_{11}}{_{723}C_{25}}\approx0{,}0381$}
+\end{question}
+
+\begin{reponses}
+\item 0,1029 ; 0,3971 ; 0,3971 ; 0,1029
+\item a) 0,5042 ; 0,4202 ; 0,0756 c) 0,4958
+\item a) 0,0250 b) 0,0026 c) 0,0106
+\item 0,00093
+\item $\frac{260}{437}$
+\item a) 0,0700 b) oui c) 0,0760
+\item 0,0381
+\end{reponses}
+\end{document}

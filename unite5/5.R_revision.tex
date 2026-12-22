@@ -1,0 +1,71 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 5}\titrelecon{Révision — Distributions de probabilité discrètes}\typedoc{Révision}
+\begin{document}
+
+\section*{5.1 — L'espérance mathématique}
+
+\begin{question}À un jeu de la kermesse, on lance un dé. Un 6 rapporte 10 \$, un 5 rapporte 4 \$ ; sinon, on perd 3 \$.\par
+a) Établis la distribution de probabilité du gain $X$. \quad b) Calcule $E(X)$. Le jeu est-il équitable ?
+\rep{40pt}{a) $P(10)=\frac16$, $P(4)=\frac16$, $P(-3)=\frac46$\par b) $E(X)=\frac{10+4-12}{6}=\frac13\approx0{,}33$ \$ : le jeu n'est pas équitable ; il favorise le joueur.}
+\end{question}
+
+\begin{question}On choisit 3 élèves parmi 6 élèves de 12\textsuperscript{e} et 4 élèves de 11\textsuperscript{e} année. $X$ : le nombre d'élèves de 12\textsuperscript{e}.\par
+a) Établis la distribution de $X$. \quad b) Quelle est la probabilité d'au moins deux élèves de 12\textsuperscript{e} ? \quad c) Calcule $E(X)$.
+\rep{40pt}{a) $P(0)=\frac4{120}$, $P(1)=\frac{36}{120}$, $P(2)=\frac{60}{120}$, $P(3)=\frac{20}{120}$\par b) $\frac{80}{120}=\frac23$ \quad c) $E(X)=\frac{0+36+120+60}{120}=1{,}8$ \ (ou $\frac{3(6)}{10}$)}
+\end{question}
+
+\section*{5.2 — La distribution binomiale}
+
+\begin{question}La probabilité qu'une ligne téléphonique d'une entreprise soit occupée est de 0,25. L'entreprise a dix lignes. Quelle est la probabilité que :\par
+a) la moitié des lignes soient occupées ? \quad b) au moins trois lignes soient libres ?
+\rep{30pt}{$X\sim B(10;\,0{,}25)$ : nombre de lignes occupées. \ a) $P(X=5)\approx0{,}0584$\par b) au moins 3 libres $=$ au plus 7 occupées : $P(X\le7)\approx0{,}9996$}
+\end{question}
+
+\begin{question}La probabilité que Nicole se couche à 19 h 30 un jour quelconque est de 0,4. Quelle est la probabilité que, sur cinq jours, elle se couche à 19 h 30 au plus trois jours ?
+\rep{20pt}{$X\sim B(5;\,0{,}4)$ : \ $P(X\le3)=1-P(4)-P(5)\approx0{,}9130$}
+\end{question}
+
+\begin{question}Dans une salle d'examen, 15 \% des pupitres sont instables. Dans une rangée de six pupitres, quelle est la probabilité :\par
+a) qu'exactement un pupitre soit instable ? \quad b) que plus d'un pupitre soit instable ?
+\rep{20pt}{$X\sim B(6;\,0{,}15)$ : \ a) $\approx0{,}3993$ \quad b) $1-P(0)-P(1)\approx0{,}2235$}
+\end{question}
+
+\begin{question}Un voyageur est retardé à un aéroport une fois sur 5 en moyenne. Cette année, il y passera 22 fois. Détermine :\par
+a) le nombre de retards attendu \quad b) l'écart type \quad c) la probabilité d'être retardé moins de 4 fois
+\rep{24pt}{$X\sim B(22;\,0{,}2)$ : \ a) $E(X)=4{,}4$ \quad b) $\sigma=\sqrt{22(0{,}2)(0{,}8)}\approx1{,}88$ \quad c) $P(X\le3)\approx0{,}332$}
+\end{question}
+
+\begin{question}Pour une variable $X\sim B(n,\,0{,}3)$, la moyenne est 7,8. Trouve $n$ et la variance de $X$.
+\rep{20pt}{$np=7{,}8$ : $n=\frac{7{,}8}{0{,}3}=26$ \quad Variance : $np(1-p)=26(0{,}3)(0{,}7)=5{,}46$}
+\end{question}
+
+\section*{5.3 — La distribution hypergéométrique}
+
+\begin{question}On tire 5 cartes d'un jeu de 52 cartes. Quelle est la probabilité d'obtenir exactement 2 c\oe urs ? Pourquoi n'est-ce pas une distribution binomiale ?
+\rep{30pt}{$\frac{_{13}C_2\,_{39}C_3}{_{52}C_5}\approx0{,}2743$. Les cartes sont tirées sans remise : la probabilité d'un c\oe ur change à chaque carte.}
+\end{question}
+
+\begin{question}Un sac contient 6 billes vertes et 4 billes jaunes. On en tire 3 sans remise.\par
+a) Quelle est la probabilité de tirer exactement 2 billes vertes ? \quad b) Combien de billes vertes peut-on s'attendre à tirer ?
+\rep{24pt}{a) $\frac{_6C_2\,_4C_1}{_{10}C_3}=\frac{60}{120}=\frac12$ \quad b) $E(X)=\frac{3(6)}{10}=1{,}8$}
+\end{question}
+
+\begin{question}Pour chaque situation, indique s'il s'agit d'une distribution binomiale ou hypergéométrique. Justifie.\par
+a) On lance un dé 10 fois et on compte les 6. \quad b) On choisit 4 personnes d'un comité de 12 et on compte les femmes.\par
+c) On tire une carte, on la remet, 8 fois, et on compte les as.
+\rep{30pt}{a) Binomiale : essais indépendants, $p=\frac16$ constant. \quad b) Hypergéométrique : sans remise. \quad c) Binomiale : avec remise, $p=\frac1{13}$.}
+\end{question}
+
+\begin{reponses}
+\item b) 0,33 \$ ; pas équitable
+\item b) $\frac23$ c) 1,8
+\item a) 0,0584 b) 0,9996
+\item 0,9130
+\item a) 0,3993 b) 0,2235
+\item a) 4,4 b) 1,88 c) 0,332
+\item $n=26$ ; 5,46
+\item 0,2743
+\item a) $\frac12$ b) 1,8
+\item a) binomiale b) hypergéométrique c) binomiale
+\end{reponses}
+\end{document}

@@ -1,0 +1,61 @@
+\documentclass{mmebernatchez}
+\lecon{5.2}\titrelecon{La distribution binomiale}\typedoc{Devoir}\credit{N. Turpin}
+\begin{document}
+Tu peux utiliser la formule, un tableur (\texttt{LOI.BINOMIALE.N}) ou Desmos (\texttt{binomialdist}).
+
+\begin{question}Un étui contient 8 crayons rouges et 12 bleus. On tire un crayon, on note sa couleur et on le remet. On répète cinq fois. $X$ : le nombre de crayons bleus.\par
+a) Établis la distribution de probabilité de $X$. \quad b) Trace l'histogramme.\par
+c) Quelle est la probabilité d'obtenir exactement trois crayons bleus ? \quad d) au moins trois crayons bleus ?
+\rep{100pt}{$X\sim B(5;\,0{,}6)$\par
+{\small\begin{tabular}{|c|*{6}{c|}}\hline $x$ & 0 & 1 & 2 & 3 & 4 & 5\\\hline $P$ & 0,01024 & 0,0768 & 0,2304 & 0,3456 & 0,2592 & 0,07776\\\hline\end{tabular}}\par
+c) 0,3456 \quad d) $0{,}3456+0{,}2592+0{,}07776=0{,}68256$}
+\end{question}
+
+\begin{question}0,5 \% des ampoules d'une entreprise sont défectueuses. $X$ : le nombre d'ampoules défectueuses dans un ensemble de quatre.\par
+a) Établis la distribution de $X$ (4 décimales). \quad b) Quelle est la probabilité d'au moins une ampoule défectueuse ?
+\rep{40pt}{a) $P(0)\approx0{,}9801$ ; $P(1)\approx0{,}0197$ ; $P(2)\approx0{,}0001$ ; $P(3)\approx0{,}0000$ ; $P(4)\approx0{,}0000$\par b) $1-0{,}995^4\approx0{,}0199$}
+\end{question}
+
+\begin{question}La probabilité qu'une personne d'affaires annule sa réservation à l'hôtel est d'environ 8 \%. L'hôtel a 10 réservations.\par
+a) Établis la distribution du nombre d'annulations (4 décimales). \quad b) Quelle est la probabilité d'au moins 4 annulations ?
+\rep{50pt}{a) $P(0)\approx0{,}4344$ ; $P(1)\approx0{,}3777$ ; $P(2)\approx0{,}1478$ ; $P(3)\approx0{,}0343$ ; $P(4)\approx0{,}0052$ ; $P(5)\approx0{,}0005$ ; les autres $\approx0$\par b) $1-P(X\le3)\approx0{,}0058$}
+\end{question}
+
+\begin{question}On tire une carte d'un jeu de 52 cartes, on note sa sorte et on la remet. On répète 25 fois. Quelle est la probabilité d'obtenir exactement 10 piques ?
+\rep{20pt}{$X\sim B(25;\,0{,}25)$ : \ $P(X=10)={}_{25}C_{10}(0{,}25)^{10}(0{,}75)^{15}\approx0{,}0417$}
+\end{question}
+
+\begin{question}Il y a 30 \% de chances d'atteindre le niveau 4 dans un cours de sciences. On choisit cinq élèves au hasard. Quelle est la probabilité que :\par
+a) les cinq atteignent le niveau 4 ? \quad b) aucun n'atteigne le niveau 4 ? \quad c) exactement deux n'atteignent pas le niveau 4 ? \quad d) plus de trois atteignent le niveau 4 ?
+\rep{30pt}{a) $0{,}3^5=0{,}00243$ \quad b) $0{,}7^5\approx0{,}16807$ \quad c) 3 atteignent le niveau 4 : ${}_5C_3(0{,}3)^3(0{,}7)^2=0{,}1323$ \quad d) $P(4)+P(5)=0{,}03078$}
+\end{question}
+
+\begin{question}Une entreprise obtient 6 \% de sa clientèle grâce à son annonce dans le journal. Dans un échantillon de 20 personnes :\par
+a) quelle est la probabilité que deux personnes viennent grâce à l'annonce ? \quad b) combien peut-on s'attendre à en avoir ?\par
+c) quelle est la probabilité qu'au moins trois personnes viennent grâce à l'annonce ?
+\rep{30pt}{a) ${}_{20}C_2(0{,}06)^2(0{,}94)^{18}\approx0{,}2246$ \quad b) $E(X)=20(0{,}06)=1{,}2$ personne \quad c) $1-P(X\le2)\approx0{,}1150$}
+\end{question}
+
+\begin{question}La propriétaire d'une boutique constate que $\frac37$ des gens qui entrent font un achat.\par
+a) 32 personnes entrent. Quelle est la probabilité qu'exactement la moitié fasse un achat ?\par
+b) 50 personnes entrent. Quelle est la probabilité qu'exactement la moitié fasse un achat ? \quad c) Que remarques-tu ? Explique.
+\rep{40pt}{a) ${}_{32}C_{16}\left(\frac37\right)^{16}\left(\frac47\right)^{16}\approx0{,}1006$ \quad b) $\approx0{,}0671$\par c) La probabilité diminue : avec plus de personnes, il y a plus de résultats possibles et la moitié s'éloigne de l'espérance ($\frac37n$).}
+\end{question}
+
+\begin{question}Un test compte 15 questions à choix multiples de quatre choix. Un élève devine chaque réponse.\par
+a) Quelle est la distribution de $X$, le nombre de bonnes réponses ? \quad b) Quelle est la moyenne de $X$ ? Son écart type ?\par
+c) Quelle est la probabilité qu'il obtienne 10 bonnes réponses ou plus ?
+\rep{30pt}{a) $X\sim B(15;\,0{,}25)$ \quad b) $E(X)=3{,}75$ ; $\sigma=\sqrt{15(0{,}25)(0{,}75)}\approx1{,}68$ \quad c) $P(X\ge10)\approx0{,}0008$}
+\end{question}
+
+\begin{reponses}
+\item c) 0,3456 d) 0,68256
+\item b) 0,0199
+\item b) 0,0058
+\item 0,0417
+\item a) 0,00243 b) 0,16807 c) 0,1323 d) 0,03078
+\item a) 0,2246 b) 1,2 c) 0,1150
+\item a) 0,1006 b) 0,0671
+\item b) 3,75 ; 1,68 c) 0,0008
+\end{reponses}
+\end{document}

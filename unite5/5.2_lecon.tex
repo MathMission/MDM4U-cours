@@ -1,0 +1,77 @@
+\lecon{5.2}\titrelecon{La distribution binomiale}
+
+\partie{A}{L'expérience binomiale}
+
+\begin{diapo}{La planche de Galton}
+\begin{deuxcol}[0.56]
+Une bille tombe sur des clous en quinconce ; à chaque clou, elle a autant de chances d'aller à gauche (G) qu'à droite (D). Avec 4 rangées de clous, combien de chemins mènent à chaque case ?\par\smallskip
+{\small Le nombre de chemins suit le \blanc{2.8cm}{triangle de Pascal} :}
+\rep{24pt}{$1+4+6+4+1=16$ chemins. Ex. : 2 fois à droite : $_4C_2=6$ chemins, donc $P(X=2)=\frac6{16}=\frac38$.}
+\autrecol[0.4]
+\begin{center}\begin{tikzpicture}[scale=0.5]
+\foreach \r in {0,...,3}{\foreach \k in {0,...,\r}{\fill (\k-\r/2,-\r) circle (2.5pt);}}
+\foreach \k/\n in {0/1,1/4,2/6,3/4,4/1}{\draw (\k-2-0.5,-4.4) rectangle (\k-2+0.5,-5.4); \nrouge{(\k-2,-4.9)}{\scriptsize\n}}
+\fill[sarcelle] (0,0.6) circle (4pt);
+\end{tikzpicture}\end{center}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Les caractéristiques d'une expérience binomiale}
+\begin{aretenir}[Expérience binomiale]
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Le nombre d'essais, $n$, est \blanc{1.6cm}{fixé}.
+\item Chaque essai a \blanc{0.6cm}{2} résultats possibles : un « succès » et un « échec ».
+\item La probabilité d'un succès, $p$, est la \blanc{1.6cm}{même} à chaque essai ; celle d'un échec est $q=1-p$.
+\item Les essais sont \blanc{2.4cm}{indépendants}.
+\end{enumerate}
+\end{aretenir}
+\begin{aretenir}[La distribution binomiale]
+$P(X=x)={}_nC_x\,p^x\,(1-p)^{n-x}$ \qquad $X\sim B(n,p)$\par
+{\small $x$ : nombre de succès voulus ; $n$ : nombre d'essais ; $p$ : probabilité d'un succès}
+\end{aretenir}
+\end{diapo}
+
+\begin{diapo}{Exemple : quatre pièces}
+\begin{deuxcol}[0.5]
+On lance une pièce 4 fois ; $X$ : le nombre de faces.\par
+a) Quelle est la probabilité d'obtenir 2 faces ?
+\rep{18pt}{$P(X=2)={}_4C_2\left(\frac12\right)^2\left(\frac12\right)^2=\frac6{16}=\frac38$}
+b) Établis la distribution.\par
+{\footnotesize\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|c|c|c|c|}\hline $x$ & 0&1&2&3&4\\\hline $P$ & \blanc{0.5cm}{$\frac1{16}$}&\blanc{0.5cm}{$\frac4{16}$}&\blanc{0.5cm}{$\frac6{16}$}&\blanc{0.5cm}{$\frac4{16}$}&\blanc{0.5cm}{$\frac1{16}$}\\\hline\end{tabular}}
+\autrecol[0.46]
+\begin{center}\begin{tikzpicture}\begin{axis}[ybar,ymin=0,ymax=0.42,width=5.4cm,height=3.6cm,bar width=12pt,xtick={0,...,4},axis x line*=bottom,axis y line*=left,ticklabel style={font=\scriptsize},xlabel={\scriptsize nombre de faces}]
+\addplot[fill=sarcelle!40,draw=sarcelle] coordinates {(0,0.0625)(1,0.25)(2,0.375)(3,0.25)(4,0.0625)};
+\end{axis}\end{tikzpicture}\end{center}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{L'espérance d'une distribution binomiale}
+\begin{aretenir}[Espérance et écart type]
+$E(X)=np$ \qquad $\sigma=\sqrt{np(1-p)}$
+\end{aretenir}
+\begin{exemple}[]
+Combien de faces peut-on s'attendre à obtenir en lançant une pièce 4 fois ? 40 fois ?
+\rep{20pt}{$E(X)=4\left(\frac12\right)=2$ faces \qquad $E(X)=40\left(\frac12\right)=20$ faces ; \ $\sigma=\sqrt{40(0{,}5)(0{,}5)}\approx3{,}16$}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{Des exemples}
+
+\begin{diapo}{Exemples}
+\begin{exemple}[Un test au hasard]
+Un test compte 10 questions à choix multiples de 5 choix. On répond au hasard. Quelle est la probabilité d'avoir exactement 6 bonnes réponses ?
+\rep{24pt}{$X\sim B(10;\,0{,}2)$ : \ $P(X=6)={}_{10}C_6(0{,}2)^6(0{,}8)^4\approx0{,}0055$}
+\end{exemple}
+\begin{exemple}[Les moutons]
+Une maladie est fatale pour les moutons 20 \% du temps. Un troupeau de 12 moutons contracte cette maladie. Quelle est la probabilité qu'exactement 4 moutons en meurent ?
+\rep{24pt}{$P(X=4)={}_{12}C_4(0{,}2)^4(0{,}8)^8\approx0{,}1329$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{« Au plus » avec la technologie}
+\begin{exemple}[Des puces défectueuses]
+Dans une usine, 35 puces sur 1000 sont défectueuses. On choisit un lot de 20 puces. Quelle est la probabilité qu'au plus 10 \% des puces soient défectueuses ?
+\rep{40pt}{10 \% de 20 : au plus 2 puces. \ $p=0{,}035$\par $P(X\le2)=P(0)+P(1)+P(2)\approx0{,}4903+0{,}3557+0{,}1226\approx0{,}9687$}
+\end{exemple}
+{\small Tableur : \texttt{=LOI.BINOMIALE.N(2;20;0,035;VRAI)} \ (cumulatif) \qquad Desmos : \texttt{binomialdist(20,0.035).cdf(2)}}
+\end{diapo}

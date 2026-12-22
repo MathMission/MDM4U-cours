@@ -1,0 +1,58 @@
+\lecon{5.1}\titrelecon{Les distributions de probabilité et l'espérance mathématique}
+
+\partie{A}{L'espérance mathématique}
+
+\begin{diapo}{Le casino gagne toujours}
+À la roulette, si on mise 1 \$ sur le numéro gagnant, le casino paie 35 fois la mise. Mais il y a 37 numéros (0 à 36).\par\smallskip
+Espérance de gain $=$ (gain $\times$ probabilité de gagner) $+$ (perte $\times$ probabilité de perdre)
+\rep{30pt}{$=35\left(\frac1{37}\right)+(-1)\left(\frac{36}{37}\right)=-\frac1{37}\approx-0{,}027$ \$\par En moyenne, le joueur perd 2,7 ¢ par dollar misé : l'avantage est au casino.}
+\montre{\textbf{Loi des grands nombres} : quand on répète une expérience un très grand nombre de fois, les résultats se rapprochent des probabilités théoriques.}
+\end{diapo}
+
+\begin{diapo}{Variable aléatoire et distribution}
+\begin{aretenir}[Vocabulaire]
+Une \textbf{variable aléatoire discrète} $X$ associe un nombre à chaque résultat d'une expérience (ex. : la somme de deux dés).\par
+L'\textbf{image} de $X$ est l'ensemble des valeurs possibles de $X$.\par
+La \textbf{distribution de probabilité} donne $P(X=x)$ pour chaque valeur ; la somme des probabilités est \blanc{0.6cm}{1}.
+\end{aretenir}
+\begin{aretenir}[L'espérance mathématique]
+$E(X)=\sum x\cdot P(X=x)=x_1P(x_1)+x_2P(x_2)+\dots+x_nP(x_n)$
+\end{aretenir}
+C'est la \blanc{2.6cm}{moyenne pondérée} à laquelle on peut s'attendre à long terme.
+\end{diapo}
+
+\begin{diapo}{Exemple : cinq balles}
+On dépose dans un sac cinq balles numérotées de 1 à 5. On tire une balle et on gagne le montant inscrit (en dollars). Combien peut-on espérer obtenir ?
+\rep{40pt}{Chaque balle a une probabilité de $\frac15$ :\par $E(X)=1\left(\frac15\right)+2\left(\frac15\right)+3\left(\frac15\right)+4\left(\frac15\right)+5\left(\frac15\right)=3$ \$\par Une expérience de 10 tirages peut donner une autre moyenne (ex. : 2,30 \$) ; avec beaucoup d'essais, on se rapproche de 3 \$.}
+\end{diapo}
+
+\partie{B}{Les distributions de probabilité}
+
+\begin{diapo}{La somme de deux dés}
+On lance deux dés ; $X$ est la somme. \ a) Quelle est l'image de $X$ ? \ b) Établis la distribution. \ c) Quelle est l'espérance ?
+\rep{14pt}{a) $\{2,3,4,\dots,12\}$}
+{\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|*{11}{c|}}\hline $x$ & 2&3&4&5&6&7&8&9&10&11&12\\\hline $P(X=x)$ & \blanc{0.5cm}{$\frac1{36}$}&\blanc{0.5cm}{$\frac2{36}$}&\blanc{0.5cm}{$\frac3{36}$}&\blanc{0.5cm}{$\frac4{36}$}&\blanc{0.5cm}{$\frac5{36}$}&\blanc{0.5cm}{$\frac6{36}$}&\blanc{0.5cm}{$\frac5{36}$}&\blanc{0.5cm}{$\frac4{36}$}&\blanc{0.5cm}{$\frac3{36}$}&\blanc{0.5cm}{$\frac2{36}$}&\blanc{0.5cm}{$\frac1{36}$}\\\hline\end{tabular}}
+\rep{24pt}{c) $E(X)=\dfrac{2(1)+3(2)+4(3)+\dots+12(1)}{36}=\dfrac{252}{36}=7$}
+\end{diapo}
+
+\begin{diapo}{Le comité}
+On choisit 3 personnes parmi 4 hommes et 3 femmes pour former un comité. $X$ : le nombre de femmes choisies.\par
+\begin{deuxcol}[0.5]
+a) Image de $X$ : \blanc{2.4cm}{$\{0,1,2,3\}$}\par\smallskip
+b) {\footnotesize\renewcommand{\arraystretch}{1.25}\begin{tabular}[t]{|c|c|}\hline $x$ & $P(X=x)$\\\hline 0 & \blanc{1.6cm}{$\frac{_3C_0\,_4C_3}{_7C_3}=\frac4{35}$}\\ 1 & \blanc{1.6cm}{$\frac{18}{35}$}\\ 2 & \blanc{1.6cm}{$\frac{12}{35}$}\\ 3 & \blanc{1.6cm}{$\frac1{35}$}\\\hline\end{tabular}}
+\autrecol[0.46]
+c) Probabilité qu'au moins une femme soit choisie :
+\rep{20pt}{$1-\frac4{35}=\frac{31}{35}$}
+d) Nombre probable de femmes :
+\rep{24pt}{$E(X)=\frac{0+18+24+3}{35}=\frac{45}{35}\approx1{,}29$ femme}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Un jeu équitable ?}
+On lance un dé. Si on obtient 2 ou 5, on gagne 8 \$. Sinon, on perd 3 \$.\par
+a) Définis $X$. \quad b) Établis la distribution. \quad c) Combien peut-on s'attendre à gagner ou à perdre, en moyenne ?
+\rep{60pt}{a) $X$ : le gain à chaque partie ; image $\{8,-3\}$.\par
+b) $P(X=8)=\frac26=\frac13$ \quad $P(X=-3)=\frac46=\frac23$\par
+c) $E(X)=8\left(\frac13\right)+(-3)\left(\frac23\right)=\frac{8-6}{3}=\frac23\approx0{,}67$ \$ : on gagne en moyenne 67 ¢ par partie.}
+\montre{Un jeu est \textbf{équitable} si $E(X)=0$.}
+\end{diapo}

@@ -1,0 +1,42 @@
+\documentclass{mmebernatchez}
+\lecon{5.1}\titrelecon{Les distributions de probabilité et l'espérance mathématique}\typedoc{Devoir}\credit{N. Turpin}
+\begin{document}
+
+\begin{question}Parmi six boîtes, trois contiennent 1 \$, deux contiennent 1000 \$ et une contient 100 000 \$. On choisit une boîte au hasard ; $X$ est le gain.\par
+a) Quelle est l'image de $X$ ? \quad b) Établis la distribution de probabilité de $X$.\par
+c) Combien peut-on s'attendre à gagner, en moyenne, si on répète l'expérience plusieurs fois ?\par
+d) Que devient l'espérance si on ajoute 1000 \$ dans chaque boîte ? \quad e) si on multiplie le montant de chaque boîte par 10 ?
+\rep{60pt}{a) $\{1;\ 1000;\ 100\,000\}$ \quad b) $P(1)=\frac12$, $P(1000)=\frac13$, $P(100\,000)=\frac16$\par
+c) $E(X)=1\left(\frac12\right)+1000\left(\frac13\right)+100\,000\left(\frac16\right)=17\,000{,}50$ \$\par
+d) L'espérance augmente de 1000 \$ : 18 000,50 \$ \quad e) Elle est multipliée par 10 : 170 005 \$}
+\end{question}
+
+\begin{question}On choisit cinq personnes parmi sept filles et cinq garçons pour former le gouvernement des élèves. $X$ est le nombre de garçons choisis.\par
+a) Quelle est l'image de $X$ ? \quad b) Quelle est la probabilité qu'au moins trois garçons soient choisis ? \quad c) Combien de garçons peut-on s'attendre à choisir ?
+\rep{40pt}{a) $\{0,1,2,3,4,5\}$ \quad b) $\dfrac{_5C_3\,_7C_2+{}_5C_4\,_7C_1+{}_5C_5}{_{12}C_5}=\dfrac{210+35+1}{792}=\dfrac{41}{132}\approx0{,}31$\par c) $E(X)=\frac{5(5)}{12}\approx2{,}08$ : environ 2 garçons}
+\end{question}
+
+\begin{question}$X$ est le nombre d'ordinateurs que Max vend en une journée.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|*{5}{c|}}\hline Ordinateurs vendus & 0 & 1 & 2 & 3 & 4\\\hline Probabilité & 0,10 & 0,33 & 0,40 & 0,12 & 0,05\\\hline\end{tabular}}\end{center}
+a) Quelle est la probabilité que Max vende plus de deux ordinateurs ? \quad b) Calcule $E(X)$ et interprète le résultat.
+\rep{30pt}{a) $0{,}12+0{,}05=0{,}17$ \quad b) $E(X)=0+0{,}33+0{,}80+0{,}36+0{,}20=1{,}69$ : à long terme, Max vend en moyenne environ 1,7 ordinateur par jour.}
+\end{question}
+
+\begin{question}On propose un jeu à Laurence : elle tire une carte d'un jeu de 52 cartes. Un as lui rapporte 5 \$, une figure, 3 \$ ; pour toute autre carte, elle doit remettre 2 \$. Devrait-elle jouer ? Justifie.
+\rep{40pt}{$E(X)=5\left(\frac4{52}\right)+3\left(\frac{12}{52}\right)+(-2)\left(\frac{36}{52}\right)=\frac{20+36-72}{52}=-\frac4{13}\approx-0{,}31$ \$\par Non : elle perdrait en moyenne 31 ¢ par partie.}
+\end{question}
+
+\begin{question}On a lancé un dé 100 fois.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|*{6}{c|}}\hline Résultat & 1 & 2 & 3 & 4 & 5 & 6\\\hline Effectif & 19 & 12 & 9 & 18 & 20 & 22\\\hline\end{tabular}}\end{center}
+a) Calcule la moyenne pondérée. \quad b) Calcule l'espérance mathématique d'un lancer de dé. \quad c) Compare et explique.
+\rep{40pt}{a) $\frac{19+24+27+72+100+132}{100}=3{,}74$ \quad b) $E(X)=\frac{1+2+3+4+5+6}{6}=3{,}5$\par c) La moyenne de l'expérience (3,74) est proche de l'espérance (3,5). Avec plus de lancers, elle s'en rapprocherait (loi des grands nombres).}
+\end{question}
+
+\begin{reponses}
+\item c) 17 000,50 \$ d) 18 000,50 \$ e) 170 005 \$
+\item b) $\frac{41}{132}$ c) environ 2
+\item a) 0,17 b) 1,69
+\item Non : $E(X)\approx-0{,}31$ \$
+\item a) 3,74 b) 3,5
+\end{reponses}
+\end{document}
