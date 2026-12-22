@@ -8,6 +8,8 @@ on:
       - 'mmebernatchez.cls'
       - 'mmeb-*.tex'
       - 'build.sh'
+      - 'projet/**.tex'
+      - 'portfolio/**.tex'
   workflow_dispatch:
 
 permissions:

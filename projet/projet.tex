@@ -1,0 +1,14 @@
+% Outils communs du projet d'envergure (la foire des données)
+\AtBeginDocument{\hypersetup{hidelinks}}
+\newcommand{\etape}[1]{\par\Needspace{6\baselineskip}\vspace{8pt}{\titrefont\large\color{sarcelle}#1}\par\nobreak\vspace{3pt}}
+\newcommand{\sect}[1]{\par\Needspace{10\baselineskip}\vspace{10pt}{\titrefont\Large\color{encre}#1}\par\nobreak\vspace{4pt}}
+\newenvironment{alist}{\begin{itemize}[label=$\square$,leftmargin=22pt,itemsep=2pt]}{\end{itemize}}
+\newenvironment{plist}{\begin{itemize}[leftmargin=18pt,itemsep=2pt]}{\end{itemize}}
+\newtcolorbox{encadre}[1][]{enhanced,colback=papier,colframe=sarcelle,boxrule=0.8pt,arc=2pt,left=8pt,right=8pt,top=12pt,bottom=6pt,before={\par\vspace{8pt}},
+  overlay={\node[anchor=west,fill=soleil,text=encre,font=\sffamily\bfseries\small,inner sep=3pt,rounded corners=1pt] at ([xshift=10pt]frame.north west) {#1};}}
+\newcommand{\ligne}{\par\vspace{4pt}\noindent\rule{\linewidth}{0.4pt}\par}
+\newcommand{\lignes}[1]{\foreach \i in {1,...,#1}{\par\vspace{14pt}\noindent\textcolor{encre!40}{\rule{\linewidth}{0.4pt}}}\par}
+\newcommand{\trait}[1]{\rule{#1}{0.4pt}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcommand{\entetetab}{\rowcolor{sarcelle!15}}

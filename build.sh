@@ -37,7 +37,15 @@ for U in $units; do
   (cd $OUT && zip -q ../../dist/${C}_Unite$n.zip *.pdf)
   echo "$U : $(ls $OUT | wc -l) PDF, dist/${C}_Unite$n.zip"
 done
-zip -q -FS -r dist/${C}_Cours_complet.zip pdf/unite*
+# Projet d'envergure : la foire des données (dossier projet/)
+OUT=pdf/projet; mkdir -p $OUT
+for f in projet/[0-9]_*.tex; do
+  b=$(basename $f .tex); name=${b#*_}
+  run "${C}_Projet_${name^}" "\\input{$f}" $f
+done
+rm -f dist/${C}_Projet_envergure.zip; (cd $OUT && zip -q ../../dist/${C}_Projet_envergure.zip *.pdf)
+echo "Projet : dist/${C}_Projet_envergure.zip"
+zip -q -FS -r dist/${C}_Cours_complet.zip pdf/unite* pdf/projet
 
 # Volet facultatif : fiches du portfolio numérique (dossier portfolio/), à part du cours
 for f in portfolio/unite*/*.tex; do

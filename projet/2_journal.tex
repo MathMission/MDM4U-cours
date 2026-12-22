@@ -1,0 +1,233 @@
+\documentclass{mmebernatchez}
+\usepackage{hyperref}\usepackage{colortbl}\input{projet/projet}
+\lecon{Projet}\titrelecon{Journal de bord}\typedoc{Projet d'envergure}
+\makeatletter\renewcommand{\entete}{%
+  {\raggedright\fontsize{22}{26}\selectfont\titrefont{\color{sarcelle}Journal de bord}\par}
+  \vspace{2pt}{\large Projet d'envergure : la foire des données}\par\vspace{8pt}
+  {\normalsize Nom :\ \trait{0.5\linewidth}\hfill Groupe :\ \trait{0.15\linewidth}}\par\vspace{8pt}}\makeatother
+\newcommand{\page}[2]{\clearpage{\raggedright\fontsize{18}{22}\selectfont\titrefont{\color{sarcelle}#1}\par}\vspace{2pt}{\small\color{encre!70}#2}\par\vspace{8pt}}
+\newcommand{\boite}[2]{\par\noindent\begin{tcolorbox}[enhanced,colback=white,colframe=encre!35,boxrule=0.5pt,arc=1pt,left=4pt,right=4pt,top=3pt,bottom=3pt,height=#2]{\small\textbf{#1}}\end{tcolorbox}}
+\newcommand{\entreerows}[1]{\ifnum#1=6 \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \else \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \rule{0pt}{1.8cm} & & & & \\\hline \fi}
+\newcommand{\entrees}[1]{{\small\renewcommand{\arraystretch}{1}\begin{tabular}{|L{0.11\linewidth}|L{0.33\linewidth}|L{0.22\linewidth}|L{0.2\linewidth}|C{0.05\linewidth}|}\hline
+\entetetab\textbf{Date} & \textbf{Ce que j'ai fait depuis le dernier cours} & \textbf{Un problème ou une décision} & \textbf{Ma prochaine étape} & \textbf{Init.}\\\hline
+\entreerows{#1}
+\end{tabular}}}
+\newcommand{\verif}[2]{%
+\noindent #1 : \trait{0.5\linewidth}\hfill Écris $\checkmark$ (correct) ou $\times$ (à corriger). Explique chaque $\times$.\par\smallskip
+{\small\renewcommand{\arraystretch}{1.3}\begin{tabular}{|L{0.18\linewidth}|L{0.3\linewidth}|C{0.07\linewidth}|L{0.34\linewidth}|}\hline
+\entetetab\textbf{Élément} & \textbf{Ce que je vérifie} & $\checkmark$ / $\times$ & \textbf{Commentaire}\\\hline
+Question de recherche & Claire et précise ; on peut y répondre avec un sondage & & \\\hline
+Sous-questions & Liées à la question ; chacune correspond à au moins une question de sondage & & \\\hline
+Hypothèse & Répond à la question ; pourra être confirmée ou infirmée & & \\\hline
+Population et échantillonnage & Réaliste ; on peut joindre ces personnes ; taille suffisante & & \\\hline
+\end{tabular}}\par\smallskip
+{\small\renewcommand{\arraystretch}{1.25}\begin{tabular}{|C{0.05\linewidth}|C{0.08\linewidth}|C{0.08\linewidth}|C{0.09\linewidth}|C{0.09\linewidth}|L{0.46\linewidth}|}\hline
+\entetetab\textbf{N°} & \textbf{Claire} & \textbf{Neutre} & \textbf{Une seule idée} & \textbf{Choix complets} & \textbf{Commentaire}\\\hline
+1 & & & & & \\\hline 2 & & & & & \\\hline 3 & & & & & \\\hline 4 & & & & & \\\hline 5 & & & & & \\\hline 6 & & & & & \\\hline 7 & & & & & \\\hline 8 & & & & & \\\hline 9 & & & & & \\\hline 10 & & & & & \\\hline
+\end{tabular}}\par\smallskip
+{\small $\square$ oui \ $\square$ non \quad Au moins deux questions donnent une réponse numérique.\par
+$\square$ oui \ $\square$ non \quad Les questions de sondage permettent de vérifier l'hypothèse.\par
+$\square$ oui \ $\square$ non \quad Le sondage se remplit en moins de 5 minutes ; les réponses restent anonymes.}
+\boite{La suggestion la plus importante}{2.4cm}
+\noindent #2 : \trait{0.4\linewidth}\hfill Date : \trait{0.2\linewidth}}
+\newcommand{\fiche}[1]{\par\Needspace{12\baselineskip}\noindent{\titrefont\color{sarcelle}Fiche n° #1}\par\smallskip
+{\small\renewcommand{\arraystretch}{1}\begin{tabular}{|L{0.25\linewidth}|L{0.67\linewidth}|}\hline
+Kiosque de & \\\hline \rule{0pt}{1.1cm}Sa question de recherche & \\\hline \rule{0pt}{1.4cm}Ma question & \\\hline \rule{0pt}{1.4cm}La réponse reçue & \\\hline \rule{0pt}{1.1cm}Une force de l'analyse & \\\hline \rule{0pt}{1.1cm}Une limite ou un biais & \\\hline\end{tabular}}\par\vspace{12pt}}
+\newcommand{\grillevide}{\begin{center}\begin{tikzpicture}[x=0.5cm,y=0.5cm]\draw[encre!20,step=1] (0,0) grid (28,20);\draw[thick,->] (0,0)--(28.6,0);\draw[thick,->] (0,0)--(0,20.6);\node[below left] at (0,0) {\small 0};\end{tikzpicture}\end{center}}
+\begin{document}
+
+\sect{Règles du journal de bord}
+\begin{plist}
+\item Ton journal de bord \textbf{ne quitte pas la classe}.
+\item Au début de chaque période, ton enseignante te remet ton journal pendant 5 minutes : tu remplis une ligne de la page « Mes entrées ».
+\item Les autres pages se remplissent le jour indiqué sur chacune d'elles.
+\item Les données imprimées que ton enseignante te remet (données brutes et échantillons) s'ajoutent à la fin. Tu ne connais ni l'échantillon ni la variable avant le jour du labo.
+\end{plist}
+\sect{Table des matières}
+{\renewcommand{\arraystretch}{1.35}\begin{tabular}{|L{0.6\linewidth}|L{0.32\linewidth}|}\hline
+\entetetab\textbf{Section} & \textbf{Quand}\\\hline
+Mes entrées & Début de chaque période\\
+Point de contrôle 1 : rétroaction par les pairs & Semaine 1, jour 3\\
+Point de contrôle 2 : pitch à l'enseignante & Semaine 1, jours 4 et 5\\
+Point de contrôle 3 : planification à long terme & Semaine 2, jour 1\\
+Labo papier-crayon 1 : statistiques à une variable & Semaine 4\\
+Labo papier-crayon 2 : statistiques à deux variables & Semaine 5\\
+Passeport de visite & Mes deux jours de visite\\
+Mes données imprimées & Remises par l'enseignante\\\hline
+\end{tabular}}
+
+\page{Mes entrées}{Une ligne au début de chaque période, pendant 5 minutes}
+Écris ce que tu as fait sur ton projet depuis le dernier cours. Une bonne entrée est précise : « J'ai enlevé 3 réponses où les heures de sommeil dépassaient 24. Prochaine étape : refaire $Q_1$ et $Q_3$. » Si tu n'as pas travaillé sur ton projet, écris-le : ce n'est pas un problème.\par\smallskip
+\entrees{6}
+\page{Mes entrées (suite)}{}\entrees{9}
+\page{Mes entrées (suite)}{}\entrees{9}
+
+\page{Point de contrôle 1 : rétroaction par les pairs}{Semaine 1, jour 3 · Toute la période}
+\textbf{Étapes} : 1) Tu remplis la partie A (ton travail). 2) Tu lis la partie A de ton ou ta partenaire et tu écris ta rétroaction dans ton journal (partie B). 3) Ton ou ta partenaire te donne sa rétroaction : tu l'écris dans la partie C. 4) Le jour du pitch, tu remplis la page du point de contrôle 2.\par
+\textbf{Évaluation} : tes propres questions ne sont pas évaluées aujourd'hui. Ta note vient de la partie B : la rétroaction que tu donnes.
+\etape{Partie A — Rempli par l'auteur ou l'autrice}
+{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|L{0.26\linewidth}|L{0.66\linewidth}|}\hline
+\rule{0pt}{1.4cm}Question de recherche & \\\hline
+\rule{0pt}{2cm}Sous-questions & 1.\par\vspace{0.4cm}2.\par\vspace{0.4cm}3.\\\hline
+\rule{0pt}{1.4cm}Hypothèse & \\\hline
+Variables quantitatives & $x_1$ : \trait{0.5\linewidth}\par\vspace{4pt}$x_2$ : \trait{0.5\linewidth}\par\vspace{4pt}Autre : \trait{0.45\linewidth}\\\hline
+\rule{0pt}{0.9cm}Population à l'étude & \\\hline
+Méthode d'échantillonnage et taille prévue & Méthode : \trait{0.35\linewidth}\quad $n$ : \trait{0.12\linewidth}\\\hline
+\end{tabular}}
+\begin{encadre}[Des erreurs communes]
+\small$\times$ \textbf{Question orientée} : « Ne trouves-tu pas que les devoirs sont trop longs ? » \quad $\checkmark$ « Combien de minutes consacres-tu aux devoirs par soir ? »\par
+$\times$ \textbf{Deux idées} : « Combien d'heures dors-tu et fais-tu du sport ? » \quad $\checkmark$ « Combien d'heures dors-tu par nuit, en moyenne ? »\par
+$\times$ \textbf{Choix incomplets} : 0-1 h · 1-2 h · 2-3 h (et 3 h ou plus ?) \quad $\checkmark$ moins de 1 h · de 1 h à moins de 2 h · 2 h ou plus
+\end{encadre}
+
+\page{Mes questions de sondage}{Au moins deux questions doivent donner une réponse numérique.}
+{\small\renewcommand{\arraystretch}{1}\begin{tabular}{|C{0.05\linewidth}|L{0.68\linewidth}|L{0.18\linewidth}|}\hline
+\entetetab\textbf{N°} & \textbf{Question (avec les choix de réponses, s'il y en a)} & \textbf{Type de réponse}\\\hline
+\rule{0pt}{1.3cm}1 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}2 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}3 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}4 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}5 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}6 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}7 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}8 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}9 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline \rule{0pt}{1.3cm}10 & & {\footnotesize$\square$ numérique\par$\square$ choix\par$\square$ échelle}\\\hline
+\end{tabular}}
+
+\page{Partie B — La rétroaction que je donne}{Je révise le travail de mon ou ma partenaire. Cette partie est évaluée.}
+\verif{Mon ou ma partenaire}{Signature (moi, le réviseur ou la réviseuse)}
+
+\page{Partie C — La rétroaction que je reçois}{J'écris ici la rétroaction que mon ou ma partenaire me donne.}
+\verif{Réviseur ou réviseuse}{Signature du réviseur ou de la réviseuse}
+
+\page{Point de contrôle 2 : pitch à l'enseignante}{Semaine 1, jours 4 et 5 · 3 minutes par élève}
+Tu remplis cette page, puis tu viens présenter ton pitch de 3 minutes : ce que tu gardes et ce que tu changes, tes questions de sondage, et comment tu feras ta collecte de données.
+\boite{Ce que je garde et ce que je change à la suite de la rétroaction, et pourquoi (élément ou n° de question + changement)}{5.5cm}
+\boite{Une suggestion que je ne retiens pas, et pourquoi}{2.6cm}
+\etape{Comment je ferai ma collecte de données}
+{\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|L{0.34\linewidth}|L{0.58\linewidth}|}\hline
+\rule{0pt}{1cm}Mes répondants (qui ?) & \\\hline
+\rule{0pt}{1cm}Comment je vais les joindre (lien, courriel, en personne\dots) & \\\hline
+Nombre de répondants visé & \\\hline
+Réponses complètes d'ici la fin de la semaine 3 & $\square$ oui\\\hline
+\end{tabular}}\par\smallskip
+{\small Pendant les entrevues des autres : commence à taper tes questions dans ton formulaire. Tu le feras remplir seulement après l'approbation.}\par\medskip
+Ma signature : \trait{0.4\linewidth}
+\begin{encadre}[Point de contrôle 2 — enseignante]
+$\square$ Approuvé, tu peux faire remplir ton sondage \qquad $\square$ À revoir \hfill Initiales : \trait{1.5cm}
+\end{encadre}
+
+\page{Point de contrôle 3 : planification à long terme}{Semaine 2, jour 1 · En classe}
+Pour chaque tâche, écris ta date cible. Elle doit tomber avant la date « au plus tard », s'il y en a une. Coche chaque tâche quand elle est faite.\par\smallskip
+{\small\renewcommand{\arraystretch}{1.12}\begin{tabular}{|C{0.05\linewidth}|L{0.58\linewidth}|L{0.14\linewidth}|L{0.13\linewidth}|}\hline
+\entetetab\textbf{Fait} & \textbf{Tâche} & \textbf{Au plus tard} & \textbf{Ma date cible}\\\hline
+\multicolumn{4}{|l|}{\cellcolor{papier}\textbf{Collecte des données}}\\\hline
+$\square$ & Faire remplir mon sondage (partager le lien) & & \\\hline
+$\square$ & Vérifier le nombre de réponses ; relancer au besoin (au moins 30) & & \\\hline
+$\square$ & Réponses complètes dans mon fichier du tableur & Fin sem. 3 & \\\hline
+$\square$ & Nettoyer mes données dans un autre onglet & & \\\hline
+$\square$ & M'assurer d'avoir un présentoir (sinon, aviser l'enseignante) & Fin sem. 3 & \\\hline
+\multicolumn{4}{|l|}{\cellcolor{papier}\textbf{Analyse}}\\\hline
+$\square$ & Labo papier-crayon 1 : une variable & Semaine 4 & \\\hline
+$\square$ & Calculer les mesures à une variable dans le tableur & & \\\hline
+$\square$ & Faire les graphiques à une variable et réfléchir à ce qu'ils montrent & & \\\hline
+$\square$ & Labo papier-crayon 2 : deux variables & Semaine 5 & \\\hline
+$\square$ & Nuage de points, droite de régression, $r$ et $r^2$ dans le tableur & & \\\hline
+$\square$ & Remettre mon fichier du tableur complet & Fin sem. 5 & \\\hline
+\multicolumn{4}{|l|}{\cellcolor{papier}\textbf{Conclusions}}\\\hline
+$\square$ & Vérifier mon hypothèse : confirmée ou infirmée ? & & \\\hline
+$\square$ & Répondre à ma question de recherche et à mes sous-questions & & \\\hline
+$\square$ & Écrire mes conclusions, appuyées par mes données & & \\\hline
+$\square$ & Noter les limites et les biais, dont la qualité de mes questions de sondage & & \\\hline
+\multicolumn{4}{|l|}{\cellcolor{papier}\textbf{Présentoir}}\\\hline
+$\square$ & Choisir les 3 ou 4 graphiques les plus importants & & \\\hline
+$\square$ & Imprimer mes graphiques en grand & & \\\hline
+$\square$ & Monter le présentoir : titre, question, hypothèse, méthode, graphiques, conclusion, limites & Fin sem. 6 & \\\hline
+\multicolumn{4}{|l|}{\cellcolor{papier}\textbf{Pitch et foire}}\\\hline
+$\square$ & Préparer le plan de mon pitch de 3 minutes (sans notes) & & \\\hline
+$\square$ & Pratiquer avec un partenaire & Semaine 6 & \\\hline
+$\square$ & Préparer mes réponses aux questions possibles ($r$, biais, données aberrantes) & Semaine 7 & \\\hline
+\end{tabular}}
+
+\page{Ma réflexion sur ma planification}{Point de contrôle 3 (suite)}
+\boite{1. Quelles tâches risquent de te prendre le plus de temps ? Pourquoi ?}{3.6cm}
+\boite{2. Quelles autres obligations dois-tu prévoir d'ici la foire (examens, travaux d'autres cours, emploi, sports) ?}{3.6cm}
+\boite{3. Que feras-tu si ton sondage ne reçoit pas assez de réponses à temps ?}{3.6cm}
+\boite{4. Quel outil vas-tu utiliser pour suivre ta planification (calendrier, agenda, autre) ?}{2.6cm}
+Ma signature : \trait{0.4\linewidth}
+\begin{encadre}[Point de contrôle 3 — enseignante]
+$\square$ Planification complète \qquad $\square$ À compléter \hfill Initiales : \trait{1.5cm}
+\end{encadre}
+
+\page{Labo papier-crayon 1 : statistiques à une variable}{Semaine 4 · Téléphone et ordinateur rangés}
+Date : \trait{0.25\linewidth}
+\etape{Partie A — Je montre que je sais calculer}
+Utilise l'échantillon d'une seule variable que ton enseignante te remet aujourd'hui.\par\smallskip
+Variable de l'échantillon — $x$ : \trait{0.45\linewidth}\quad $n$ : \trait{0.12\linewidth}\par\smallskip
+{\small\renewcommand{\arraystretch}{1}\begin{tabular}{|L{0.2\linewidth}|L{0.52\linewidth}|L{0.18\linewidth}|}\hline
+\entetetab\textbf{Mesure} & \textbf{Démarche} & \textbf{Résultat}\\\hline
+\rule{0pt}{1.45cm}Moyenne & & \\\hline \rule{0pt}{1.45cm}Médiane & & \\\hline \rule{0pt}{1.1cm}Mode & & \\\hline
+\rule{0pt}{1.45cm}$Q_1$ & & \\\hline \rule{0pt}{1.45cm}$Q_3$ & & \\\hline \rule{0pt}{1.1cm}Écart interquartile & & \\\hline
+\end{tabular}}
+\boite{1. Que t'apprennent ces mesures sur cet échantillon ? Compare la moyenne et la médiane : qu'est-ce que cela dit de la forme de la distribution ?}{3.2cm}
+
+\page{Labo 1 — Partie B : mon plan d'analyse}{Sur quelles autres variables de ton sondage vas-tu calculer ces mesures dans le tableur ?}
+{\small\renewcommand{\arraystretch}{1}\begin{tabular}{|L{0.18\linewidth}|L{0.17\linewidth}|L{0.26\linewidth}|L{0.28\linewidth}|}\hline
+\entetetab\textbf{Variable} & \textbf{Quantitative ou qualitative ?} & \textbf{Mesures et graphique prévus} & \textbf{Pourquoi ? (lien avec ta question)}\\\hline
+\rule{0pt}{1.4cm}$x_1$ : & & & \\\hline \rule{0pt}{1.4cm}$x_2$ : & & & \\\hline \rule{0pt}{1.4cm}$x_3$ : & & & \\\hline \rule{0pt}{1.4cm}$x_4$ : & & & \\\hline
+\end{tabular}}
+\boite{2. Qu'est-ce que tu t'attends à voir pour ta variable la plus importante ? Donne une prédiction : moyenne approximative, valeurs les plus fréquentes, forme de la distribution. Pourquoi ?}{3.4cm}
+\boite{3. Pour tes variables, quelle mesure de tendance centrale représentera le mieux tes données : la moyenne, la médiane ou le mode ? Pourquoi ?}{2.8cm}
+\boite{4. Quels problèmes prévois-tu dans tes données (réponses impossibles, données aberrantes, réponses manquantes) ? Comment vas-tu les traiter ?}{2.8cm}
+
+\page{Labo 1 — Partie C : dans le tableur}{Au cours suivant : réalise ton plan sur toutes tes données.}
+\begin{alist}
+\item Les mesures de ton plan, calculées avec des formules, pour chaque variable de la partie B
+\item Au moins un graphique à une variable, avec un titre, des axes et des unités
+\item L'écart type de ta variable la plus importante
+\end{alist}
+\boite{5. Compare ta prédiction (question 2) avec le résultat obtenu dans le tableur. Ta prédiction était-elle juste ? Explique l'écart.}{6cm}
+\boite{6. As-tu changé ton plan en cours de route ? Qu'as-tu changé et pourquoi ?}{5cm}
+
+\page{Labo papier-crayon 2 : statistiques à deux variables}{Semaine 5 · Téléphone et ordinateur rangés}
+Date : \trait{0.25\linewidth}
+\etape{Partie A — Je montre que je sais le faire}
+Utilise l'échantillon de deux variables que ton enseignante te remet aujourd'hui. Trace le nuage de points, gradue et nomme les axes, puis trace une droite d'ajustement à l'\oe il.\par\smallskip
+$x$ : \trait{0.3\linewidth} (variable indépendante)\hfill $y$ : \trait{0.3\linewidth} (variable dépendante)
+\grillevide
+{\small\renewcommand{\arraystretch}{1.25}\begin{tabular}{|L{0.3\linewidth}|L{0.62\linewidth}|}\hline
+Sens du lien & $\square$ positif \quad $\square$ négatif \quad $\square$ aucun lien\\\hline
+Force du lien & $\square$ forte \quad $\square$ modérée \quad $\square$ faible \quad $\square$ nulle\\\hline
+Estimation de $r$ & $r\approx$ \trait{2cm}\\\hline
+Équation de ta droite à l'\oe il & $y=$ \trait{2cm}$\,x+{}$\trait{2cm}\\\hline
+\end{tabular}}
+
+\page{Labo 2 — Partie B : mon plan d'analyse}{Réfléchis à ce que tu feras avec toutes tes données dans le tableur.}
+\boite{1. Prévois-tu étudier la corrélation entre d'autres variables de ton sondage ? Si oui, lesquelles ($x$ : \dots, $y$ : \dots) et pourquoi ? Si non, pourquoi ?}{3.4cm}
+\boite{2. Pour tes deux variables principales, quel lien t'attends-tu à trouver (sens et force) ? Quelle valeur de $r$ prédis-tu ? Explique.}{3.2cm}
+\boite{3. Laquelle de tes variables est la variable indépendante ($x$) et laquelle est la variable dépendante ($y$) ? Explique ton choix.}{2.6cm}
+\boite{4. Une donnée aberrante pourrait-elle changer beaucoup la valeur de $r$ ? Comment vas-tu la repérer et que feras-tu ?}{2.6cm}
+\boite{5. Quelle variable cachée pourrait influencer ce lien ? Explique.}{2.4cm}
+
+\page{Labo 2 — Partie C : dans le tableur}{Au cours suivant : réalise ton plan sur toutes tes données.}
+{\small\renewcommand{\arraystretch}{1.35}\begin{tabular}{|L{0.38\linewidth}|L{0.54\linewidth}|}\hline
+Paire principale & $x$ : \trait{0.18\linewidth}\quad $y$ : \trait{0.18\linewidth}\\\hline
+Coefficient de corrélation & $r=$ \trait{2cm}\\\hline
+Coefficient de détermination & $r^2=$ \trait{2cm}\\\hline
+Équation de la droite de régression & $y=$ \trait{2cm}$\,x+{}$\trait{2cm}\\\hline
+\rule{0pt}{1cm}Données aberrantes repérées & \\\hline
+\end{tabular}}
+\boite{6. Compare ta prédiction de $r$ (question 2) avec la valeur obtenue. Ta prédiction était-elle juste ? Explique l'écart.}{3.6cm}
+\boite{7. Enlève ta donnée aberrante la plus marquée dans une copie de l'onglet. $r$ augmente-t-il ou diminue-t-il ? Pourquoi ?}{3.4cm}
+\boite{8. Que t'apprennent tes résultats sur ton hypothèse ? Est-elle confirmée, infirmée, ou est-ce trop tôt pour le dire ?}{3.4cm}
+
+\page{Passeport de visite}{Foire des données · Semaine 7}
+Mon groupe : A / B / C\par\smallskip
+Tu visites deux jours. Remplis une fiche par kiosque, à la main, pendant les 3 minutes d'écriture de chaque rotation. Au moins 3 kiosques par jour (6 en tout). Ton journal reste en classe. Tes 3 meilleures fiches sont notées.\par\smallskip
+Une bonne question est liée aux mathématiques du cours : $r$, la médiane ou la moyenne, l'échantillonnage, les biais.
+\begin{plist}
+\item \textbf{Faible} : « Pourquoi as-tu choisi ce sujet ? »
+\item \textbf{Forte} : « Ta moyenne est plus grande que ta médiane. Ta distribution est-elle asymétrique à droite ? Qu'est-ce qui l'explique ? »
+\item \textbf{Forte} : « Tu as sondé seulement des élèves de 12\textsuperscript{e} année. Peux-tu généraliser à toute l'école ? »
+\end{plist}
+\fiche{1}\fiche{2}\fiche{3}\fiche{4}\fiche{5}\fiche{6}\fiche{7}
+
+\page{Mes données imprimées}{Ajoute ici les feuilles que ton enseignante te remet.}
+\begin{alist}
+\item Données brutes de mon sondage (remises le \trait{3cm})
+\item Échantillon du labo papier-crayon 1 (remis le jour du labo)
+\item Échantillon du labo papier-crayon 2 (remis le jour du labo)
+\end{alist}
+\end{document}

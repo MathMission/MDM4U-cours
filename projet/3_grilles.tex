@@ -1,0 +1,108 @@
+\documentclass{mmebernatchez}
+\usepackage{hyperref}\usepackage{colortbl}\input{projet/projet}
+\lecon{Projet}\titrelecon{Grilles d'évaluation}\typedoc{Projet d'envergure}
+\makeatletter\renewcommand{\entete}{}\makeatother
+\newcommand{\grille}[7]{%
+  \clearpage
+  {\raggedright\fontsize{20}{24}\selectfont\titrefont{\color{sarcelle}Grille #1}\quad #3\hfill{\normalsize Note : \trait{1.4cm} / #4}\par}
+  \vspace{2pt}{\small\color{encre!70}Grille n° #1 de 11 · #2}\par\vspace{6pt}
+  Nom : \trait{0.5\linewidth}\hfill Groupe de foire : A / B / C\par\vspace{6pt}
+  {\small\renewcommand{\arraystretch}{1.2}\begin{tabular}{|L{0.2\linewidth}|L{0.72\linewidth}|}\hline
+  \entetetab Grille remise & #5\\\hline Évalué & #6\\\hline Où je regarde & #7\\\hline\end{tabular}}\par\vspace{6pt}
+  {\footnotesize Je surligne le niveau atteint pour chaque élément. R (rien ou insuffisant) : 0 · Niveau 1 : 50 à 59 \% des points · Niveau 2 : 60 à 69 \% · Niveau 3 : 70 à 79 \% · Niveau 4 : 80 à 100 \%.}\par\vspace{6pt}}
+\newenvironment{criteres}[1]{\footnotesize\renewcommand{\arraystretch}{1.5}\def\tot{#1}%
+  \begin{tabular}{|L{0.15\linewidth}|L{0.15\linewidth}|L{0.15\linewidth}|L{0.15\linewidth}|L{0.17\linewidth}|C{0.07\linewidth}|}\hline
+  \entetetab\textbf{Élément} & \textbf{Niveau 1} & \textbf{Niveau 2} & \textbf{Niveau 3} & \textbf{Niveau 4} & \textbf{Points}\\\hline}
+  {\multicolumn{5}{|r|}{\textbf{Total}} & \trait{0.5cm}/\tot\\\hline\end{tabular}\par\vspace{10pt}\textbf{Commentaires}\lignes{3}}
+\newcommand{\crit}[6]{\textbf{#1} & #2 & #3 & #4 & #5 & \trait{0.5cm}/#6\\\hline}
+\begin{document}
+
+\grille{1}{Habiletés de la pensée}{Journal de bord}{7}{Semaine 1, jour 1 (avec ton journal)}{Semaine 6, jour 5}{Journal, « Mes entrées »}
+\begin{criteres}{7}
+\crit{Régularité}{Entrées pour moins de la moitié des périodes}{Entrées pour la moitié à trois quarts des périodes}{Entrées pour presque toutes les périodes}{Une entrée à chaque période}{3}
+\crit{Précision}{Entrées très générales (« j'ai travaillé »)}{Ce qui a été fait, sans détails}{Précises : quoi, combien, où}{Précises ; la progression se voit d'une entrée à l'autre}{2}
+\crit{Problèmes, décisions et prochaine étape}{Rarement indiqués}{Nommés sans explication}{Expliqués}{Expliqués ; décisions justifiées qui guident la suite}{2}
+\end{criteres}
+
+\grille{2}{Habiletés de la pensée}{Rétroaction par les pairs}{8}{Semaine 1, jour 2}{Semaine 1, jour 3 (point de contrôle 1)}{Journal, partie B}
+\begin{criteres}{8}
+\crit{Vérification de la question, des sous-questions, de l'hypothèse et de l'échantillonnage}{Quelques éléments cochés, sans explication}{Tous les éléments cochés ; explications vagues}{Chaque $\times$ expliqué clairement}{Explications précises avec une reformulation proposée}{2}
+\crit{Révision des questions de sondage}{Peu de questions révisées}{Toutes révisées ; commentaires généraux (« pas clair »)}{Chaque $\times$ expliqué selon le critère touché}{Chaque $\times$ expliqué avec une version corrigée de la question}{3}
+\crit{Vue d'ensemble}{Incomplète}{Complète, sans réflexion}{Complète et juste}{Complète, juste et appuyée d'exemples}{1}
+\crit{Suggestion la plus importante}{Vague ou absente}{Générale}{Précise et utile}{Précise et prioritaire, justifiée par la question de recherche}{2}
+\end{criteres}
+
+\grille{3}{Habiletés de la pensée}{Plan d'analyse et réflexion}{10}{Semaine 3, jour 5}{Labos papier-crayon 1 et 2, parties B et C (semaines 4 et 5)}{Journal, labos 1 et 2, parties B et C}
+\begin{criteres}{10}
+\crit{Plan d'analyse}{Variables choisies sans justification}{Justification générale}{Justifié et lié à la question de recherche}{Lié aux sous-questions, avec un ordre d'analyse réfléchi}{2}
+\crit{Prédictions}{Absentes ou vagues}{Sans justification}{Claires et justifiées}{Chiffrées et justifiées par la connaissance du sujet}{2}
+\crit{Comparaison avec les résultats}{Absente}{Dit si la prédiction était juste}{Explique les écarts}{Explique les écarts et ajuste son plan}{2}
+\crit{Données aberrantes et variable cachée}{Absent}{Nommées}{Effet expliqué}{Effet vérifié dans le tableur et discuté}{2}
+\crit{Profondeur de l'analyse}{Réponses courtes, minimales}{Quelques idées développées}{Réflexion développée}{Réflexion critique : remet ses choix en question, propose des améliorations}{2}
+\end{criteres}
+
+\grille{4}{Connaissance et compréhension}{Statistiques à une variable}{10}{Semaine 4, jour 1}{Labo papier-crayon 1 (semaine 4) et fichier du tableur (semaine 5)}{Journal, labo 1 ; fichier du tableur}
+\begin{criteres}{10}
+\crit{Partie A : moyenne, médiane, mode}{Plusieurs erreurs}{Une ou deux erreurs ; démarche partielle}{Exacts ; démarche montrée}{Exacts ; démarche claire, complète et vérifiée}{2}
+\crit{Partie A : $Q_1$, $Q_3$, écart interquartile}{Plusieurs erreurs}{Une ou deux erreurs}{Exacts ; démarche montrée}{Exacts ; démarche claire et complète}{2}
+\crit{Tableur : toutes les données}{Peu de mesures, sans formules}{Mesures pour une seule variable}{Mesures avec formules pour les variables du plan, dont l'écart type}{Tout cela, bien organisé et identifié, facile à vérifier}{2}
+\crit{Interprétation}{Répète les nombres}{Décrit la distribution}{Explique la forme (moyenne et médiane) dans le contexte}{Relie la forme à la question de recherche et à l'effet des valeurs extrêmes}{2}
+\crit{Profondeur de l'analyse}{S'en tient au minimum exigé}{Quelques liens entre les résultats}{Compare plusieurs variables entre elles}{Va plus loin : sous-groupes comparés, résultats reliés, dispersion utilisée pour nuancer}{2}
+\end{criteres}
+
+\grille{5}{Connaissance et compréhension}{Choix des graphiques}{10}{Semaine 4, jour 2}{Fichier du tableur (semaine 5) et présentoir}{Fichier du tableur ; présentoir}
+\begin{criteres}{10}
+\crit{Type de graphique}{Souvent inapproprié}{Parfois inapproprié}{Approprié à chaque variable}{Approprié et choisi pour mettre le message en valeur}{3}
+\crit{Éléments complets (titre, axes, unités, légende)}{Plusieurs manquants}{Quelques manquants}{Complets}{Complets et précis (unités, $n$, source)}{3}
+\crit{Lisibilité}{Difficile à lire}{Lisible avec effort}{Clair}{Le message se lit d'un coup d'\oe il}{2}
+\crit{Graphiques exigés}{Un seul type}{Un des deux exigés manque ou est incomplet}{Graphique à une variable et nuage de points avec droite}{Les deux, plus des graphiques pertinents (boîtes à moustaches, comparaison de groupes)}{2}
+\end{criteres}
+
+\grille{6}{Connaissance et compréhension}{Statistiques à deux variables}{10}{Semaine 5, jour 1}{Labo papier-crayon 2 (semaine 5) et fichier du tableur}{Journal, labo 2 ; fichier du tableur}
+\begin{criteres}{10}
+\crit{Partie A : nuage de points}{Axes manquants ou points mal placés}{Quelques erreurs}{Axes gradués et nommés ; points justes}{Tout cela, avec une échelle bien choisie}{2}
+\crit{Partie A : estimation}{Sens ou force erronés}{Sens juste ; force ou $r$ peu réaliste}{Sens, force et $r$ raisonnables ; droite plausible}{Estimation proche, justifiée par la forme du nuage}{2}
+\crit{Tableur : $r$, $r^2$ et équation}{Manquants}{Présents avec des erreurs}{Corrects}{Corrects, avec le graphique, clairement identifiés}{2}
+\crit{Interprétation de $r$}{Donne $r$ sans explication}{Nomme le sens et la force}{Explique le lien dans le contexte}{Explique et nuance : taille de l'échantillon, données aberrantes, sens de $r^2$}{2}
+\crit{Profondeur de l'analyse}{Seulement la paire de l'échantillon}{Mentionne d'autres liens sans les étudier}{Étudie au moins une autre corrélation}{Compare plusieurs corrélations ou des sous-groupes et en tire une conclusion d'ensemble}{2}
+\end{criteres}
+
+\grille{7}{Mise en application}{Conclusion et limites}{8}{Semaine 6, jour 1}{Foire des données et fichier du tableur}{Ton kiosque ; fichier du tableur}
+\begin{criteres}{8}
+\crit{Hypothèse}{Non abordée}{Confirmée ou infirmée, sans données}{Confirmée ou infirmée à l'aide des données}{À l'aide des données, avec nuance (en partie confirmée\dots)}{2}
+\crit{Question de recherche}{Peu de lien}{Répond à la question principale}{Répond à la question et aux sous-questions}{Réponse complète qui relie les résultats entre eux}{2}
+\crit{Questions de sondage et limites}{Absentes}{Nommées}{Effet sur les résultats expliqué (biais, taille de l'échantillon, variable cachée)}{Effet expliqué et amélioration proposée}{2}
+\crit{Profondeur de l'analyse}{Répète les résultats}{Quelques interprétations}{Interprétation réfléchie}{Dépasse les données : portée des résultats, nouvelles questions de recherche}{2}
+\end{criteres}
+
+\grille{8}{Communication}{Pitch}{10}{Semaine 6, jour 2}{Foire des données (le jour de ton groupe)}{Ton kiosque}
+\begin{criteres}{10}
+\crit{Question et hypothèse}{Absentes ou confuses}{Présentées, mais floues}{Claires}{Claires ; l'intérêt du sujet est expliqué}{2}
+\crit{Organisation}{Désordonnée}{En partie logique}{Logique jusqu'à la conclusion}{Fluide ; idées clés bien hiérarchisées}{2}
+\crit{Appui des données}{Peu de données}{Certaines affirmations appuyées}{Chaque affirmation appuyée}{Données choisies avec soin et expliquées}{3}
+\crit{Sans notes, en 3 minutes}{Lit ses notes}{Consulte souvent ses notes ou dépasse le temps}{Sans notes, dans le temps}{Naturel ; s'adapte au visiteur}{2}
+\crit{Langage mathématique}{Souvent imprécis}{Quelques erreurs}{Juste}{Juste et précis}{1}
+\end{criteres}
+
+\grille{9}{Communication}{Défense}{10}{Semaine 6, jour 3}{Foire des données (le jour de ton groupe)}{Ton kiosque, pendant la rotation où l'enseignante y est}
+\begin{criteres}{10}
+\crit{Réponses aux questions des visiteurs}{Souvent inexactes}{En partie exactes}{Exactes, appuyées par les données}{Exactes et nuancées, avec des exemples tirés des données}{4}
+\crit{Question surprise de l'enseignante}{Ne peut pas répondre}{Réponse partielle, avec aide}{Réponse juste}{Réponse juste et immédiate ; réussit aussi une question plus difficile}{4}
+\crit{Utilisation du tableur}{Ne s'en sert pas}{S'en sert avec difficulté}{S'en sert pour appuyer ses réponses}{S'en sert avec aisance, modifie un calcul sur demande}{2}
+\end{criteres}
+
+\grille{10}{Communication}{Présentoir}{5}{Semaine 6, jour 4}{Présentoir prêt à la fin de la semaine 6 ; évalué à la foire}{Ton kiosque}
+\begin{criteres}{5}
+\crit{Éléments requis}{Plusieurs manquants}{Un ou deux manquants}{Tous présents}{Tous présents et bien mis en valeur}{2}
+\crit{Lisibilité}{Difficile à lire}{Lisible de près seulement}{Lisible à 2 mètres}{Lisible d'un coup d'\oe il à 2 mètres}{1}
+\crit{Concision}{Paragraphes}{Plus de 50 mots}{50 mots au plus}{Mots choisis : chaque mot compte}{1}
+\crit{Organisation}{Désordonnée}{En partie organisée}{Soignée et logique}{Soignée ; guide le regard du visiteur}{1}
+\end{criteres}
+
+\grille{11}{Mise en application}{Passeport de visite}{12}{Semaine 7, jour 1}{Tes deux jours de visite}{Journal, passeport de visite : tes 3 meilleures fiches}
+\begin{criteres}{12}
+\crit{Questions posées}{Générales, sans lien avec le cours (« Pourquoi ce sujet ? »)}{Liées au sujet, mais pas aux concepts du cours}{Liées aux concepts du cours ($r$, moyenne, médiane, échantillonnage, biais)}{Pointues : elles mettent l'analyse à l'épreuve}{6}
+\crit{Forces et limites relevées}{Vagues}{Générales}{Précises}{Précises et justifiées par ce qui a été vu au kiosque}{4}
+\crit{Fiches complètes}{Incomplètes}{En partie complètes}{Complètes}{Complètes ; réponses reçues notées fidèlement}{2}
+\end{criteres}
+\end{document}
