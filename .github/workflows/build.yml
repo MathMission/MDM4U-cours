@@ -6,6 +6,7 @@ on:
     paths:
       - 'unite*/**.tex'
       - 'mmebernatchez.cls'
+      - 'mmeb-*.tex'
       - 'build.sh'
   workflow_dispatch:
 
@@ -20,7 +21,7 @@ jobs:
       - name: Installer LaTeX
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends texlive-xetex texlive-latex-extra texlive-pictures texlive-lang-french texlive-fonts-recommended zip
+          sudo apt-get install -y -qq --no-install-recommends texlive-xetex texlive-latex-extra texlive-latex-recommended texlive-pictures texlive-lang-french texlive-fonts-recommended zip
       - name: Compiler toutes les unités
         run: ./build.sh
       - name: Enregistrer les PDF dans le dépôt
