@@ -1,0 +1,136 @@
+\documentclass{mmebernatchez}
+\lecon{Examen blanc}\titrelecon{Gestion des données}\typedoc{Examen blanc}
+\begin{document}
+
+\noindent\textbf{Durée :} 2 heures \hfill \textbf{Total :} 60 points\par
+Montre toute ta démarche. La calculatrice et le tableau des écarts réduits (cote $z$) sont permis. Laisse les probabilités en fraction simplifiée ou arrondis au millième.
+
+\section*{Connaissance et compréhension (17 points)}
+
+\noindent\textit{Questions 1 à 8 : choix multiples (1 point chacune).}
+
+\begin{question}On interroge chaque 20\textsuperscript{e} client qui entre dans un magasin. Quelle est la méthode d'échantillonnage ?\par
+a) aléatoire simple \quad b) systématique \quad c) stratifié \quad d) en grappes
+\rep{14pt}{b) systématique}
+\end{question}
+
+\begin{question}La couleur préférée d'un élève est une variable\dots\par
+a) qualitative nominale \quad b) qualitative ordinale \quad c) quantitative discrète \quad d) quantitative continue
+\rep{14pt}{a) qualitative nominale}
+\end{question}
+
+\begin{question}« Ne croyez-vous pas que la ville devrait construire une nouvelle piscine ? » Cette question crée surtout un biais\dots\par
+a) d'échantillonnage \quad b) de non-réponse \quad c) de réponse \quad d) de surreprésentation
+\rep{14pt}{c) de réponse (question tendancieuse)}
+\end{question}
+
+\begin{question}Dans une distribution asymétrique à gauche, en général\dots\par
+a) $\mu<$ médiane \quad b) $\mu=$ médiane \quad c) $\mu>$ médiane \quad d) le mode est plus petit que la moyenne
+\rep{14pt}{a) la moyenne est inférieure à la médiane}
+\end{question}
+
+\begin{question}Un coefficient de corrélation $r=0{,}15$ indique une corrélation\dots\par
+a) positive forte \quad b) positive faible \quad c) négative faible \quad d) parfaite
+\rep{14pt}{b) positive faible}
+\end{question}
+
+\begin{question}Quelle est la valeur de $_{10}C_3$ ?\par
+a) $30$ \quad b) $120$ \quad c) $720$ \quad d) $1000$
+\rep{14pt}{b) $120$}
+\end{question}
+
+\begin{question}$A$ et $B$ sont des événements indépendants, avec $P(A)=0{,}5$ et $P(B)=0{,}4$. Alors $P(A\cap B)=$\par
+a) $0{,}9$ \quad b) $0{,}1$ \quad c) $0{,}2$ \quad d) $0{,}45$
+\rep{14pt}{c) $0{,}5\times0{,}4=0{,}2$}
+\end{question}
+
+\begin{question}On choisit 6 cartes sans remise dans une pile de 30 cartes, dont 10 sont rouges. Le nombre attendu de cartes rouges est\dots\par
+a) $1$ \quad b) $2$ \quad c) $3$ \quad d) $6$
+\rep{14pt}{b) $\frac{6\times10}{30}=2$}
+\end{question}
+
+\begin{question}\textbf{[5 points]} Voici le nombre de livres lus cette année par 8 élèves :\ 4, 7, 7, 9, 10, 12, 13, 18.\par
+Calcule la moyenne, la médiane, $Q_1$, $Q_3$ et l'écart type.
+\rep{90pt}{$\mu=\frac{80}{8}=10$ ; médiane $=\frac{9+10}{2}=9{,}5$\par
+$Q_1=7$ (médiane de 4, 7, 7, 9) ; $Q_3=12{,}5$ (médiane de 10, 12, 13, 18)\par
+$\sigma\approx4{,}06$}
+\end{question}
+
+\begin{question}\textbf{[4 points]} Évalue.\par
+a) $\dfrac{10!}{8!\,2!}$ \quad b) $_6P_4$ \quad c) le nombre d'arrangements des lettres du mot BALLON
+\rep{60pt}{a) $\frac{10\times9}{2}=45$ \quad b) $6\times5\times4\times3=360$ \quad c) deux L identiques : $\frac{6!}{2!}=360$}
+\end{question}
+
+\section*{Habiletés de la pensée (16 points)}
+
+\begin{question}\textbf{[5 points]} La durée de vie d'une pile suit une distribution normale de moyenne 40 heures et d'écart type 4 heures.\par
+a) Quel pourcentage des piles dure entre 36 et 46 heures ?\par
+b) Le fabricant veut remplacer gratuitement seulement 2 \% des piles. Quelle durée minimale doit-il garantir ?
+\rep{120pt}{a) $z=\frac{36-40}{4}=-1$ et $z=\frac{46-40}{4}=1{,}5$ : $0{,}9332-0{,}1587=0{,}7745$, environ 77,5 \%\par
+b) $z\approx-2{,}05$ : $40-2{,}05(4)\approx31{,}8$ heures}
+\end{question}
+
+\begin{question}\textbf{[6 points]} On a demandé à 200 élèves leur moyen de transport et s'ils sont arrivés en retard ce matin.\par\smallskip
+{\centering\small\begin{tabular}{|l|c|c|c|}\hline & En retard & À l'heure & Total\\\hline Autobus & 12 & 68 & 80\\\hline Voiture & 4 & 46 & 50\\\hline À pied & 7 & 63 & 70\\\hline Total & 23 & 177 & 200\\\hline\end{tabular}\par}\smallskip
+a) Quelle est la probabilité qu'un élève soit arrivé en retard ?\par
+b) Quelle est la probabilité qu'un élève ait pris l'autobus, sachant qu'il est arrivé en retard ?\par
+c) Les événements « prendre l'autobus » et « arriver en retard » sont-ils indépendants ? Justifie.
+\rep{120pt}{a) $\frac{23}{200}=0{,}115$\par
+b) $\frac{12}{23}\approx0{,}522$\par
+c) $P(\text{retard}\mid\text{autobus})=\frac{12}{80}=0{,}15\neq P(\text{retard})=0{,}115$. Ils ne sont donc pas indépendants.}
+\end{question}
+
+\begin{question}\textbf{[5 points]} a) Un code d'accès commence par une lettre, suivie de 3 chiffres différents. Combien de codes sont possibles ?\par
+b) Six amis s'assoient en rangée au cinéma. De combien de façons peuvent-ils s'asseoir si Zoé et Malik doivent être côte à côte ?\par
+c) \dots\ si Zoé et Malik ne doivent pas être côte à côte ?
+\rep{100pt}{a) $26\times10\times9\times8=18\,720$\par
+b) on les traite comme un bloc : $5!\times2!=240$\par
+c) $6!-240=720-240=480$}
+\end{question}
+
+\section*{Mise en application (17 points)}
+
+\begin{question}\textbf{[6 points]} Voici l'âge d'une voiture d'occasion et son prix de vente.\par\smallskip
+{\centering\small\begin{tabular}{|l|*{6}{c|}}\hline Âge (années) & 1 & 2 & 3 & 4 & 5 & 6\\\hline Prix (milliers de \$) & 28 & 24 & 21 & 18 & 16 & 13\\\hline\end{tabular}\par}\smallskip
+a) Détermine l'équation de la droite de régression, $r$ et $r^2$.\par
+b) Interprète la pente dans le contexte.\par
+c) Prédis le prix d'une voiture de 8 ans. Cette prédiction est-elle fiable ? Explique.
+\rep{140pt}{a) $y\approx-2{,}91x+30{,}20$ ; $r\approx-0{,}995$ ; $r^2\approx0{,}991$\par
+b) Le prix diminue d'environ 2\,910 \$ par année d'âge.\par
+c) $-2{,}91(8)+30{,}20\approx6{,}9$, soit environ 6\,900 \$. Prudence : c'est une extrapolation (les données vont de 1 à 6 ans).}
+\end{question}
+
+\begin{question}\textbf{[6 points]} Une joueuse de soccer réussit 80 \% de ses tirs de pénalité. Elle en tire 10.\par
+a) Quelle est la probabilité qu'elle en réussisse exactement 8 ? \quad b) au moins 9 ?\par
+c) Combien de tirs peut-elle s'attendre à réussir ?
+\rep{110pt}{$X\sim B(10;\,0{,}8)$\par
+a) $_{10}C_8(0{,}8)^8(0{,}2)^2\approx0{,}302$\par
+b) $_{10}C_9(0{,}8)^9(0{,}2)+(0{,}8)^{10}\approx0{,}268+0{,}107=0{,}376$\par
+c) $E(X)=10(0{,}8)=8$ tirs}
+\end{question}
+
+\begin{question}\textbf{[5 points]} Une école vend 500 billets de tirage à 5 \$ chacun. Les prix sont : 1 prix de 300 \$, 5 prix de 50 \$ et 10 prix de 10 \$.\par
+a) Calcule l'espérance de gain pour une personne qui achète un billet.\par
+b) Combien l'école peut-elle s'attendre à recueillir pour son activité ?
+\rep{110pt}{a) Valeur attendue des prix : $\frac{300(1)+50(5)+10(10)}{500}=\frac{650}{500}=1{,}30$ \$.\par
+Espérance de gain : $1{,}30-5=-3{,}70$ \$ par billet.\par
+b) Ventes $500\times5=2500$ \$ ; prix $650$ \$ ; profit $1850$ \$.}
+\end{question}
+
+\section*{Communication (10 points)}
+
+\begin{question}\textbf{[5 points]} Une étude montre une forte corrélation positive entre les ventes de crème glacée et le nombre de noyades dans une ville.\par
+a) Peut-on conclure que manger de la crème glacée cause des noyades ? Explique.\par
+b) Nomme une variable cachée possible et explique son effet.
+\rep{100pt}{a) Non : une corrélation ne prouve pas une causalité.\par
+b) La température (l'été) : quand il fait chaud, on achète plus de crème glacée et on se baigne plus, donc il y a plus de noyades. C'est une cause commune.}
+\end{question}
+
+\begin{question}\textbf{[5 points]} On tire 4 cartes au hasard, sans remise, dans une pile de 12 cartes dont 5 sont rouges.\par
+a) Explique pourquoi cette situation suit une distribution hypergéométrique plutôt que binomiale.\par
+b) Calcule la probabilité d'obtenir exactement 2 cartes rouges.
+\rep{110pt}{a) Les tirages se font sans remise dans un petit groupe : la probabilité d'obtenir une carte rouge change à chaque tirage, donc les essais ne sont pas indépendants.\par
+b) $\frac{_5C_2\cdot{}_7C_2}{_{12}C_4}=\frac{10\times21}{495}=\frac{210}{495}=\frac{14}{33}\approx0{,}424$}
+\end{question}
+
+\end{document}

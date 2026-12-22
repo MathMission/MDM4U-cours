@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'unite*/**.tex'
+      - 'examen/**.tex'
       - 'mmebernatchez.cls'
       - 'mmeb-*.tex'
       - 'build.sh'

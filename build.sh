@@ -5,6 +5,7 @@
 set -e
 C=MDM4U
 units=${1:-$(ls -d unite*/ | tr -d /)}
+[ "$1" = examen ] && units=""
 run() { # run JOB SOURCE FICHIER
   for i in 1 2; do
     TEXINPUTS=.:./$U: xelatex -interaction=nonstopmode -halt-on-error -output-directory=build -jobname="$1" "$2" > build/$1.stdout 2>&1 \
@@ -37,6 +38,20 @@ for U in $units; do
   (cd $OUT && zip -q ../../dist/${C}_Unite$n.zip *.pdf)
   echo "$U : $(ls $OUT | wc -l) PDF, dist/${C}_Unite$n.zip"
 done
+# Révision d'examen et examen blanc (dossier examen/)
+if [ -z "$1" ] || [ "$1" = examen ]; then
+  U=examen; OUT=pdf/examen; mkdir -p $OUT build dist
+  for f in examen/*.tex; do
+    b=$(basename $f .tex); kind=${b#*_}
+    for v in eleve enseignante; do
+      pre=""; [ $v = enseignante ] && pre="\def\ENSEIGNANT{}"
+      if [ $kind = examenblanc ]; then job="${C}_Examen_blanc_${v}"; else job="${C}_Revision_examen_${v}"; fi
+      run "$job" "${pre}\input{$f}" $f
+    done
+  done
+  rm -f dist/${C}_Revision_examen.zip; (cd $OUT && zip -q ../../dist/${C}_Revision_examen.zip *.pdf)
+  echo "Examen : dist/${C}_Revision_examen.zip"
+fi
 # Projet d'envergure : la foire des données (dossier projet/)
 OUT=pdf/projet; mkdir -p $OUT
 for f in projet/[0-9]_*.tex; do
@@ -45,7 +60,7 @@ for f in projet/[0-9]_*.tex; do
 done
 rm -f dist/${C}_Projet_envergure.zip; (cd $OUT && zip -q ../../dist/${C}_Projet_envergure.zip *.pdf)
 echo "Projet : dist/${C}_Projet_envergure.zip"
-zip -q -FS -r dist/${C}_Cours_complet.zip pdf/unite* pdf/projet
+zip -q -FS -r dist/${C}_Cours_complet.zip pdf/unite* pdf/projet $(ls -d pdf/examen 2>/dev/null)
 
 # Volet facultatif : fiches du portfolio numérique (dossier portfolio/), à part du cours
 for f in portfolio/unite*/*.tex; do

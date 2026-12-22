@@ -1,0 +1,167 @@
+\documentclass{mmebernatchez}
+\lecon{Révision}\titrelecon{Révision d'examen — Cours complet}\typedoc{Révision d'examen}
+\begin{document}
+
+Cette révision couvre les cinq unités du cours. Le tableau des écarts réduits (cote $z$) et la calculatrice sont permis. Laisse les probabilités en fraction simplifiée ou arrondis au millième.
+
+\section*{Unité 1 — La collecte et la représentation des données}
+
+\begin{question}Indique le type de chaque variable (qualitative nominale, qualitative ordinale, quantitative discrète ou quantitative continue).\par
+a) le temps pour courir 100 m \quad b) le nombre de frères et sœurs \quad c) la province de naissance \quad d) le niveau de satisfaction (faible, moyen, élevé)
+\rep{24pt}{a) quantitative continue \quad b) quantitative discrète \quad c) qualitative nominale \quad d) qualitative ordinale}
+\end{question}
+
+\begin{question}Nomme la méthode d'échantillonnage utilisée.\par
+a) On tire au hasard 50 numéros d'élèves dans la liste de l'école.\par
+b) On interroge tous les élèves de trois salles de classe choisies au hasard.\par
+c) On choisit un nom au hasard parmi les 10 premiers de la liste, puis chaque 10\textsuperscript{e} nom.\par
+d) On interroge les 30 premières personnes qui sortent du centre commercial.
+\rep{30pt}{a) aléatoire simple \quad b) en grappes \quad c) systématique \quad d) de commodité (non aléatoire)}
+\end{question}
+
+\begin{question}Nomme le biais dans chaque situation et propose une façon de l'éviter.\par
+a) « Ne trouvez-vous pas que les devoirs sont beaucoup trop longs ? »\par
+b) Pour connaître l'opinion des élèves sur la cafétéria, on interroge seulement les élèves qui y mangent ce midi.\par
+c) On envoie un sondage par courriel à 500 parents ; seulement 40 y répondent.
+\rep{50pt}{a) Biais de réponse (question tendancieuse) : poser une question neutre, p.~ex. « Que penses-tu de la longueur des devoirs ? »\par
+b) Biais d'échantillonnage : choisir au hasard parmi tous les élèves de l'école.\par
+c) Biais de non-réponse : faire des rappels, offrir d'autres façons de répondre, ou interroger un sous-échantillon des non-répondants.}
+\end{question}
+
+\begin{question}Indique si les données sont primaires ou secondaires.\par
+a) un sondage que tu fais dans ta classe \quad b) des données de Statistique Canada \quad c) des mesures prises pendant une expérience en laboratoire
+\rep{20pt}{a) primaires \quad b) secondaires \quad c) primaires}
+\end{question}
+
+\section*{Unité 2 — Les statistiques à une et à deux variables}
+
+\begin{question}Voici les minutes passées sur un réseau social par 10 élèves :\ 12, 15, 15, 18, 20, 21, 23, 25, 27, 34.\par
+Calcule la moyenne, la médiane, le mode, $Q_1$, $Q_3$, l'écart interquartile et l'écart type.
+\rep{50pt}{$\mu=21$ ; médiane $=\frac{20+21}{2}=20{,}5$ ; mode $=15$\par
+$Q_1=15$ (médiane de 12, 15, 15, 18, 20) ; $Q_3=25$ (médiane de 21, 23, 25, 27, 34) ; écart interquartile $=10$\par
+$\sigma\approx6{,}23$}
+\end{question}
+
+\begin{question}Voici des notes sur 100 :\ 41, 45, 47, 48, 50, 52, 53, 55, 58, 79.\par
+a) Détermine la médiane, $Q_1$ et $Q_3$. \quad b) Y a-t-il une valeur aberrante ? Justifie avec la règle de $1{,}5\times$ l'écart interquartile.
+\rep{40pt}{a) médiane $51$ ; $Q_1=47$ ; $Q_3=55$\par
+b) Écart interquartile $=8$ ; $1{,}5\times8=12$. Bornes : $47-12=35$ et $55+12=67$. La note 79 est supérieure à 67 : c'est une valeur aberrante.}
+\end{question}
+
+\begin{question}Les résultats d'un examen provincial suivent une distribution normale de moyenne 72 et d'écart type 8.\par
+a) Quel pourcentage des élèves obtient entre 64 et 88 ? \quad b) Quel pourcentage obtient plus de 90 ?\par
+c) Quelle note faut-il obtenir pour être dans les 10 \% supérieurs ?
+\rep{50pt}{a) $z=\frac{64-72}{8}=-1$ et $z=\frac{88-72}{8}=2$ : $0{,}9772-0{,}1587=0{,}8185$, environ 81,9 \%\par
+b) $z=\frac{90-72}{8}=2{,}25$ : $1-0{,}9878=0{,}0122$, environ 1,2 \%\par
+c) $z\approx1{,}28$ : $72+1{,}28(8)\approx82{,}2$, donc environ 82 ou plus.}
+\end{question}
+
+\begin{question}Léa a obtenu 81 à un test dont la moyenne est 70 et l'écart type 6. Omar a obtenu 74 à un autre test dont la moyenne est 62 et l'écart type 5. Qui a le meilleur résultat par rapport à son groupe ? Justifie.
+\rep{30pt}{Léa : $z=\frac{81-70}{6}\approx1{,}83$. \ Omar : $z=\frac{74-62}{5}=2{,}4$. \ Omar a le meilleur résultat relatif (sa cote $z$ est plus élevée).}
+\end{question}
+
+\begin{question}Voici le nombre d'heures d'étude et la note obtenue par sept élèves.\par\smallskip
+{\centering\small\begin{tabular}{|l|*{7}{c|}}\hline Heures d'étude & 1 & 2 & 3 & 4 & 5 & 6 & 7\\\hline Note (\%) & 55 & 60 & 62 & 70 & 73 & 80 & 84\\\hline\end{tabular}\par}\smallskip
+a) Détermine l'équation de la droite de régression et le coefficient de corrélation $r$.\par
+b) Décris la corrélation. \quad c) Prédis la note d'un élève qui étudie 4,5 heures.\par
+d) Peut-on conclure qu'étudier plus cause une meilleure note ? Explique.
+\rep{60pt}{a) $y\approx4{,}93x+49{,}43$ ; $r\approx0{,}994$\par
+b) Corrélation linéaire positive très forte.\par
+c) $4{,}93(4{,}5)+49{,}43\approx71{,}6$ \%\par
+d) Une corrélation ne prouve pas une causalité. Ici, la relation de cause est plausible, mais d'autres variables (motivation, assiduité, aide reçue) peuvent aussi jouer.}
+\end{question}
+
+\section*{Unité 3 — Les probabilités}
+
+\begin{question}On lance deux dés. Quelle est la probabilité que :\par
+a) la somme soit 8 ? \quad b) la somme soit au moins 10 ? \quad c) on obtienne un double ?
+\rep{24pt}{a) $\frac5{36}$ \quad b) $\frac6{36}=\frac16$ \quad c) $\frac6{36}=\frac16$}
+\end{question}
+
+\begin{question}La probabilité qu'il neige demain est de $\frac27$. Quelles sont les possibilités en faveur de la neige ? contre la neige ?
+\rep{20pt}{En faveur : $2:5$ \quad Contre : $5:2$}
+\end{question}
+
+\begin{question}Dans un groupe de 40 élèves, 22 jouent au soccer, 15 jouent au basketball et 7 pratiquent les deux sports.\par
+a) Dessine un diagramme de Venn. \quad b) Quelle est la probabilité qu'un élève ne pratique aucun des deux sports ?\par
+c) Quelle est la probabilité qu'un élève joue au soccer ou au basketball ?\par
+d) Quelle est la probabilité qu'un élève joue au basketball, sachant qu'il joue au soccer ?
+\rep{60pt}{a) Soccer seulement : 15 ; les deux : 7 ; basketball seulement : 8 ; aucun : 10.\par
+b) $\frac{10}{40}=\frac14$ \quad c) $\frac{22+15-7}{40}=\frac{30}{40}=\frac34$ \quad d) $\frac7{22}$}
+\end{question}
+
+\begin{question}Un sac contient 5 billes rouges et 3 billes bleues. On tire deux billes sans remise.\par
+a) Quelle est la probabilité que les deux billes soient rouges ? \quad b) Quelle est la probabilité d'obtenir une bille de chaque couleur ?
+\rep{40pt}{a) $\frac58\times\frac47=\frac{20}{56}=\frac5{14}$\par
+b) $\frac58\times\frac37+\frac38\times\frac57=\frac{30}{56}=\frac{15}{28}$}
+\end{question}
+
+\begin{question}60 \% des élèves d'une école prennent l'autobus. Parmi eux, 20 \% arrivent en retard un jour donné. Parmi les autres élèves, 5 \% arrivent en retard.\par
+a) Dessine un diagramme en arbre. \quad b) Quelle est la probabilité qu'un élève choisi au hasard arrive en retard ?\par
+c) Un élève arrive en retard. Quelle est la probabilité qu'il ait pris l'autobus ?
+\rep{55pt}{a) Autobus (0,6) : retard 0,2 / à l'heure 0,8 ; autre (0,4) : retard 0,05 / à l'heure 0,95.\par
+b) $0{,}6(0{,}2)+0{,}4(0{,}05)=0{,}12+0{,}02=0{,}14$\par
+c) $P(\text{autobus}\mid\text{retard})=\frac{0{,}12}{0{,}14}=\frac67\approx0{,}857$}
+\end{question}
+
+\section*{Unité 4 — Le dénombrement}
+
+\begin{question}Une plaque d'immatriculation comporte 3 lettres suivies de 3 chiffres.\par
+a) Combien de plaques différentes sont possibles ? \quad b) Combien si les chiffres ne peuvent pas se répéter ?
+\rep{30pt}{a) $26^3\times10^3=17\,576\,000$ \quad b) $26^3\times10\times9\times8=12\,654\,720$}
+\end{question}
+
+\begin{question}a) De combien de façons peut-on placer 7 livres différents sur une tablette ?\par
+b) Combien de ces arrangements placent deux livres précis l'un à côté de l'autre ?\par
+c) Combien d'arrangements différents peut-on faire avec les lettres du mot CANADA ?
+\rep{40pt}{a) $7!=5040$ \quad b) on colle les deux livres : $6!\times2!=1440$ \quad c) trois A identiques : $\frac{6!}{3!}=120$}
+\end{question}
+
+\begin{question}Un comité de 4 personnes est choisi parmi 6 filles et 4 garçons.\par
+a) Combien de comités sont possibles ? \quad b) Combien de comités comptent au moins un garçon ?
+\rep{30pt}{a) $_{10}C_4=210$ \quad b) $210-{}_6C_4=210-15=195$ (on enlève les comités de filles seulement)}
+\end{question}
+
+\begin{question}Combien de mains de 5 cartes tirées d'un jeu de 52 cartes contiennent au moins un as ? Quelle est la probabilité d'une telle main ?
+\rep{40pt}{$_{52}C_5-{}_{48}C_5=2\,598\,960-1\,712\,304=886\,656$ mains\par
+$P=\frac{886\,656}{2\,598\,960}\approx0{,}341$}
+\end{question}
+
+\section*{Unité 5 — Les distributions de probabilité}
+
+\begin{question}Voici la distribution de probabilité du nombre $X$ de buts marqués par une équipe dans un match.\par\smallskip
+{\centering\small\begin{tabular}{|c|c|c|c|c|}\hline $x$ & 0 & 1 & 2 & 3\\\hline $P(X=x)$ & 0,1 & 0,3 & $p$ & 0,2\\\hline\end{tabular}\par}\smallskip
+a) Détermine $p$. \quad b) Calcule l'espérance $E(X)$ et interprète-la.
+\rep{40pt}{a) $p=1-(0{,}1+0{,}3+0{,}2)=0{,}4$\par
+b) $E(X)=0(0{,}1)+1(0{,}3)+2(0{,}4)+3(0{,}2)=1{,}7$ : à long terme, l'équipe marque en moyenne 1,7 but par match.}
+\end{question}
+
+\begin{question}À un jeu de foire, tu paies 2 \$ et tu lances deux dés. Si la somme est 11 ou 12, tu reçois 10 \$. Calcule l'espérance de gain. Le jeu est-il équitable ?
+\rep{40pt}{$P(\text{gagner})=\frac3{36}=\frac1{12}$. Gain net : $+8$ \$ ou $-2$ \$.\par
+$E=\frac1{12}(8)+\frac{11}{12}(-2)=\frac{8-22}{12}=-\frac76\approx-1{,}17$ \$. Le jeu n'est pas équitable (il favorise l'organisateur).}
+\end{question}
+
+\begin{question}Une joueuse de basketball réussit 70 \% de ses lancers francs. Elle en tente 8.\par
+a) Quelle est la probabilité qu'elle en réussisse exactement 6 ? \quad b) au moins 7 ?\par
+c) Combien de lancers peut-elle s'attendre à réussir ?
+\rep{50pt}{$X\sim B(8;\,0{,}7)$\par
+a) $_8C_6(0{,}7)^6(0{,}3)^2\approx0{,}296$\par
+b) $_8C_7(0{,}7)^7(0{,}3)+(0{,}7)^8\approx0{,}198+0{,}058=0{,}255$\par
+c) $E(X)=8(0{,}7)=5{,}6$ lancers}
+\end{question}
+
+\begin{question}Une boîte contient 20 ampoules, dont 4 sont défectueuses. On en choisit 5 au hasard, sans remise.\par
+a) Quelle est la probabilité qu'exactement une ampoule soit défectueuse ? \quad b) Quel est le nombre attendu d'ampoules défectueuses ?
+\rep{40pt}{Distribution hypergéométrique.\par
+a) $\frac{_4C_1\cdot{}_{16}C_4}{_{20}C_5}=\frac{4\times1820}{15\,504}=\frac{455}{969}\approx0{,}470$\par
+b) $E(X)=\frac{5\times4}{20}=1$}
+\end{question}
+
+\begin{question}Pour chaque situation, indique si la distribution est binomiale ou hypergéométrique. Justifie.\par
+a) On lance une pièce 10 fois et on compte les « pile ».\par
+b) On choisit 3 élèves parmi 12 garçons et 10 filles et on compte les filles.
+\rep{36pt}{a) Binomiale : les essais sont indépendants et la probabilité reste $\frac12$.\par
+b) Hypergéométrique : on choisit sans remise dans un petit groupe, donc la probabilité change à chaque choix.}
+\end{question}
+
+\end{document}
