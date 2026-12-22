@@ -1,0 +1,105 @@
+\lecon{3.3}\titrelecon{Le calcul de probabilités à l'aide d'ensembles}
+
+\partie{A}{Les diagrammes de Venn}
+
+\begin{diapo}{Les diagrammes de Venn}
+Un diagramme de Venn utilise des cercles à l'intérieur d'un rectangle pour représenter des ensembles. Le rectangle représente l'\blanc{3cm}{ensemble universel} $U$.
+\begin{exemple}[]
+Dans une classe de 14 élèves, 10 ont les cheveux bruns, 6 portent des lunettes et 5 ont les deux. Complète le diagramme.
+\end{exemple}
+\begin{deuxcol}[0.5]
+\textbf{Astuce} : on remplit toujours à partir du \blanc{2.4cm}{chevauchement}, puis on va vers l'extérieur.
+\autrecol[0.46]
+\begin{center}\begin{tikzpicture}[font=\small]
+\draw[thick] (-2.1,-1.3) rectangle (2.4,1.5); \node[anchor=north east] at (2.4,1.5) {$U$};
+\draw[thick] (-0.55,0) circle (1.05); \draw[thick] (0.75,0) circle (1.05);
+\node at (-0.9,1.2) {Bruns}; \node at (1.2,1.2) {Lunettes};
+\nrouge{(-1.0,0)}{5} \nrouge{(0.1,0)}{5} \nrouge{(1.25,0)}{1} \nrouge{(1.9,-1.0)}{3}
+\end{tikzpicture}\end{center}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{L'intersection : « ET »}
+\begin{deuxcol}[0.58]
+L'\textbf{intersection} de $A$ et $B$, notée \blanc{1.2cm}{$A\cap B$}, est l'ensemble des éléments qui sont dans $A$ \blanc{0.8cm}{ET} dans $B$.\par\smallskip
+Si $A$ et $B$ n'ont aucun élément en commun, ils sont \blanc{1.8cm}{disjoints} : \ $A\cap B=\varnothing$ \ (l'ensemble \blanc{1.2cm}{vide}).
+\autrecol[0.38]
+\begin{center}\begin{tikzpicture}
+\draw[thick] (-1.5,-1) rectangle (2.1,1.1); \node[anchor=north east,font=\small] at (2.1,1.1) {$U$};
+\begin{scope}\clip (0,0) circle (0.8); \fill[sarcelle!40] (0.75,0) circle (0.8);\end{scope}
+\draw[thick] (0,0) circle (0.8) (0.75,0) circle (0.8); \node at (-0.4,0) {$A$}; \node at (1.15,0) {$B$};
+\end{tikzpicture}\par\smallskip
+\begin{tikzpicture}
+\draw[thick] (-1.5,-0.7) rectangle (2.1,0.7); \draw[thick] (-0.6,0) circle (0.5) (1.2,0) circle (0.5); \node at (-0.6,0) {$A$}; \node at (1.2,0) {$B$};
+\end{tikzpicture}\par{\scriptsize disjoints}\end{center}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{L'union : « OU »}
+\begin{deuxcol}[0.58]
+L'\textbf{union} de $A$ et $B$, notée \blanc{1.2cm}{$A\cup B$}, est l'ensemble des éléments qui sont dans $A$, dans $B$ \blanc{2.4cm}{ou dans les deux}.\par\smallskip
+\textbf{Exemple} : $A$ : cheveux bruns, $B$ : lunettes. \ $A\cup B$ : ceux qui ont les cheveux bruns, des lunettes ou les deux : \blanc{1cm}{11} élèves.
+\autrecol[0.38]
+\begin{center}\begin{tikzpicture}
+\draw[thick] (-1.5,-1) rectangle (2.1,1.1); \node[anchor=north east,font=\small] at (2.1,1.1) {$U$};
+\fill[sarcelle!40] (0,0) circle (0.8) (0.75,0) circle (0.8);
+\draw[thick] (0,0) circle (0.8) (0.75,0) circle (0.8); \node at (-0.4,0) {$A$}; \node at (1.15,0) {$B$};
+\end{tikzpicture}\end{center}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Exemple 1 : trois ensembles}
+\begin{deuxcol}[0.5]
+On a sondé 105 élèves de 12\textsuperscript{e} année.\par\smallskip
+{\footnotesize\renewcommand{\arraystretch}{1}\begin{tabular}{|l|c|}\hline Cours & Inscriptions\\\hline MCV4U & 80\\ MHF4U & 33\\ MDM4U & 68\\ MHF4U et MCV4U & 30\\ MHF4U et MDM4U & 6\\ MDM4U et MCV4U & 50\\ Les trois cours & 5\\\hline\end{tabular}}\par\smallskip
+Crée le diagramme de Venn.
+\autrecol[0.46]
+\begin{center}\begin{tikzpicture}[font=\footnotesize]
+\draw[thick] (-2.2,-2.2) rectangle (2.2,1.9); \node[anchor=north east] at (2.2,1.9) {$U$};
+\draw[thick] (-0.6,0.35) circle (1.1) (0.6,0.35) circle (1.1) (0,-0.65) circle (1.1);
+\node at (-1.3,1.55) {MCV}; \node at (1.3,1.55) {MDM}; \node at (0,-1.95) {MHF};
+\nrouge{(0,0.05)}{5} \nrouge{(0,0.95)}{45} \nrouge{(-0.75,-0.35)}{25} \nrouge{(0.75,-0.35)}{1}
+\nrouge{(-1.1,0.65)}{5} \nrouge{(1.1,0.65)}{17} \nrouge{(0,-1.25)}{2} \nrouge{(1.75,-1.75)}{5}
+\end{tikzpicture}\end{center}
+\end{deuxcol}
+\end{diapo}
+
+\partie{B}{Le principe d'addition}
+
+\begin{diapo}{Le principe d'addition}
+\begin{aretenir}[L'union de deux événements quelconques]
+$P(A\cup B)=P(A)+P(B)-P(A\cap B)$
+\end{aretenir}
+\rep{24pt}{On soustrait $P(A\cap B)$ parce que le chevauchement est compté \textbf{deux fois} : une fois dans $P(A)$ et une fois dans $P(B)$.}
+\begin{aretenir}[L'union de deux événements disjoints (incompatibles)]
+Si $A\cap B=\varnothing$, alors $P(A\cap B)=0$ \ et \ $P(A\cup B)=P(A)+P(B)$.
+\end{aretenir}
+\end{diapo}
+
+\begin{diapo}{Exemples}
+\begin{exemple}[]
+Dans une classe de 25 élèves, 2 ont les cheveux roux et 5 portent des lunettes. Aucun élève roux ne porte de lunettes. Calcule $P(\text{roux}\cup\text{lunettes})$.
+\rep{20pt}{Disjoints : \ $P=\dfrac2{25}+\dfrac5{25}=\dfrac7{25}$}
+\end{exemple}
+\begin{exemple}[]
+On choisit au hasard un élève de l'exemple 1. Quelle est la probabilité qu'il soit inscrit en MCV4U ou en MDM4U ?
+\rep{30pt}{Pas disjoints (50 élèves suivent les deux) :\par $P=\dfrac{80}{105}+\dfrac{68}{105}-\dfrac{50}{105}=\dfrac{98}{105}=\dfrac{14}{15}$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Exemple : deux dés}
+On lance deux dés (36 résultats). Détermine la probabilité d'obtenir :\par
+a) une somme de 2 ou une somme de 12 ;
+\rep{24pt}{Disjoints : \ $P=\dfrac1{36}+\dfrac1{36}=\dfrac2{36}=\dfrac1{18}$}
+b) une somme de 4 ou un double (les deux dés montrent le même nombre).
+\rep{36pt}{Résultat commun : $(2,2)$. \quad $P=\dfrac3{36}+\dfrac6{36}-\dfrac1{36}=\dfrac8{36}=\dfrac29$}
+\end{diapo}
+
+\begin{diapo}{À retenir}
+{\small\renewcommand{\arraystretch}{1.3}\begin{tabular}{|l|c|c|l|}\hline Concept & Mot-clé & Symbole & Formule ou définition\\\hline
+Intersection & ET & $\cap$ & éléments dans $A$ et dans $B$\\
+Union & OU & $\cup$ & éléments dans $A$, dans $B$ ou dans les deux\\
+Ensemble vide & aucun & $\varnothing$ & $A\cap B=\varnothing$ : disjoints\\
+Union quelconque & OU & $\cup$ & $P(A\cup B)=P(A)+P(B)-P(A\cap B)$\\
+Union disjointe & OU & $\cup$ & $P(A\cup B)=P(A)+P(B)$\\\hline\end{tabular}}
+\end{diapo}

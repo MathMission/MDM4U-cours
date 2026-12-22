@@ -1,0 +1,77 @@
+\lecon{3.4}\titrelecon{La probabilité conditionnelle}
+
+\partie{A}{La probabilité conditionnelle}
+
+\begin{diapo}{Introduction}
+Une \textbf{probabilité conditionnelle} est la probabilité qu'un événement se produise sous une \blanc{2cm}{condition} ou une restriction « seulement si ».
+\begin{deuxcol}[0.56]
+\textbf{Exemple 1} : on choisit un élève inscrit en MDM4U, mais seulement parmi ceux inscrits en MCV4U (les 105 élèves de la leçon 3.3). Quel est l'effet de cette condition ?
+\rep{50pt}{L'espace des échantillons n'est plus 105 élèves, mais les \textbf{80} élèves de MCV4U. Parmi eux, $45+5=50$ suivent MDM4U :\ $P=\dfrac{50}{80}=\dfrac58$.}
+\autrecol[0.4]
+\begin{center}\begin{tikzpicture}[font=\scriptsize,scale=0.72]
+\draw[thick] (-2.2,-2.2) rectangle (2.2,1.9); \node[anchor=north east] at (2.2,1.9) {$U$};
+\fill[sarcelle!15] (-0.6,0.35) circle (1.1);
+\draw[thick] (-0.6,0.35) circle (1.1) (0.6,0.35) circle (1.1) (0,-0.65) circle (1.1);
+\node at (-1.3,1.6) {MCV}; \node at (1.3,1.6) {MDM}; \node at (0,-2.0) {MHF};
+\node at (0,0.05) {5}; \node at (0,0.95) {45}; \node at (-0.75,-0.35) {25}; \node at (0.75,-0.35) {1};
+\node at (-1.1,0.65) {5}; \node at (1.1,0.65) {17}; \node at (0,-1.25) {2}; \node at (1.75,-1.75) {5};
+\end{tikzpicture}\end{center}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{La définition}
+\begin{aretenir}[La probabilité conditionnelle]
+La probabilité de l'événement $B$, sachant que l'événement $A$ est survenu :
+\[P(B\mid A)=\dfrac{P(A\cap B)}{P(A)}\]
+\end{aretenir}
+\textbf{Astuce} : les mots « si », « sachant que », « parmi » ou « lors d'une\dots » signalent la \blanc{2cm}{condition} : c'est l'événement $A$.
+\end{diapo}
+
+\begin{diapo}{La météo à Toronto}
+\begin{exemple}[]
+La probabilité qu'une journée soit à la fois nuageuse et pluvieuse est de 25 \%. De plus, 60 \% des journées sont nuageuses. Quelle est la probabilité qu'il pleuve au cours d'une journée nuageuse ?
+\rep{50pt}{$A$ : nuageuse (la condition), \quad $B$ : il pleut.\par $P(B\mid A)=\dfrac{P(A\cap B)}{P(A)}=\dfrac{0{,}25}{0{,}60}\approx0{,}42$\par Il y a environ 42 \% de chances de pluie lors d'une journée nuageuse.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{À partir d'un tableau}
+\begin{exemple}[]
+Dans un sondage « Aimes-tu l'école ? », on obtient :\par\smallskip
+{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|c|c|c|}\hline & Aiment & N'aiment pas & Sans opinion & Total\\\hline Garçons & 12 & 5 & 2 & 19\\ Filles & 10 & 3 & 1 & 14\\\hline Total & 22 & 8 & 3 & 33\\\hline\end{tabular}}\par\smallskip
+a) $P(\text{aime l'école}\mid\text{fille})$ \qquad b) $P(\text{garçon}\mid\text{n'aime pas l'école})$
+\rep{30pt}{a) La condition restreint aux 14 filles : $\dfrac{10}{14}=\dfrac57$\par b) Parmi les 8 qui n'aiment pas l'école : $\dfrac58$}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{La loi de la multiplication}
+
+\begin{diapo}{La loi de la multiplication}
+En isolant $P(A\cap B)$ dans la formule de la probabilité conditionnelle :
+\begin{aretenir}[La loi de la multiplication]
+$P(A\cap B)=P(A)\cdot P(B\mid A)$
+\end{aretenir}
+On l'utilise quand on peut trouver nous-mêmes $P(B\mid A)$, par exemple lors de tirages \blanc{2.2cm}{sans remise}.
+\begin{exemple}[Deux as de suite]
+Quelle est la probabilité de tirer deux as de suite d'un jeu de 52 cartes, sans remettre la première carte ?
+\rep{40pt}{Après un as, il reste 3 as et 51 cartes.\par $P(A\cap B)=\dfrac4{52}\cdot\dfrac3{51}=\dfrac1{13}\cdot\dfrac1{17}=\dfrac1{221}\approx0{,}45\,\%$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Avec ou sans remise}
+\begin{exemple}[]
+Un sac contient 4 billes rouges et 6 billes vertes. On tire deux billes. Quelle est la probabilité que les deux soient vertes :\par
+a) avec remise ? \qquad b) sans remise ?
+\rep{40pt}{a) Les tirages sont indépendants : \ $\dfrac6{10}\cdot\dfrac6{10}=\dfrac{9}{25}=0{,}36$\par b) $\dfrac6{10}\cdot\dfrac59=\dfrac{30}{90}=\dfrac13$}
+\end{exemple}
+\montre{Si $P(B\mid A)=P(B)$, la condition ne change rien : les événements sont \textbf{indépendants} et $P(A\cap B)=P(A)\cdot P(B)$.}
+\end{diapo}
+
+\begin{diapo}{Feuille synthèse de formules}
+Ajoute ces formules à ta feuille synthèse.
+\begin{aretenir}[Probabilité conditionnelle]
+$P(B\mid A)=\dfrac{P(A\cap B)}{P(A)}$ \quad : la probabilité de $B$ sachant que $A$ est survenu.
+\end{aretenir}
+\begin{aretenir}[Loi de la multiplication]
+$P(A\cap B)=P(A)\cdot P(B\mid A)$ \quad : la probabilité que $A$ et $B$ surviennent tous les deux.
+\end{aretenir}
+\end{diapo}

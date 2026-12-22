@@ -1,0 +1,72 @@
+\lecon{3.1}\titrelecon{La probabilité expérimentale et les simulations}
+
+\partie{A}{La probabilité expérimentale}
+
+\begin{diapo}{Le vocabulaire des probabilités}
+\begin{aretenir}[Vocabulaire]
+\textbf{Expérience aléatoire} : une action dont on ne peut pas prédire le \blanc{1.8cm}{résultat} (lancer un dé, tirer une carte).\par
+\textbf{Résultat} : une issue possible de l'expérience. \quad \textbf{Événement} : un \blanc{2.6cm}{ensemble de résultats}.\par
+\textbf{Essai} : une répétition de l'expérience.
+\end{aretenir}
+Une probabilité est un nombre entre \blanc{0.6cm}{0} (impossible) et \blanc{0.6cm}{1} (certain). On l'écrit en fraction, en décimale ou en pourcentage.
+\end{diapo}
+
+\begin{diapo}{La probabilité expérimentale}
+Il est souvent difficile, et parfois impossible, de calculer la probabilité \emph{théorique} d'un événement. On a alors recours à la probabilité \blanc{2.8cm}{expérimentale} : on fait l'expérience (ou une \blanc{2cm}{simulation}) plusieurs fois et on compte.
+\begin{aretenir}[La probabilité expérimentale]
+$P(A)=\dfrac{\text{nombre d'essais où } A \text{ se produit}}{\text{nombre total d'essais}}$
+\end{aretenir}
+\montre{Plus le nombre d'essais est \textbf{grand}, plus la probabilité expérimentale est fiable.}
+\end{diapo}
+
+\begin{diapo}{Mise en situation 1 : qui paie le café ?}
+Chaque matin, Mme Bernatchez joue à pile ou face avec une collègue pour savoir qui paie le café. Quelle est la probabilité qu'elle n'ait rien à payer pendant une semaine complète (5 jours) ?\par\smallskip
+\begin{deuxcol}[0.56]
+{\footnotesize\renewcommand{\arraystretch}{1}\setlength{\tabcolsep}{3pt}\begin{tabular}{|c|c|c|c|c|c|c|}\hline Semaine & L & M & M & J & V & Rien à payer ?\\\hline
+1 & 1 & 1 & 0 & 1 & 1 & \rouge{Faux}\\ 2 & 0 & 1 & 1 & 0 & 1 & \rouge{Faux}\\ 3 & 1 & 1 & 0 & 1 & 0 & \rouge{Faux}\\ 4 & 0 & 1 & 0 & 0 & 1 & \rouge{Faux}\\ 5 & 1 & 1 & 1 & 1 & 1 & \rouge{Vrai}\\\hline\end{tabular}}\par
+{\scriptsize 0 : elle perd \quad 1 : elle gagne}
+\autrecol[0.4]
+\rep{50pt}{$P=\dfrac15=20\,\%$ selon la simulation.\par Peu fiable : seulement 5 essais. Il faudrait \textbf{beaucoup plus} d'essais (la probabilité théorique est $\frac1{32}\approx3\,\%$).}
+\end{deuxcol}
+\end{diapo}
+
+\partie{B}{Les simulations avec un tableur}
+
+\begin{diapo}{Simuler avec un tableur}
+Une \textbf{simulation} imite une expérience à l'aide d'un modèle : une pièce, un dé, ou des \blanc{2.6cm}{nombres aléatoires}.\par\smallskip
+{\small\renewcommand{\arraystretch}{1.15}\begin{tabular}{|l|l|}\hline Fonction (Sheets / Excel) & Rôle\\\hline
+\texttt{=ALEA.ENTRE.BORNES(0;1)} \ (\texttt{RANDBETWEEN}) & un entier au hasard entre 0 et 1\\
+\texttt{=ET(…)} \ (\texttt{AND}) & vrai si toutes les conditions sont vraies\\
+\texttt{=OU(…)} \ (\texttt{OR}) & vrai si au moins une condition est vraie\\
+\texttt{=NBVAL(…)} \ (\texttt{COUNTA}) & compte les cellules non vides (les essais)\\
+\texttt{=NB.SI(…;VRAI)} \ (\texttt{COUNTIF}) & compte les essais réussis\\\hline\end{tabular}}\par\smallskip
+Pour la mise en situation 1 : 5 colonnes de \texttt{ALEA.ENTRE.BORNES(0;1)}, puis\par \texttt{=ET(B2=1;C2=1;D2=1;E2=1;F2=1)}, recopiées sur 1000 lignes.
+\end{diapo}
+
+\begin{diapo}{Mise en situation 2 : quatre enfants}
+Une famille désire avoir quatre enfants (fille : 0, garçon : 1). Effectue une simulation de 1000 familles pour évaluer la probabilité :\par
+a) que trois filles naissent successivement, puis un garçon ;
+\rep{36pt}{Condition : \texttt{=ET(B2=0;C2=0;D2=0;E2=1)}, puis \texttt{=NB.SI(F2:F1001;VRAI)/1000}.\par On devrait obtenir environ 6 \% (théorique : $\frac1{16}=6{,}25\,\%$).}
+b) que la famille ait au moins une fille.
+\rep{36pt}{Condition : \texttt{=OU(B2=0;C2=0;D2=0;E2=0)}.\par On devrait obtenir environ 94 \% (théorique : $\frac{15}{16}\approx93{,}8\,\%$).}
+\end{diapo}
+
+\begin{diapo}{Mise en situation 3 : au bâton}
+Une joueuse de baseball a une moyenne au bâton de 0,320.\par
+a) Qu'est-ce que cette valeur veut dire ?
+\rep{24pt}{Elle frappe un coup sûr dans 32 \% de ses présences au bâton.}
+b) Effectue une simulation pour évaluer la probabilité qu'elle réussisse trois coups sûrs consécutifs.
+\rep{50pt}{Modèle : \texttt{=ALEA.ENTRE.BORNES(1;1000)} ; un coup sûr si le nombre est $\le320$.\par Condition : \texttt{=ET(B2<=320;C2<=320;D2<=320)}.\par Environ 3 \% (théorique : $0{,}32^3\approx3{,}3\,\%$).}
+\end{diapo}
+
+\begin{diapo}{Récapitulation}
+\begin{aretenir}[Pour concevoir une simulation]
+\begin{enumerate}\setlength\itemsep{1pt}
+\item Choisir un \blanc{1.6cm}{modèle} : quels nombres représentent quels résultats ?
+\item Définir un \blanc{1.4cm}{essai} et la condition de \blanc{1.8cm}{réussite}.
+\item Répéter un \blanc{2.4cm}{grand nombre} d'essais.
+\item Calculer $\dfrac{\text{essais réussis}}{\text{nombre d'essais}}$.
+\end{enumerate}
+\end{aretenir}
+Il n'est pas nécessaire d'apprendre les fonctions par c\oe ur : il faut savoir les \textbf{rechercher} et lire des exemples.
+\end{diapo}

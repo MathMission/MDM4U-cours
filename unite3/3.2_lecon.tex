@@ -1,0 +1,70 @@
+\lecon{3.2}\titrelecon{La probabilité théorique}
+
+\partie{A}{La probabilité théorique}
+
+\begin{diapo}{Expérimentale ou théorique ?}
+On lance un dé 5 fois et on obtient deux fois le 2 : la probabilité expérimentale est \blanc{2.4cm}{$\frac25=40\,\%$}.\par\smallskip
+Pourtant, le dé a 6 résultats possibles et un seul correspond au 2 : la probabilité \textbf{théorique} est \blanc{2.6cm}{$\frac16\approx17\,\%$}.\par\smallskip
+\montre{Après un très grand nombre d'essais, la probabilité théorique et la probabilité expérimentale devraient être \textbf{approximativement égales}.}
+\end{diapo}
+
+\begin{diapo}{La formule}
+Lorsque tous les résultats sont \textbf{équiprobables} (ils ont tous la même chance de se produire) :
+\begin{aretenir}[La probabilité théorique]
+$P(A)=\dfrac{n(A)}{n(U)}$ \qquad où \ $n(A)$ : le nombre de résultats favorables à $A$ \ et \ $n(U)$ : le nombre total de résultats possibles (l'espace des échantillons $U$).
+\end{aretenir}
+On a toujours \ $0\le P(A)\le1$.
+\end{diapo}
+
+\begin{diapo}{Exemples}
+\begin{deuxcol}
+\begin{exemple}[]
+Quelle est la probabilité de rouler un 2 avec un dé ?
+\rep{30pt}{$U=\{1,2,3,4,5,6\}$, $A=\{2\}$\par $P(2)=\dfrac16$}
+\end{exemple}
+\autrecol
+\begin{exemple}[]
+Un sac contient 5 billes rouges, 3 bleues et 2 blanches. Quelle est la probabilité de retirer une bille bleue ?
+\rep{30pt}{$P(\text{bleue})=\dfrac{3}{10}=0{,}3$}
+\end{exemple}
+\end{deuxcol}
+\begin{exemple}[]
+On roule un dé. Quelle est la probabilité d'obtenir un nombre supérieur à 2 ?
+\rep{20pt}{$A=\{3,4,5,6\}$ \quad $P(A)=\dfrac46=\dfrac23$}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{Les événements complémentaires}
+
+\begin{diapo}{L'événement complémentaire}
+\begin{deuxcol}[0.58]
+L'\textbf{événement complémentaire} de $A$, noté $A'$, est formé de tous les résultats qui \blanc{2.6cm}{ne sont pas dans $A$}.
+\begin{aretenir}[Complément]
+$P(A')=1-P(A)$
+\end{aretenir}
+\autrecol[0.38]
+\begin{center}\begin{tikzpicture}
+\draw[thick] (0,0) rectangle (3.6,2.2); \node[anchor=north east,font=\small] at (3.6,2.2) {$U$};
+\fill[sarcelle!20] (1.6,1.1) circle (0.75); \draw[thick] (1.6,1.1) circle (0.75); \node at (1.6,1.1) {$A$};
+\node[font=\small] at (3.0,0.35) {$A'$};
+\end{tikzpicture}\end{center}
+\end{deuxcol}
+\begin{exemple}[]
+On roule un dé. Quelle est la probabilité d'obtenir un nombre inférieur ou égal à 2 ?
+\rep{20pt}{C'est le complément de « supérieur à 2 » : \ $P=1-\dfrac23=\dfrac13$}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Les cartes et les dés}
+\begin{deuxcol}[0.5]
+\textbf{Un jeu de 52 cartes} : 4 sortes (\textcolor{red}{c\oe ur $\heartsuit$}, \textcolor{red}{carreau $\diamondsuit$}, pique $\spadesuit$, trèfle $\clubsuit$) de 13 cartes : as, 2 à 10, valet, dame, roi.\par
+Les \textbf{figures} : valet, dame, roi (12 cartes).
+\autrecol[0.46]
+\textbf{Deux dés} : $6\times6=36$ résultats.\par\smallskip
+{\scriptsize\setlength{\tabcolsep}{3pt}\begin{tabular}{|c|*{6}{c}|}\hline $+$ & 1&2&3&4&5&6\\\hline 1&2&3&4&5&6&7\\2&3&4&5&6&7&8\\3&4&5&6&7&8&9\\4&5&6&7&8&9&10\\5&6&7&8&9&10&11\\6&7&8&9&10&11&12\\\hline\end{tabular}}
+\end{deuxcol}
+\begin{exemple}[]
+a) $P(\text{une figure})$ \quad b) $P(\text{somme de 8 avec deux dés})$
+\rep{20pt}{a) $\dfrac{12}{52}=\dfrac3{13}$ \qquad b) $\dfrac5{36}$}
+\end{exemple}
+\end{diapo}

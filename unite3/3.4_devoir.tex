@@ -1,0 +1,79 @@
+\documentclass{mmebernatchez}
+\lecon{3.4}\titrelecon{La probabilité conditionnelle}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Dans sa classe, Joël a demandé : « Aimes-tu l'école ? ». Voici les réponses.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|c|c|c|}\hline & Aiment & N'aiment pas & Sans opinion & Total\\\hline Garçons & 12 & 5 & 2 & 19\\ Filles & 10 & 3 & 1 & 14\\\hline Total & 22 & 8 & 3 & 33\\\hline\end{tabular}}\end{center}
+Détermine : \ a) $P(\text{aime l'école}\mid\text{garçon})$ \qquad b) $P(\text{n'aime pas l'école}\mid\text{fille})$
+\rep{24pt}{a) $\frac{12}{19}$ \qquad b) $\frac3{14}$}
+\end{question}
+
+\begin{question}On choisit au hasard une personne parmi les clients d'un magasin. La probabilité qu'elle soit blonde et porte des lunettes est de $\frac2{25}$, et la probabilité qu'elle porte des lunettes est de $\frac9{25}$. Détermine $P(\text{blonde}\mid\text{lunettes})$.
+\rep{24pt}{$P=\dfrac{2/25}{9/25}=\dfrac29$}
+\end{question}
+
+\begin{question}Quelle est la probabilité de tirer deux trèfles de suite d'un jeu de 52 cartes, sans remettre la première carte ?
+\rep{24pt}{$\frac{13}{52}\cdot\frac{12}{51}=\frac14\cdot\frac4{17}=\frac1{17}$}
+\end{question}
+
+\begin{question}Une étude médicale sur 10 000 hommes a déterminé que 2500 d'entre eux étaient des fumeurs ; 720 sont morts d'un cancer du poumon et, parmi eux, 610 étaient des fumeurs. Détermine :\par
+a) $P(\text{mourir d'un cancer du poumon}\mid\text{fumeur})$ \qquad b) $P(\text{mourir d'un cancer du poumon}\mid\text{non-fumeur})$
+\rep{30pt}{a) $\frac{610}{2500}=\frac{61}{250}\approx0{,}244$ \qquad b) $\frac{720-610}{7500}=\frac{110}{7500}=\frac{11}{750}\approx0{,}015$\par Un fumeur a environ 17 fois plus de risque.}
+\end{question}
+
+\begin{question}Un sac contient 3 billes rouges et 5 billes blanches. Quelle est la probabilité de retirer deux billes rouges de suite, sans remise ?
+\rep{20pt}{$\frac38\cdot\frac27=\frac6{56}=\frac3{28}$}
+\end{question}
+
+\begin{question}Sur une route, il y a des feux à deux intersections consécutives. La probabilité que le premier feu soit vert est de 0,6. Si le premier feu est vert, la probabilité que le deuxième le soit aussi est de 0,8. Quelle est la probabilité que les deux feux soient verts ?
+\rep{20pt}{$P=0{,}6\times0{,}8=0{,}48$}
+\end{question}
+
+\begin{question}Un sondage auprès de 1000 personnes portait sur le port de lunettes au volant. Un examen de la vue a aussi déterminé si elles en avaient besoin.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|c|}\hline & Portent des lunettes & N'en portent pas\\\hline Doivent en porter & 440 & 140\\ N'ont pas à en porter & 20 & 400\\\hline\end{tabular}}\end{center}
+Si on choisit une personne au hasard, détermine la probabilité qu'elle :\par
+a) doive porter des lunettes au volant \quad b) porte des lunettes au volant\par
+c) porte des lunettes au volant, sachant qu'elle n'en a pas besoin \quad d) ne porte pas de lunettes, sachant qu'elle en a besoin
+\rep{30pt}{a) $\frac{580}{1000}=\frac{29}{50}$ \quad b) $\frac{460}{1000}=\frac{23}{50}$ \quad c) $\frac{20}{420}=\frac1{21}$ \quad d) $\frac{140}{580}=\frac7{29}$}
+\end{question}
+
+\begin{question}On laisse les deux jokers (un rouge, un noir) dans le jeu : 54 cartes. On tire une carte, sans la remettre, puis une deuxième. Détermine la probabilité de tirer :\par
+a) d'abord un joker, puis un as \quad b) d'abord une carte numérotée (2 à 10), puis le joker rouge \quad c) deux rois\par
+d) deux cartes noires \quad e) une carte numérotée de 2 à 9, puis une autre carte portant le même numéro
+\rep{40pt}{a) $\frac2{54}\cdot\frac4{53}=\frac4{1431}$ \quad b) $\frac{36}{54}\cdot\frac1{53}=\frac2{159}$ \quad c) $\frac4{54}\cdot\frac3{53}=\frac2{477}$\par d) 27 cartes noires (joker noir compris) : $\frac{27}{54}\cdot\frac{26}{53}=\frac{13}{53}$ \quad e) $\frac{32}{54}\cdot\frac3{53}=\frac{16}{477}$}
+\end{question}
+
+\begin{question}Une directrice des ressources humaines doit engager deux responsables des ventes parmi quatre candidats, classés ainsi : 1. Noël ; 2. Sarah ; 3. Émile ; 4. Francine. Elle décide plutôt de choisir deux personnes au hasard.\par
+a) Établis la liste de toutes les paires possibles.
+\rep{20pt}{(1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4) : 6 paires.}
+b) Détermine la probabilité que la sélection comprenne :\par
+i) au moins une des deux personnes les plus qualifiées \quad ii) les deux personnes les plus qualifiées\par
+iii) aucune des deux personnes les plus qualifiées \quad iv) Émile, si tu sais que Sarah a été choisie\par
+v) Émile ou Francine, si tu sais que Sarah a été choisie
+\rep{30pt}{i) $\frac56$ \quad ii) $\frac16$ \quad iii) $\frac16$ \quad iv) 3 paires avec Sarah : $\frac13$ \quad v) $\frac23$}
+\end{question}
+
+\begin{question}Geneviève fait creuser un puits à son chalet de Muskoka. Un puits sur cinq creusés récemment dans le voisinage est à sec, 30 \% sont contaminés et 40 \% sont à sec ou contaminés. Détermine la probabilité que :\par
+a) le puits ne soit pas à sec \quad b) le puits lui fournisse de l'eau qu'elle pourra boire en toute sécurité\par
+c) le puits ne lui fournisse pas d'eau, mais que l'eau ne soit pas contaminée \quad d) le puits ne soit pas contaminé, s'il n'est pas à sec
+\rep{50pt}{$P(S)=0{,}2$, $P(C)=0{,}3$, $P(S\cup C)=0{,}4$, donc $P(S\cap C)=0{,}1$.\par a) $0{,}8$ \quad b) ni à sec ni contaminé : $1-0{,}4=0{,}6$ \quad c) à sec seulement : $0{,}2-0{,}1=0{,}1$\par d) $P(C'\mid S')=\frac{0{,}6}{0{,}8}=0{,}75$}
+\end{question}
+
+\begin{question}Un sondage auprès des lecteurs du journal \emph{Nouvelles} indique que 40 \% lisent aussi le journal \emph{Les chroniques}, 32 \% lisent le journal \emph{Info} et 11 \% lisent ces deux journaux. Détermine la probabilité qu'un lecteur du journal \emph{Nouvelles} lise \emph{Info}, mais pas \emph{Les chroniques}.
+\rep{24pt}{$0{,}32-0{,}11=0{,}21$}
+\end{question}
+
+\begin{reponses}
+\item a) $\frac{12}{19}$ b) $\frac3{14}$
+\item $\frac29$
+\item $\frac1{17}$
+\item a) $\frac{61}{250}$ b) $\frac{11}{750}$
+\item $\frac3{28}$
+\item 0,48
+\item a) $\frac{29}{50}$ b) $\frac{23}{50}$ c) $\frac1{21}$ d) $\frac7{29}$
+\item a) $\frac4{1431}$ b) $\frac2{159}$ c) $\frac2{477}$ d) $\frac{13}{53}$ e) $\frac{16}{477}$
+\item b) $\frac56$ ; $\frac16$ ; $\frac16$ ; $\frac13$ ; $\frac23$
+\item a) 0,8 b) 0,6 c) 0,1 d) 0,75
+\item 0,21
+\end{reponses}
+\end{document}

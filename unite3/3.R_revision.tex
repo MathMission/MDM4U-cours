@@ -1,0 +1,127 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 3}\titrelecon{Révision — Probabilités}\typedoc{Révision}\credit{stats2avecmmedel.blogspot.com}
+\begin{document}
+
+\section*{3.1 — Les simulations \normalsize(avec un tableur)}
+Pour chaque situation, conçois une simulation (modèle, essai, condition de réussite) et détermine la probabilité expérimentale.
+
+\begin{question}Une famille désire avoir cinq enfants. Quelle est la probabilité qu'elle ait cinq garçons ?
+\rep{20pt}{0 : garçon, 1 : fille ; 5 colonnes ; réussite : (0, 0, 0, 0, 0). \ Théorique : $\frac1{32}\approx3\,\%$.}
+\end{question}
+
+\begin{question}Tu lances un dé trois fois. Quelle est la probabilité d'obtenir deux 6 consécutifs ?
+\rep{20pt}{1 à 6 ; 3 colonnes ; réussite : $(6,6,\#)$ ou $(\#,6,6)$. \ Théorique : $\frac{11}{216}\approx5\,\%$.}
+\end{question}
+
+\begin{question}Éric n'a pas étudié pour son test de quatre questions à choix multiples (trois choix par question). Quelle est la probabilité qu'il devine correctement 2 questions ou plus ?
+\rep{20pt}{1 : réussie, 2 et 3 : manquée ; 4 colonnes ; réussite : \texttt{NB.SI(…;1)>=2}. \ Théorique : $\approx41\,\%$.}
+\end{question}
+
+\begin{question}Un test médical détecte une maladie avec exactitude dans 90 \% des cas. Quelle est la probabilité que les quatre prochains cas soient tous bien détectés ?
+\rep{20pt}{1 à 9 : détecté, 10 : pas détecté ; 4 colonnes ; réussite : 4 cas détectés. \ Théorique : $0{,}9^4\approx66\,\%$.}
+\end{question}
+
+\section*{3.2 — La probabilité théorique}
+
+\begin{question}On tire une carte d'un jeu de 52 cartes. Détermine la probabilité de tirer :\par
+a) une dame rouge \quad b) une carte non numérotée (as, valet, dame, roi) \quad c) une carte rouge numérotée impaire (3, 5, 7, 9)
+\rep{20pt}{a) $\frac2{52}=\frac1{26}$ \quad b) $\frac{16}{52}=\frac4{13}$ \quad c) $\frac8{52}=\frac2{13}$}
+\end{question}
+
+\begin{question}Un sac contient 12 blocs identiques : 3 sont rouges et 5 sont verts. On retire un bloc. Quelle est la probabilité que le bloc soit :\par
+a) rouge ? \quad b) pas rouge ? \quad c) ni rouge ni vert ?
+\rep{20pt}{a) $\frac3{12}=\frac14$ \quad b) $\frac34$ \quad c) $\frac4{12}=\frac13$}
+\end{question}
+
+\begin{question}Au bingo, les nombres 1 à 75 sont inscrits sur des boules : 1 à 15 portent la lettre B ; 16 à 30, la lettre I ; puis N, G et O.\par
+a) Quelle est la probabilité de tirer d'abord un O ? \quad b) un multiple de 5 ?\par
+c) Quel est le résultat le plus probable : un nombre pair ou un nombre impair ?
+\rep{24pt}{a) $\frac{15}{75}=\frac15$ \quad b) $\frac{15}{75}=\frac15$ \quad c) impair : $\frac{38}{75}$ contre $\frac{37}{75}$}
+\end{question}
+
+\begin{question}Quatre élèves, Marc, Bernard, Rita et Francine, présentent aujourd'hui. L'enseignante tire leur nom au hasard pour fixer l'ordre.\par
+a) Quelle est la probabilité qu'un garçon commence ? \quad b) que quelqu'un d'autre que Rita commence ?
+\rep{20pt}{a) $\frac24=\frac12$ \quad b) $1-\frac14=\frac34$}
+\end{question}
+
+\begin{question}Quelle est la probabilité qu'un nombre choisi au hasard de 1 à 100 soit divisible par 7 ?
+\rep{20pt}{7, 14, …, 98 : 14 nombres. \ $\frac{14}{100}=\frac7{50}$}
+\end{question}
+
+\section*{3.3 — Les ensembles}
+
+\begin{question}Une école de Timmins compte 1500 élèves. Le premier bal a attiré 740 élèves et le deuxième, 440. Si 285 élèves ont participé aux deux bals, combien n'ont participé à aucun ?
+\rep{24pt}{$1500-(740+440-285)=1500-895=605$ élèves}
+\end{question}
+
+\begin{question}Décris une situation dans laquelle deux événements : \ a) sont incompatibles \quad b) ne sont pas incompatibles
+\rep{24pt}{Exemples : a) obtenir un 2 et obtenir un 5 avec un dé \quad b) tirer un roi et tirer un c\oe ur}
+\end{question}
+
+\begin{question}Dans la région de Toronto, 70 \% des adultes lisent un certain journal, 60 \% regardent une certaine chaîne de télévision et 40 \% font les deux. Une publiciste place une annonce dans les deux médias. Quelle est la probabilité qu'un adulte choisi au hasard voie au moins une des annonces ?
+\rep{20pt}{$0{,}7+0{,}6-0{,}4=0{,}9$}
+\end{question}
+
+\begin{question}Pendant 32 semaines d'une année (52 semaines), une entreprise a payé des heures supplémentaires ou employé de la main-d'\oe uvre temporaire : des heures supplémentaires pendant 26 semaines et de la main-d'\oe uvre temporaire pendant 15 semaines. On choisit une semaine au hasard. Quelle est la probabilité que l'entreprise ait fait les deux cette semaine-là ?
+\rep{20pt}{Les deux : $26+15-32=9$ semaines. \ $P=\frac9{52}$}
+\end{question}
+
+\begin{question}Détermine la probabilité manquante et précise si $A$ et $B$ sont incompatibles.\par
+a) $P(A)=0{,}5$ ; $P(B)=0{,}2$ ; $P(A\cup B)=0{,}7$ ; $P(A\cap B)=\ ?$ \qquad b) $P(A)=0{,}3$ ; $P(B)=\ ?$ ; $P(A\cup B)=0{,}9$ ; $P(A\cap B)=0$
+\rep{20pt}{a) $0$ : incompatibles \qquad b) $0{,}6$ : incompatibles}
+\end{question}
+
+\begin{question}On tire une carte d'un jeu de 54 cartes (jokers compris). Détermine la probabilité d'obtenir : \ a) un 3 ou un 5 \quad b) un valet ou un c\oe ur
+\rep{20pt}{a) $\frac8{54}=\frac4{27}$ \quad b) $\frac{4+13-1}{54}=\frac{16}{54}=\frac8{27}$}
+\end{question}
+
+\section*{3.4 — La probabilité conditionnelle}
+
+\begin{question}Un chapeau contient trois cartes : l'une est noire des deux côtés, les deux autres sont noires d'un côté et blanches de l'autre. On tire une carte et on la pose sur la table. Le côté visible est noir. Quelle est la probabilité que le côté caché soit noir aussi ?
+\rep{30pt}{Il y a 4 côtés noirs, dont 2 sur la carte noire-noire. Si on voit un côté noir, le côté caché est noir dans 2 cas sur 4 : $\frac12$.}
+\end{question}
+
+\begin{question}Un dé est lancé deux fois. Quelle est la probabilité que la somme soit supérieure à 6, si le premier résultat est un 4 ?
+\rep{20pt}{Le deuxième doit être 3, 4, 5 ou 6 : $\frac46=\frac23$}
+\end{question}
+
+\begin{question}Un pot contient 6 billes rouges et 4 billes vertes. On tire deux billes sans remise. Détermine la probabilité que : \ a) les deux soient rouges \quad b) les deux soient vertes
+\rep{20pt}{a) $\frac6{10}\cdot\frac59=\frac13$ \quad b) $\frac4{10}\cdot\frac39=\frac2{15}$}
+\end{question}
+
+\begin{question}Un sondage portait sur un projet de centre communautaire.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|c|c|}\hline & Favorables & Opposés & Total\\\hline Retraités & 105 & 67 & 172\\ Non-retraités & 49 & 97 & 146\\ Élèves & 17 & 12 & 29\\\hline Total & 171 & 176 & 347\\\hline\end{tabular}}\end{center}
+a) $P(\text{favorable}\mid\text{élève})$ \quad b) $P(\text{opposé}\mid\text{retraité})$ \quad c) $P(\text{opposé}\mid\text{pas élève})$ \quad d) $P(\text{favorable}\mid\text{pas retraité})$
+\rep{24pt}{a) $\frac{17}{29}$ \quad b) $\frac{67}{172}$ \quad c) $\frac{164}{318}=\frac{82}{159}$ \quad d) $\frac{66}{175}$}
+\end{question}
+
+\begin{question}On tire, sans remise, deux cartes d'un jeu de 54 cartes (jokers compris). Détermine la probabilité de tirer :\par
+a) d'abord un valet, puis un 5 \quad b) d'abord une carte numérotée (2 à 10), puis un as noir \quad c) deux six\par
+d) deux trèfles \quad e) une carte numérotée de 2 à 8, puis une carte qui ne porte pas le même numéro
+\rep{40pt}{a) $\frac4{54}\cdot\frac4{53}=\frac8{1431}$ \quad b) $\frac{36}{54}\cdot\frac2{53}=\frac4{159}$ \quad c) $\frac4{54}\cdot\frac3{53}=\frac2{477}$ \quad d) $\frac{13}{54}\cdot\frac{12}{53}=\frac{26}{477}$\par
+e) 28 cartes de 2 à 8 ; il reste 3 cartes du même numéro sur 53 : $\frac{28}{54}\cdot\frac{50}{53}=\frac{700}{1431}$}
+\end{question}
+
+\begin{reponses}
+\item $\approx3\,\%$
+\item $\approx5\,\%$
+\item $\approx41\,\%$
+\item $\approx66\,\%$
+\item a) $\frac1{26}$ b) $\frac4{13}$ c) $\frac2{13}$
+\item a) $\frac14$ b) $\frac34$ c) $\frac13$
+\item a) $\frac15$ b) $\frac15$ c) impair
+\item a) $\frac12$ b) $\frac34$
+\item $\frac7{50}$
+\item 605
+\item Réponses variées.
+\item 0,9
+\item $\frac9{52}$
+\item a) 0 b) 0,6
+\item a) $\frac4{27}$ b) $\frac8{27}$
+\item $\frac12$
+\item $\frac23$
+\item a) $\frac13$ b) $\frac2{15}$
+\item a) $\frac{17}{29}$ b) $\frac{67}{172}$ c) $\frac{82}{159}$ d) $\frac{66}{175}$
+\item a) $\frac8{1431}$ b) $\frac4{159}$ c) $\frac2{477}$ d) $\frac{26}{477}$ e) $\frac{700}{1431}$
+\end{reponses}
+\end{document}

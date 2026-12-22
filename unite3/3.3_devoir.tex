@@ -1,0 +1,81 @@
+\documentclass{mmebernatchez}
+\lecon{3.3}\titrelecon{Le calcul de probabilités à l'aide d'ensembles}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Utilise le diagramme de Venn pour dresser la liste des éléments de chaque ensemble.\par
+\par\noindent\begin{minipage}[c]{0.45\linewidth}
+\begin{center}\begin{tikzpicture}[font=\small,scale=0.85]
+\draw[thick] (-2.4,-2.4) rectangle (3.4,1.9); \node[anchor=north east] at (3.4,1.9) {$U$};
+\draw[thick] (-0.6,0.4) circle (1.1) (0.6,0.4) circle (1.1) (0,-0.6) circle (1.1) (2.55,-1.4) circle (0.5);
+\node at (-1.45,1.35) {$A$}; \node at (1.45,1.35) {$B$}; \node at (-0.9,-1.5) {$C$}; \node at (2.55,-0.7) {$D$};
+\node at (-1.1,0.65) {5}; \node at (1.1,0.65) {12}; \node at (0,0.95) {6}; \node at (0,0) {9}; \node at (-0.7,-0.3) {2}; \node at (0.7,-0.3) {10}; \node at (0,-1.15) {4}; \node at (2.55,-1.4) {8};
+\end{tikzpicture}\end{center}
+\end{minipage}\hfill\begin{minipage}[c]{0.5\linewidth}
+a) $A\cap B$ \quad b) $A\cup B$ \quad c) $C\cap B$\par d) $C\cup B$ \quad e) $D\cap B$ \quad f) $A\cap B\cap C$
+\rep{50pt}{a) $\{6,9\}$ \quad b) $\{2,5,6,9,10,12\}$ \quad c) $\{9,10\}$\par d) $\{2,4,6,9,10,12\}$ \quad e) $\varnothing$ \quad f) $\{9\}$}
+\end{minipage}\par
+\end{question}
+
+\begin{question}Détermine la probabilité manquante et précise si $A$ et $B$ sont incompatibles.\par
+$P(A)=0{,}7$ \quad $P(B)=0{,}2$ \quad $P(A\cup B)=\ ?$ \quad $P(A\cap B)=0{,}15$
+\rep{20pt}{$P(A\cup B)=0{,}7+0{,}2-0{,}15=0{,}75$ ; \ $P(A\cap B)\ne0$, donc $A$ et $B$ ne sont \textbf{pas} incompatibles.}
+\end{question}
+
+\begin{question}Un espace des échantillons ne comprend que trois événements simples : $A$, $B$ et $C$. Si $P(A)=0{,}2$ et $P(B)=0{,}3$, détermine :\par
+a) $P(A\cap B)$ si $A$ et $B$ sont incompatibles \quad b) $P(A\cup B)$ si $A$ et $B$ sont incompatibles \quad c) $P(C)$
+\rep{20pt}{a) 0 \quad b) $0{,}2+0{,}3=0{,}5$ \quad c) $1-0{,}5=0{,}5$}
+\end{question}
+
+\begin{question}La probabilité que Maude fasse partie de l'équipe de volleyball est de $\frac23$ et celle qu'elle fasse partie de l'équipe de hockey est de $\frac34$. Si la probabilité qu'elle fasse partie des deux équipes est de $\frac12$, quelle est la probabilité qu'elle fasse partie d'au moins une des deux équipes ?
+\rep{24pt}{$P=\frac23+\frac34-\frac12=\frac{8+9-6}{12}=\frac{11}{12}$}
+\end{question}
+
+\begin{question}Dans un magasin d'animaux, un aquarium contient 20 poissons arc-en-ciel (12 femelles et 8 mâles) et 36 tétras (14 femelles et 22 mâles). Si on prend un poisson au hasard, quelle est la probabilité qu'il s'agisse d'une femelle ou d'un tétra ?
+\rep{24pt}{$P=\frac{26}{56}+\frac{36}{56}-\frac{14}{56}=\frac{48}{56}=\frac67$}
+\end{question}
+
+\begin{question}Un sac contient 10 tablettes de chocolat, 7 barres aux fruits et 3 sachets de caramels.\par
+a) Dessine un diagramme de Venn pour illustrer le contenu du sac.
+\rep{30pt}{Trois cercles \textbf{disjoints} dans $U$ (20 friandises) : chocolat 10, fruits 7, caramels 3.}
+b) Un enfant retire un article au hasard. Détermine la probabilité que ce soit : \ i) une tablette de chocolat \ ii) un sachet de caramels \ iii) une friandise autre qu'une barre aux fruits
+\rep{20pt}{i) $\frac{10}{20}=\frac12$ \quad ii) $\frac3{20}$ \quad iii) $\frac{13}{20}$}
+\end{question}
+
+\begin{question}Une entreprise évalue à 0,65 la probabilité d'un vice mécanique pendant la garantie d'un an et à 0,35 celle de tout autre défaut. La probabilité que surviennent les deux problèmes est de 0,20. Quelle est la probabilité qu'une défaillance quelconque survienne ?
+\rep{20pt}{$P=0{,}65+0{,}35-0{,}20=0{,}80$}
+\end{question}
+
+\begin{question}Un médecin examine 50 patients : 30 ont un mal de tête, 24 ont le rhume et 12 n'ont aucun de ces symptômes.\par
+a) Dessine un diagramme de Venn et détermine le nombre de patients qui présentent les deux symptômes.
+\rep{30pt}{$50-12=38$ ont au moins un symptôme : $30+24-38=16$ ont les deux. \ (Mal de tête seulement : 14 ; rhume seulement : 8 ; aucun : 12.)}
+b) Détermine la probabilité qu'un patient choisi au hasard : \ i) ait un mal de tête \ ii) ait un mal de tête ou le rhume \ iii) n'ait pas le rhume
+\rep{20pt}{i) $\frac{30}{50}=\frac35$ \quad ii) $\frac{38}{50}=\frac{19}{25}$ \quad iii) $\frac{26}{50}=\frac{13}{25}$}
+\end{question}
+
+\begin{question}On tire une carte d'un jeu de 52 cartes. Détermine la probabilité d'obtenir : \ a) un 9 ou un 10 \quad b) un as ou un trèfle
+\rep{24pt}{a) disjoints : $\frac4{52}+\frac4{52}=\frac2{13}$ \quad b) $\frac4{52}+\frac{13}{52}-\frac1{52}=\frac{16}{52}=\frac4{13}$}
+\end{question}
+
+\begin{question}La probabilité qu'il pleuve aujourd'hui est de 0,4 et celle qu'il pleuve demain, de 0,3. La probabilité qu'il pleuve les deux jours est de 0,2. Quelle est la probabilité qu'il pleuve aujourd'hui ou demain ?
+\rep{20pt}{$0{,}4+0{,}3-0{,}2=0{,}5$}
+\end{question}
+
+\begin{question}Dans un groupe de 45 élèves, 28 ont les cheveux noirs, 19 mesurent plus de 185 cm, et 5 n'ont pas les cheveux noirs et ne dépassent pas 185 cm. On choisit un élève au hasard. Détermine la probabilité qu'il :\par
+a) mesure plus de 185 cm et ait les cheveux noirs \quad b) mesure plus de 185 cm ou ait les cheveux noirs \quad c) ne mesure pas plus de 185 cm
+\rep{30pt}{Au moins une caractéristique : $45-5=40$ ; les deux : $28+19-40=7$.\par a) $\frac7{45}$ \quad b) $\frac{40}{45}=\frac89$ \quad c) $\frac{26}{45}$}
+\end{question}
+
+\begin{reponses}
+\item a) \{6, 9\} b) \{2, 5, 6, 9, 10, 12\} c) \{9, 10\} d) \{2, 4, 6, 9, 10, 12\} e) $\varnothing$ f) \{9\}
+\item 0,75 ; pas incompatibles
+\item a) 0 b) 0,5 c) 0,5
+\item $\frac{11}{12}$
+\item $\frac67$
+\item b) $\frac12$ ; $\frac3{20}$ ; $\frac{13}{20}$
+\item 0,8
+\item a) 16 b) $\frac35$ ; $\frac{19}{25}$ ; $\frac{13}{25}$
+\item a) $\frac2{13}$ b) $\frac4{13}$
+\item 0,5
+\item a) $\frac7{45}$ b) $\frac89$ c) $\frac{26}{45}$
+\end{reponses}
+\end{document}
