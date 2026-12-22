@@ -1,0 +1,116 @@
+\lecon{1.3}\titrelecon{Les biais et comment les éviter}
+
+\partie{A}{Une étude à inspecter}
+
+\begin{diapo}{La vérité sur l'éducation au Canada ?}
+\begin{aretenir}[Le titre de l'étude]
+« D'après l'étude, \textbf{100 \% des élèves} disent que l'école est un stress qui menace leur santé mentale. »
+\end{aretenir}
+a) Penses-tu que cet énoncé dresse un portrait de la réalité ? Pourquoi ?
+\rep{26pt}{Probablement pas : 100 \% est très surprenant. Il faut savoir comment l'étude a été faite avant d'y croire.}
+b) Qu'aimerais-tu savoir sur cette étude pour évaluer sa fiabilité ?
+\rep{40pt}{Quelle était la population ? Combien de personnes ont participé ? Comment les a-t-on choisies ? Quand le sondage a-t-il été fait ? Quelles étaient les questions ?}
+\end{diapo}
+
+\begin{diapo}{Voici les réponses}
+{\small\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}L{0.4\linewidth}L{0.55\linewidth}@{}}
+Quelle était la population à l'étude ? & Les élèves des écoles secondaires de l'Ontario.\\
+Combien de personnes ont participé ? & \textbf{Cinq.}\\
+Quelle méthode d'échantillonnage ? & Aucune : le questionnaire a été donné à 5 amies de la chercheuse, toutes des filles du même cours.\\
+Quand le sondage a-t-il été fait ? & Quelques jours avant l'échéance d'un projet valant 30 \% de la note.\\
+Quelle était la question ? & « Est-ce que l'école te stresse au point de menacer ta santé mentale ? Oui ou non ? »\\
+\end{tabular}}\par\smallskip
+C'est un exemple d'étude \blanc{2cm}{biaisée}.
+\begin{aretenir}[Biais]
+Un \textbf{biais} est un effet \blanc{2.6cm}{non voulu} de la méthode de collecte de données qui rend une statistique \blanc{3.6cm}{non représentative} de la population.
+\end{aretenir}
+\end{diapo}
+
+\partie{B}{Les quatre types de biais}
+
+\begin{diapo}{1) Le biais d'échantillonnage}
+L'échantillon ne représente pas bien la population :
+\begin{itemize}
+\item la \textbf{taille} de l'échantillon : \blanc{4.4cm}{trop peu de répondants} pour tirer des conclusions ;
+\item les \textbf{caractéristiques} de l'échantillon : il ne représente pas avec exactitude la \blanc{2.6cm}{population}.
+\end{itemize}
+\begin{exemple}[Dans l'étude du départ]
+\rep{50pt}{Taille : 5 personnes, c'est beaucoup trop peu pour toutes les écoles secondaires de l'Ontario.\par Caractéristiques : seulement des filles, toutes de la 10\textsuperscript{e} année, francophones et amies de la chercheuse.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Une nouvelle version de l'étude}
+La chercheuse limite son étude aux élèves de \textbf{son école}. Pour éviter le biais d'échantillonnage, elle sonde au hasard \textbf{10 filles et 10 garçons de chaque niveau}.\par\smallskip
+\begin{deuxcol}
+{\footnotesize\renewcommand{\arraystretch}{1}
+\begin{tabular}{|l|c|c|}\hline & Filles & Garçons\\\hline
+9\textsuperscript{e} année & 10 & 10\\ 10\textsuperscript{e} année & 10 & 10\\ 11\textsuperscript{e} année & 10 & 10\\ 12\textsuperscript{e} année & 10 & 10\\\hline\end{tabular}}\par\smallskip
+Cette méthode ressemble à quelle méthode d'échantillonnage ? \blanc{3cm}{stratifiée}
+\autrecol
+\begin{tikzpicture}\begin{axis}[width=6.4cm,height=3.6cm,ybar,bar width=12pt,ymin=0,ymax=85,symbolic x coords={9e,10e,11e,12e},xtick=data,nodes near coords,nodes near coords style={font=\scriptsize},ticklabel style={font=\scriptsize},title={\scriptsize Nombre d'élèves selon le niveau},axis x line*=bottom,axis y line*=left]
+\addplot[fill=bleu!55,draw=bleu] coordinates {(9e,35)(10e,75)(11e,30)(12e,60)};\end{axis}\end{tikzpicture}\par
+Vois-tu un problème ?
+\rep{30pt}{Les niveaux n'ont pas la même taille : les 9\textsuperscript{e} et les 11\textsuperscript{e} sont surreprésentés ; les 10\textsuperscript{e} et les 12\textsuperscript{e} sont sous-représentés.}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{2) Le biais de surreprésentation}
+Une catégorie de participants est \blanc{3.2cm}{surreprésentée} parce que la méthode ne tient pas compte des différentes \blanc{2.8cm}{tailles} des groupes.\par\medskip
+\begin{exemple}[Corriger l'étude]
+La chercheuse veut sonder 80 des 200 élèves, soit 40 \%. Complète le tableau pour un échantillonnage aléatoire stratifié \textbf{proportionnel}.\par\smallskip
+{\small\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|c|c|c|c|}\hline
+Niveau & Nombre d'élèves & 40 \% du total & Filles & Garçons\\\hline
+9\textsuperscript{e} & 35 & \blanc{1cm}{14} & \blanc{0.8cm}{7} & \blanc{0.8cm}{7}\\
+10\textsuperscript{e} & 75 & \blanc{1cm}{30} & \blanc{0.8cm}{15} & \blanc{0.8cm}{15}\\
+11\textsuperscript{e} & 30 & \blanc{1cm}{12} & \blanc{0.8cm}{6} & \blanc{0.8cm}{6}\\
+12\textsuperscript{e} & 60 & \blanc{1cm}{24} & \blanc{0.8cm}{12} & \blanc{0.8cm}{12}\\\hline
+Total & 200 & 80 & 40 & 40\\\hline
+\end{tabular}}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{3) Le biais de réponse}
+Les \blanc{3.6cm}{questions} ou les conditions du sondage \blanc{2.4cm}{influencent} les réponses.
+\begin{deuxcol}
+\textbf{La question}\par
+\begin{itemize}\setlength\itemsep{0pt}
+\item caractères en gras pour influencer ;
+\item question mal formulée ;
+\item question fermée qui force un choix.
+\end{itemize}
+\autrecol
+\textbf{Les conditions}\par
+\begin{itemize}\setlength\itemsep{0pt}
+\item le ton de la personne qui interroge ;
+\item le lieu et le moment de l'enquête ;
+\item la confidentialité (le répondant est-il poussé à mentir ?).
+\end{itemize}
+\end{deuxcol}\par\medskip
+\begin{exemple}[Dans l'étude du départ]
+Qu'est-ce qui a influencé les réponses ? Comment améliorer la question ?
+\rep{44pt}{Question fermée (oui ou non) et moment du sondage : trois jours avant un gros projet. On pourrait poser des questions ouvertes et neutres, ex. : « Quels facteurs te stressent ? », et sonder à un moment plus calme.}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{4) Le biais de non-réponse}
+Il se produit lorsqu'il manque des renseignements parce que des personnes \blanc{3.4cm}{n'ont pas répondu} ou n'ont pas retourné le questionnaire.\par\medskip
+\begin{exemple}[]
+Le jour du sondage, les élèves de 12\textsuperscript{e} année étaient en sortie scolaire. La chercheuse a quand même fait son analyse. Quel est le problème ?
+\rep{30pt}{Les 24 élèves de 12\textsuperscript{e} prévus n'ont pas répondu : biais de non-réponse. Leur opinion manque, ce qui aura une incidence sur les résultats. Il faudrait les sonder à leur retour.}
+\end{exemple}
+\end{diapo}
+
+\partie{C}{Récapitulation}
+
+\begin{diapo}{Comment éviter les biais}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}>{\bfseries}L{0.28\linewidth}L{0.66\linewidth}@{}}
+Biais & Pour l'éviter\\\hline
+d'échantillonnage & \blanc{9.6cm}{un échantillon assez grand, choisi au hasard dans toute la population}\\
+de surreprésentation & \blanc{9.6cm}{un échantillon stratifié proportionnel à la taille des groupes}\\
+de réponse & \blanc{9.6cm}{des questions neutres et claires, un bon moment, la confidentialité}\\
+de non-réponse & \blanc{9.6cm}{faire répondre sur place, faire un suivi auprès des absents}\\
+\end{tabular}
+\end{diapo}

@@ -1,0 +1,92 @@
+\documentclass{mmebernatchez}
+\lecon{1.1}\titrelecon{La représentation des données}\typedoc{Devoir}
+\pgfplotsset{barres/.style={ybar,ymin=0,axis x line*=bottom,axis y line*=left,ticklabel style={font=\scriptsize},ylabel style={font=\scriptsize},xlabel style={font=\scriptsize},title style={font=\small}}}
+\begin{document}
+
+\begin{question}Détermine si chaque variable est qualitative ou quantitative. Dans le cas d'une variable quantitative, indique si elle est continue ou discrète.\par
+\begin{multicols}{2}
+a) Le temps consacré aux devoirs\par
+b) Le nombre de magasins qui participent à une levée de fonds\par
+c) Le niveau d'hémoglobine dans le sang (g/L)\par
+d) Le dessert préféré\par
+e) L'âge, en années\par
+f) Le volume sonore d'une radio (dB)\par
+g) La couleur des yeux
+\end{multicols}
+\rep{40pt}{a) quantitative continue \quad b) quantitative discrète \quad c) quantitative continue \quad d) qualitative (nominale)\par e) quantitative discrète (en années entières) \quad f) quantitative continue \quad g) qualitative (nominale)}
+\end{question}
+
+\begin{question}Choisirais-tu un histogramme ou un diagramme à bandes pour représenter les situations suivantes ? Justifie ta réponse.\par
+a) Les résultats de 50 lancers d'un dé à 6 faces.\rep{30pt}{Diagramme à bandes : seulement 6 valeurs possibles (quantitative discrète).}
+b) Les distances de 35 athlètes au saut en longueur.\rep{30pt}{Histogramme : la distance est continue ; on groupe les résultats en intervalles.}
+c) Le temps que met un enfant de trois ans à compléter un casse-tête.\rep{30pt}{Histogramme : le temps est continu ; on groupe les résultats en intervalles.}
+d) Le jour de la semaine que les gens préfèrent.\rep{30pt}{Diagramme à bandes : 7 catégories (variable qualitative).}
+\end{question}
+
+\begin{question}Quel type de diagramme utiliserais-tu pour représenter chaque situation ? Explique ton choix.\par
+a) La quantité d'énergie consommée en Ontario chaque mois au cours d'une année.\rep{30pt}{Ligne brisée : on montre l'évolution dans le temps.}
+b) La part du temps de devoirs consacrée à chaque matière en 9\textsuperscript{e} année.\rep{30pt}{Diagramme circulaire : la répartition d'un tout (un diagramme à bandes permettrait aussi de comparer).}
+c) La répartition des récoltes d'un été (fruits, légumes, céréales, foin et autres).\rep{30pt}{Diagramme circulaire : la répartition, en pourcentage, d'un tout.}
+d) La masse des joueurs d'une équipe de football.\rep{30pt}{Histogramme : la masse est continue ; on groupe les données en intervalles de masse.}
+\end{question}
+
+\begin{question}Le diagramme montre le temps de 18 coureurs (hommes de 15 à 19 ans) pour terminer une course de 30 km.\par
+\begin{center}\begin{tikzpicture}\begin{axis}[barres,ybar interval,width=10cm,height=4.6cm,ymax=6,ytick={0,...,6},grid=major,grid style={grille},
+xtick={0,...,9},xticklabels={2 h,2 h 10,2 h 20,2 h 30,2 h 40,2 h 50,3 h,3 h 10,3 h 20,3 h 30},x tick label style={font=\tiny},
+xlabel={Temps},ylabel={Nombre de coureurs},title={Temps pour terminer une course de 30 km}]
+\addplot[fill=bleu!45,draw=bleu] coordinates {(0,1)(1,1)(2,3)(3,5)(4,3)(5,2)(6,0)(7,0)(8,1)(9,0)};\end{axis}\end{tikzpicture}\end{center}
+a) Pourquoi un histogramme est-il plus approprié qu'un diagramme à bandes pour ces données ?\rep{30pt}{Le temps est une donnée quantitative continue : on regroupe les temps par intervalles.}
+b) Dans quel intervalle de temps le plus grand nombre de coureurs est-il regroupé ?\rep{16pt}{De 2 h 30 à 2 h 40 (5 coureurs).}
+\end{question}
+
+\begin{question}Voici les notes finales, en pourcentage, de 70 élèves de mathématiques de 11\textsuperscript{e} année. À l'aide d'un tableur (Google Sheets) ou à la main, représente ces résultats par un histogramme dont les intervalles ont une largeur de 10.\par\smallskip
+{\footnotesize\centering\renewcommand{\arraystretch}{1.05}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{|*{14}{c|}}\hline
+50 & 50 & 51 & 52 & 55 & 55 & 59 & 59 & 60 & 61 & 63 & 63 & 65 & 66\\
+67 & 67 & 68 & 69 & 69 & 69 & 70 & 71 & 72 & 72 & 73 & 74 & 74 & 74\\
+75 & 76 & 76 & 77 & 78 & 78 & 78 & 78 & 79 & 79 & 79 & 80 & 81 & 81\\
+81 & 81 & 82 & 82 & 82 & 83 & 83 & 84 & 85 & 85 & 86 & 86 & 87 & 87\\
+88 & 88 & 88 & 88 & 88 & 89 & 89 & 90 & 90 & 91 & 92 & 92 & 94 & 99\\\hline
+\end{tabular}\par}
+\rep{170pt}{\begin{center}\begin{tikzpicture}\begin{axis}[barres,ybar interval,width=9cm,height=5cm,ymax=26,xtick={50,60,...,100},xlabel={Note (\%)},ylabel={Nombre d'élèves},title={Notes finales des élèves de mathématiques de 11\textsuperscript{e} année},nodes near coords,nodes near coords style={font=\scriptsize,color=reponse}]
+\addplot[fill=reponse!25,draw=reponse] coordinates {(50,8)(60,12)(70,19)(80,24)(90,7)(100,0)};\end{axis}\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{question}Des élèves d'une classe de 9\textsuperscript{e} et d'une classe de 12\textsuperscript{e} année ont choisi l'animal domestique qu'ils préféreraient. Trace un diagramme à bandes verticales doubles pour comparer les deux classes.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|c|c|c|c|}\hline
+Animal & Chat & Chien & Oiseau & Poisson & Iguane\\\hline
+Effectif (9\textsuperscript{e}) & 7 & 6 & 3 & 6 & 8\\
+Effectif (12\textsuperscript{e}) & 2 & 4 & 9 & 10 & 5\\\hline\end{tabular}}\end{center}
+\rep{160pt}{\begin{center}\begin{tikzpicture}\begin{axis}[barres,width=10cm,height=5cm,bar width=9pt,symbolic x coords={Chat,Chien,Oiseau,Poisson,Iguane},xtick=data,ymax=11,ylabel={Effectif},title={L'animal domestique préféré des élèves de 9\textsuperscript{e} et de 12\textsuperscript{e} année},legend style={font=\scriptsize,at={(0.02,0.98)},anchor=north west}]
+\addplot[fill=reponse!60,draw=reponse] coordinates {(Chat,7)(Chien,6)(Oiseau,3)(Poisson,6)(Iguane,8)};
+\addplot[fill=reponse!20,draw=reponse] coordinates {(Chat,2)(Chien,4)(Oiseau,9)(Poisson,10)(Iguane,5)};
+\legend{9\textsuperscript{e} année,12\textsuperscript{e} année}\end{axis}\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{question}Un service de traiteur a demandé aux répondants de choisir leur plat préféré. Trace un diagramme circulaire de ces données. Indique le pourcentage de chaque secteur.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.1}\begin{tabular}{|l|c|}\hline
+Plat préféré & Effectif\\\hline
+Poulet cordon bleu & 16\\ Steak coupe New York & 20\\ Pâtes primavera (plat végétarien) & 9\\ Côtelettes d'agneau & 12\\\hline
+Total & 57\\\hline\end{tabular}}\end{center}
+\rep{150pt}{Poulet $\frac{16}{57}\approx28\,\%$ ; steak $\approx35\,\%$ ; pâtes $\approx16\,\%$ ; agneau $\approx21\,\%$.\par
+\begin{center}\begin{tikzpicture}[scale=1.1]
+\fill[reponse!70] (0,0)--(90:1.6) arc(90:-11.05:1.6)--cycle;
+\fill[reponse!45] (0,0)--(-11.05:1.6) arc(-11.05:-137.4:1.6)--cycle;
+\fill[reponse!20] (0,0)--(-137.4:1.6) arc(-137.4:-194.2:1.6)--cycle;
+\fill[reponse!8] (0,0)--(-194.2:1.6) arc(-194.2:-270:1.6)--cycle;
+\draw[reponse] (0,0) circle (1.6);
+\node[font=\scriptsize,text=encre,anchor=south west] at (39.5:1.6) {Poulet 28 \%};\node[font=\scriptsize,text=encre,anchor=north] at (-74:1.6) {Steak 35 \%};
+\node[font=\scriptsize,text=encre,anchor=east] at (-165.8:1.6) {Pâtes 16 \%};\node[font=\scriptsize,text=encre,anchor=south east] at (-232:1.6) {Agneau 21 \%};
+\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{reponses}
+\item a) continue b) discrète c) continue d) qualitative e) discrète f) continue g) qualitative
+\item a) bandes b) histogramme c) histogramme d) bandes
+\item a) ligne brisée b) circulaire c) circulaire d) histogramme
+\item b) de 2 h 30 à 2 h 40
+\item Effectifs : 8, 12, 19, 24, 7 (de 50 à 100, par 10)
+\item Diagramme à bandes doubles (deux couleurs, une légende)
+\item Poulet 28 \%, steak 35 \%, pâtes 16 \%, agneau 21 \%
+\end{reponses}
+\end{document}

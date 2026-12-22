@@ -1,0 +1,113 @@
+\lecon{1.1}\titrelecon{La représentation des données}
+
+\partie{A}{Les types de variables}
+
+\begin{diapo}{Des données aux variables}
+Une \textbf{variable} est une caractéristique que l'on mesure ou observe chez chaque sujet d'une étude. Les \textbf{données} sont les valeurs recueillies pour cette variable.\par\medskip
+\begin{deuxcol}
+\begin{aretenir}[Variable qualitative]
+Décrit une \blanc{2.6cm}{qualité} ou une \blanc{2.6cm}{catégorie}.\par\smallskip
+\textbf{Nominale :} \blanc{3.4cm}{aucun ordre} entre les catégories.\par
+\textbf{Ordinale :} les catégories ont un \blanc{3.2cm}{ordre naturel}.
+\end{aretenir}
+\autrecol
+\begin{aretenir}[Variable quantitative]
+Prend des valeurs \blanc{2.8cm}{numériques}.\par\smallskip
+\textbf{Discrète :} on \blanc{2.4cm}{compte} ; nombre fini de valeurs possibles.\par
+\textbf{Continue :} on \blanc{2.4cm}{mesure} ; toute valeur d'un intervalle est possible.
+\end{aretenir}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Classer des variables}
+\begin{exemple}[]
+Classe chaque variable : qualitative (nominale ou ordinale) ou quantitative (discrète ou continue).\par\smallskip
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}L{0.5\linewidth}L{0.42\linewidth}@{}}
+a) Le jour de la semaine où tu es né & \blanc{5cm}{qualitative nominale}\\
+b) Ta taille, en centimètres & \blanc{5cm}{quantitative continue}\\
+c) Le nombre d'appareils électroniques chez toi & \blanc{5cm}{quantitative discrète}\\
+d) Ta plateforme vidéo préférée & \blanc{5cm}{qualitative nominale}\\
+e) Ton niveau d'accord (pas du tout … tout à fait) & \blanc{5cm}{qualitative ordinale}\\
+f) Le temps pour te rendre à l'école & \blanc{5cm}{quantitative continue}\\
+\end{tabular}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{Les diagrammes}
+
+\begin{diapo}{Les diagrammes (1)}
+\begin{deuxcol}
+\textbf{Diagramme à bandes}\par
+\begin{tikzpicture}\begin{axis}[width=6.2cm,height=3.6cm,ybar,bar width=8pt,ymin=0,symbolic x coords={Lun,Mar,Mer,Jeu,Ven},xtick=data,ticklabel style={font=\tiny},axis x line*=bottom,axis y line*=left,enlarge x limits=0.15]
+\addplot[fill=sarcelle!70,draw=sarcelle] coordinates {(Lun,5)(Mar,3)(Mer,2)(Jeu,4)(Ven,4)};\end{axis}\end{tikzpicture}\par
+Compare des \blanc{2.6cm}{catégories} (données qualitatives ou quantitatives discrètes). Les bandes sont \blanc{2.2cm}{séparées}.
+\autrecol
+\textbf{Histogramme}\par
+\begin{tikzpicture}\begin{axis}[width=6.2cm,height=3.6cm,ybar interval,ymin=0,xtick={150,160,...,190},ticklabel style={font=\tiny},axis x line*=bottom,axis y line*=left]
+\addplot[fill=bleu!50,draw=bleu] coordinates {(150,2)(160,6)(170,9)(180,4)(190,4)};\end{axis}\end{tikzpicture}\par
+Montre la distribution de données quantitatives \blanc{2.2cm}{continues} groupées en \blanc{2.4cm}{intervalles} égaux. Les rectangles se \blanc{2.2cm}{touchent}.
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Les diagrammes (2)}
+\begin{deuxcol}
+\textbf{Diagramme circulaire}\par\smallskip
+\begin{tikzpicture}[scale=0.8]
+\fill[sarcelle!70] (0,0)--(0:1.6) arc(0:216:1.6)--cycle;\fill[soleil] (0,0)--(216:1.6) arc(216:295:1.6)--cycle;\fill[bleu!50] (0,0)--(295:1.6) arc(295:360:1.6)--cycle;
+\node[font=\scriptsize] at (108:0.9) {60 \%};\node[font=\scriptsize] at (255:1) {22 \%};\node[font=\scriptsize] at (327:1) {18 \%};
+\end{tikzpicture}\par\smallskip
+Montre la \blanc{2.6cm}{répartition} d'un tout. Les secteurs totalisent \blanc{1.6cm}{100 \%}.
+\autrecol
+\textbf{Diagramme à ligne brisée}\par
+\begin{tikzpicture}\begin{axis}[width=6.2cm,height=3.6cm,ymin=0,xtick={2020,...,2025},xticklabel style={/pgf/number format/1000 sep=},ticklabel style={font=\tiny},axis x line*=bottom,axis y line*=left]
+\addplot[sarcelle,thick,mark=*,mark size=1.5pt] coordinates {(2020,3)(2021,5)(2022,4)(2023,7)(2024,8)(2025,10)};\end{axis}\end{tikzpicture}\par
+Montre l'\blanc{2.4cm}{évolution} d'une variable dans le \blanc{2cm}{temps} (tendances).
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Choisir le bon diagramme}
+\begin{exemple}[]
+Quel diagramme utiliserais-tu ? Justifie.\par\smallskip
+a) La plateforme vidéo préférée des élèves de la classe.
+\rep{32pt}{Diagramme à bandes ou circulaire : variable qualitative ; le circulaire montre la part de chaque plateforme dans le tout.}
+b) La taille, en centimètres, des élèves de la classe.
+\rep{32pt}{Histogramme : variable quantitative continue, groupée en intervalles égaux.}
+c) Le nombre d'abonnés d'une chaîne YouTube chaque mois depuis deux ans.
+\rep{32pt}{Diagramme à ligne brisée : on suit l'évolution dans le temps.}
+\end{exemple}
+\end{diapo}
+
+\partie{C}{Des données brutes au diagramme}
+
+\begin{diapo}{Récapitulation : trois étapes}
+\begin{deuxcol}[0.36]
+\textbf{1) Données brutes}\par
+{\footnotesize Les réponses du sondage, une par élève :\par
+lundi, samedi, vendredi, lundi, jeudi, mardi, dimanche, lundi, mercredi, …}\par\medskip
+\textbf{2) Tableau d'effectifs}\par\smallskip
+{\scriptsize\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{|l|c|}\hline Jour & Effectif\\\hline
+lun. & 5\\ mar. & 3\\ mer. & 2\\ jeu. & 4\\ ven. & 4\\ sam. & 4\\ dim. & 4\\\hline
+Total & \blanc{0.8cm}{26}\\\hline\end{tabular}}
+\autrecol[0.6]
+\textbf{3) Représentation graphique}\par
+\montre{\begin{tikzpicture}\begin{axis}[width=8.4cm,height=4.6cm,ybar,bar width=10pt,ymin=0,ymax=6,ytick={0,...,6},
+symbolic x coords={lundi,mardi,mercredi,jeudi,vendredi,samedi,dimanche},xtick=data,x tick label style={font=\scriptsize,rotate=30,anchor=east},
+ylabel={Effectif},ylabel style={font=\scriptsize},title={\footnotesize Jour de naissance des élèves de la classe},axis x line*=bottom,axis y line*=left,enlarge x limits=0.08]
+\addplot[fill=sarcelle!70,draw=sarcelle] coordinates {(lundi,5)(mardi,3)(mercredi,2)(jeudi,4)(vendredi,4)(samedi,4)(dimanche,4)};\end{axis}\end{tikzpicture}}
+\end{deuxcol}
+\end{diapo}
+
+\begin{diapo}{Inspection : les erreurs fréquentes}
+Dans cette classe, les erreurs sont \textbf{attendues}, \textbf{respectées} et \textbf{inspectées} !\par\medskip
+Qu'est-ce qui rend un diagramme clair ? Note ce qu'il faut vérifier.
+\begin{enumerate}\setlength\itemsep{2pt}
+\item Un \blanc{1.8cm}{titre} et un titre sur chaque \blanc{1.6cm}{axe}.
+\item Les catégories ordinales (jours, mois, niveaux) sont placées \blanc{3.4cm}{dans l'ordre}.
+\item Un histogramme a des intervalles \blanc{1.6cm}{égaux} et des rectangles qui se \blanc{2cm}{touchent}.
+\item On n'utilise pas d'histogramme pour une variable \blanc{2.6cm}{qualitative}.
+\item Un diagramme circulaire reste en \blanc{0.8cm}{2D} : la 3D déforme la taille des secteurs.
+\item L'axe des effectifs commence à \blanc{0.6cm}{0}.
+\end{enumerate}
+\end{diapo}

@@ -1,0 +1,77 @@
+\lecon{1.2}\titrelecon{L'échantillonnage}
+
+\partie{A}{Population et échantillon}
+
+\begin{diapo}{Qui veut-on étudier ?}
+\begin{aretenir}[Définitions]
+La \textbf{population} est l'ensemble du \blanc{2.8cm}{groupe} que l'on veut étudier.\par\smallskip
+Un \textbf{échantillon} est un \blanc{3cm}{sous-groupe} de la population.\par\smallskip
+Un \textbf{recensement} est une enquête qui porte sur \blanc{3.6cm}{tous les éléments} de la population.\par\smallskip
+La \textbf{méthode d'échantillonnage} est la façon de \blanc{3cm}{sélectionner} l'échantillon.
+\end{aretenir}
+Pourquoi utiliser un échantillon plutôt qu'un recensement ?
+\rep{30pt}{Un recensement coûte cher et prend beaucoup de temps ; parfois, il est même impossible (ex. : tester toutes les ampoules d'une usine les détruirait).}
+\end{diapo}
+
+\begin{diapo}{Définir une étude}
+\begin{exemple}[]
+La direction veut savoir si les élèves de l'école aiment le nouvel horaire.\par\smallskip
+a) Quelle est la population ? \rep{16pt}{Tous les élèves de l'école.}
+b) Quelle est la variable ? \rep{16pt}{L'opinion des élèves sur le nouvel horaire.}
+c) Les données seront-elles qualitatives ou quantitatives ? \rep{16pt}{Qualitatives (ordinales si on utilise une échelle : pas du tout … beaucoup).}
+d) Faut-il un recensement ou un échantillon ? Justifie.
+\rep{30pt}{Dans une petite école, un recensement est possible (un court sondage en ligne). Dans une grande école, un échantillon bien choisi donne un bon aperçu plus rapidement.}
+\end{exemple}
+\end{diapo}
+
+\partie{B}{Les méthodes d'échantillonnage}
+
+\begin{diapo}{Les méthodes d'échantillonnage (1)}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}>{\bfseries}L{0.2\linewidth}L{0.42\linewidth}L{0.32\linewidth}@{}}
+Méthode & Comment on choisit & Exemple\\\hline
+Volontaire & Les personnes \blanc{3.2cm}{choisissent} de répondre. \emph{Ce n'est pas une méthode aléatoire.} & Une boîte de suggestions à la cafétéria.\\
+Aléatoire simple & Chaque membre a la \blanc{2.4cm}{même chance} d'être choisi. & On tire 30 noms d'un chapeau.\\
+Aléatoire systématique & On choisit un point de départ au hasard, puis un membre à intervalles \blanc{2cm}{réguliers} (le \emph{pas}). & Un élève sur 10 dans la liste alphabétique.\\
+\end{tabular}
+\end{diapo}
+
+\begin{diapo}{Les méthodes d'échantillonnage (2)}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}>{\bfseries}L{0.2\linewidth}L{0.42\linewidth}L{0.32\linewidth}@{}}
+Méthode & Comment on choisit & Exemple\\\hline
+Aléatoire stratifié & On divise la population en groupes (\blanc{1.8cm}{strates}), puis on choisit au hasard dans \blanc{1.8cm}{chaque} strate, en nombre \blanc{2.8cm}{proportionnel} à sa taille. & Quelques élèves au hasard dans chaque niveau scolaire.\\
+Aléatoire en grappes & On divise la population en groupes, on choisit au hasard \blanc{2.9cm}{quelques groupes} et on interroge \blanc{2cm}{tous} leurs membres. & On tire 3 classes au hasard et on sonde tous leurs élèves.\\
+\end{tabular}\par\medskip
+\textbf{Stratifié ou en grappes ?} En stratifié, on interroge \emph{une partie de chaque} groupe ; en grappes, \emph{tous les membres de quelques} groupes.
+\end{diapo}
+
+\begin{diapo}{Reconnaître la méthode}
+\begin{exemple}[]
+Une équipe de 20 joueurs est répartie en 4 groupes d'entraînement :\par\smallskip
+{\small\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{|l|l|l|l|}\hline
+\textbf{Rouge} & \textbf{Bleu} & \textbf{Vert} & \textbf{Jaune}\\\hline
+1. Amir & 6. Chloé & 11. Ethan & 16. Inès\\
+2. Béa & 7. Dario & 12. Fatou & 17. Jules\\
+3. Camille & 8. Élodie & 13. Gabriel & 18. Kim\\
+4. Diego & 9. Félix & 14. Hana & 19. Léo\\
+5. Émile & 10. Gia & 15. Ian & 20. Maya\\\hline
+\end{tabular}}\par\smallskip
+Quelle méthode a-t-on utilisée pour chaque échantillon ?\par
+a) Béa, Émile, Dario, Gia, Fatou, Hana, Jules, Léo \hfill \blanc{5.8cm}{stratifiée (2 par groupe)}\par
+b) Chloé, Dario, Élodie, Félix, Gia \hfill \blanc{5.8cm}{en grappes (tout le groupe Bleu)}\par
+c) Béa, Émile, Élodie, Ethan, Hana, Jules, Maya \hfill \blanc{5.8cm}{systématique (pas de 3)}\par
+d) Camille, Hana, Maya, Dario \hfill \blanc{5.8cm}{aléatoire simple}
+\end{exemple}
+\end{diapo}
+
+\begin{diapo}{Calculer un échantillon}
+\begin{exemple}[]
+Une école compte 600 élèves : 168 en 9\textsuperscript{e}, 156 en 10\textsuperscript{e}, 144 en 11\textsuperscript{e} et 132 en 12\textsuperscript{e}. On veut un échantillon de 50 élèves.\par\smallskip
+a) Échantillon systématique : quel est le pas ?
+\rep{16pt}{$600 \div 50 = 12$ : on choisit un départ au hasard entre 1 et 12, puis un élève sur 12.}
+b) Échantillon stratifié : combien d'élèves par niveau ?
+\rep{30pt}{$\frac{50}{600}=\frac1{12}$ de chaque niveau : $168\div12=14$ ; $156\div12=13$ ; $144\div12=12$ ; $132\div12=11$. \ Total : $14+13+12+11=50$.}
+\end{exemple}
+\end{diapo}

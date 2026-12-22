@@ -1,0 +1,92 @@
+% mmeb-diapos.tex — thème Beamer « Mme Bernatchez » pour les diapositives des leçons.
+% Les fichiers N.N_lecon.tex servent à la fois aux diapositives (ce thème) et aux notes de cours
+% (classe mmebernatchez + mmeb-notes.tex) : les deux restent donc toujours identiques.
+\usepackage{tikz}
+\usepackage{pgfplots}\pgfplotsset{compat=1.18}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb}
+\usepackage[math-style=ISO,bold-style=ISO]{unicode-math}
+\usepackage{polyglossia}\setdefaultlanguage{french}
+\usetikzlibrary{calc,arrows.meta}
+\usepackage[most]{tcolorbox}
+\usepackage{array,multicol,etoolbox}
+\setmainfont{AtkinsonHyperlegible}[Path=./fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setsansfont{AtkinsonHyperlegible}[Path=./fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setmathfont{FiraMath-Regular.otf}[Path=./fonts/]
+\newfontfamily\titrefont{SpaceGrotesk}[Path=./fonts/,Extension=.ttf,UprightFont=*-Bold]
+\definecolor{sarcelle}{HTML}{0D7377}
+\definecolor{encre}{HTML}{111416}
+\definecolor{bleu}{HTML}{1F5FA8}
+\definecolor{soleil}{HTML}{F2B233}
+\definecolor{papier}{HTML}{E8F4F3}
+\definecolor{reponse}{HTML}{C62828}
+\definecolor{indigo}{HTML}{3B3F8F}
+\definecolor{grille}{HTML}{D5DEDD}
+
+\newcommand{\cours}[1]{\def\lecours{#1}}\cours{MDM4U}
+\newcommand{\lecon}[1]{\def\lalecon{#1}}
+\newcommand{\titrelecon}[1]{\def\letitre{#1}}
+\newcommand{\typedoc}[1]{}
+\newcommand{\credit}[1]{}
+\newif\ifenseignant\enseignanttrue
+\newif\ifdiapos\diapostrue
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=encre,bg=white}
+\setbeamercolor{structure}{fg=sarcelle}
+\setbeamerfont{normal text}{size=\normalsize}
+\setbeamertemplate{itemize item}{\raisebox{0.15ex}{\color{sarcelle}\rule{0.5em}{0.5em}}}
+\setbeamertemplate{itemize subitem}{\color{sarcelle}–}
+\setbeamertemplate{enumerate item}{\titrefont\color{sarcelle}\insertenumlabel.}
+\setbeamertemplate{enumerate subitem}{\color{sarcelle}\insertsubenumlabel)}
+\setlength{\leftmargini}{1.3em}
+\setbeamertemplate{frametitle}{%
+  \vspace*{0.25cm}{\titrefont\fontsize{20}{24}\selectfont\color{sarcelle}\insertframetitle}\par
+  \vspace{1pt}{\color{sarcelle}\rule{\linewidth}{0.8pt}}\par}
+\setbeamertemplate{footline}{%
+  \hspace{0.8cm}{\scriptsize\color{encre!55}mmebernatchez.ca\enspace·\enspace\lecours\enspace·\enspace\lalecon\ \letitre\hfill\insertframenumber\hspace{0.8cm}}\vspace{0.3cm}}
+\setbeamersize{text margin left=0.8cm,text margin right=0.8cm}
+
+% Diapositive titre (ajoutée automatiquement)
+\newcommand{\diapotitre}{%
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sarcelle] (current page.south west) rectangle ([yshift=0.3cm]current page.south east);
+  \node[anchor=north west] at ([xshift=0.8cm,yshift=-0.6cm]current page.north west) {\includegraphics[height=0.9cm]{logo-trait.png}};
+  \node[anchor=west,text=sarcelle,font=\titrefont\large] at ([xshift=2.1cm,yshift=-1.05cm]current page.north west) {Mme Bernatchez};
+\end{tikzpicture}
+\vfill
+{\titrefont\fontsize{40}{46}\selectfont\color{sarcelle}\lalecon}\par\vspace{0.2cm}
+{\titrefont\fontsize{26}{32}\selectfont\letitre}\par\vspace{0.3cm}
+{\large\color{encre!65}\lecours\enspace·\enspace Gestion des données, 12\textsuperscript{e} année}
+\vfill
+\end{frame}}
+
+% ---------- Une diapositive = un bloc des notes ----------
+\newenvironment{diapo}[1]{\begin{frame}[t,environment=diapo]{#1}{}}{\end{frame}}
+\newcommand{\partie}[2]{}     % les parties n'apparaissent que dans les notes
+\newcommand{\notesseulement}[1]{}
+\newcommand{\diaposeulement}[1]{#1}
+
+% ---------- Réponses : en rouge, une à la fois (clic) ----------
+\newcommand{\rep}[2]{\par\uncover<+(1)->{\color{reponse}#2}\par}
+\newcommand{\blanc}[2]{\alt<+(1)->{\textcolor{reponse}{#2}}{\underline{\makebox[#1]{}}}}
+\newcommand{\rouge}[1]{\uncover<+(1)->{\textcolor{reponse}{#1}}}
+\newcommand{\montre}[1]{\uncover<+(1)->{#1}}   % élément (graphique, tableau) révélé au clic
+
+% ---------- Boîtes ----------
+\newtcolorbox{aretenir}[1][À retenir]{enhanced,colback=papier,colframe=sarcelle,boxrule=0.8pt,arc=2pt,
+  left=6pt,right=6pt,top=10pt,bottom=4pt,
+  overlay={\node[anchor=west,fill=soleil,text=encre,font=\bfseries\scriptsize,inner sep=2pt,rounded corners=1pt] at ([xshift=8pt]frame.north west) {#1};}}
+\newcounter{exemple}\resetcounteronoverlays{exemple}
+\newtcolorbox{exemple}[1][]{enhanced,colback=white,colframe=encre!45,boxrule=0.6pt,arc=2pt,
+  left=6pt,right=6pt,top=10pt,bottom=4pt,code={\stepcounter{exemple}},
+  overlay={\node[anchor=west,fill=white,text=bleu,font=\bfseries\scriptsize,inner sep=2pt] at ([xshift=8pt]frame.north west) {Exemple \theexemple\ifstrempty{#1}{}{ — #1}};}}
+
+
+% ---------- Deux colonnes (notes et diapos) ----------
+\newenvironment{deuxcol}[1][0.48]{\par\noindent\begin{minipage}[t]{#1\linewidth}\raggedright}{\end{minipage}\par}
+\newcommand{\autrecol}[1][0.48]{\end{minipage}\hfill\begin{minipage}[t]{#1\linewidth}\raggedright}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\AtBeginDocument{\diapotitre}

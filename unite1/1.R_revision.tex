@@ -1,0 +1,162 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 1}\titrelecon{Révision — Les données}\typedoc{Révision}
+\pgfplotsset{barres/.style={ybar,ymin=0,axis x line*=bottom,axis y line*=left,ticklabel style={font=\scriptsize},ylabel style={font=\scriptsize},xlabel style={font=\scriptsize},title style={font=\small}}}
+\begin{document}
+
+\begin{question}Identifie la population cible de chaque question de recherche.\par
+a) Est-ce que les élèves de 9\textsuperscript{e} année qui déjeunent régulièrement obtiennent de meilleurs résultats à l'école ? \rep{14pt}{Les élèves de 9\textsuperscript{e} année.}
+b) Existe-t-il un lien entre le temps passé devant la télévision et la forme physique chez les femmes adultes ? \rep{14pt}{Les femmes adultes.}
+c) Est-il plus probable que les conducteurs adolescents ayant reçu une contravention soient des filles ? \rep{14pt}{Les conducteurs adolescents ayant reçu une contravention.}
+d) Quelles conditions familiales influent sur le choix de carrière des enfants d'âge scolaire ? \rep{14pt}{Les enfants d'âge scolaire.}
+\end{question}
+
+\begin{question}Pour chaque méthode de collecte de données, indique le type de biais possible et propose une modification pour l'éviter.\par
+a) Tu remets un questionnaire aux élèves de ta classe ; ils doivent le retourner la semaine prochaine.
+\rep{30pt}{Biais de non-réponse. Demander aux élèves de remplir le sondage sur place.}
+b) Pour connaître les habitudes des élèves de 12\textsuperscript{e} année, tu interroges les élèves de ta classe.
+\rep{30pt}{Biais d'échantillonnage (et de surreprésentation). Sonder un échantillon de chaque classe de 12\textsuperscript{e} (stratifié) ou quelques classes au complet (en grappes) ; dans une petite école, un recensement.}
+c) À cause d'une hausse de la criminalité chez les jeunes en ville, la police questionne seulement les élèves d'une école lors d'une réunion mensuelle.
+\rep{30pt}{Biais d'échantillonnage. Utiliser un échantillon en grappes : plusieurs écoles qui représentent toute la ville.}
+d) Un restaurant te demande de décrire son nouveau hamburger à l'aide des choix « succulent », « correct », « vraiment bon » ou « bien ».
+\rep{30pt}{Biais de réponse : aucune option négative. Ajouter des choix pour quelqu'un qui n'a pas aimé le hamburger.}
+\end{question}
+
+\begin{question}Lesquelles de ces situations illustrent un biais d'échantillonnage ? Justifie.\par
+a) Une chercheuse choisit des personnes dans la rue pour leur poser des questions.\par
+b) Un chercheur choisit au hasard des produits à la sortie d'une chaîne de montage pour un contrôle de la qualité.\par
+c) Une équipe évalue le volume de la circulation en comptant les voitures à une intersection pendant son heure de dîner.\par
+d) Pour vérifier si les livres d'une bibliothèque ont de la moisissure, on choisit une étagère au hasard et on examine tous ses livres.
+\rep{40pt}{a) et c) : l'échantillon ne représente pas correctement la population (les personnes qui passent à cet endroit ; une seule heure de la journée).}
+\end{question}
+
+\begin{question}Lors d'un sondage téléphonique, beaucoup de personnes qui ont l'afficheur ne répondent pas. Quel biais est-ce ? Comment le réduire ?
+\rep{30pt}{Biais de non-réponse. Faire en sorte que le numéro de l'entreprise ne s'affiche pas (ou rappeler plus tard).}
+\end{question}
+
+\begin{question}Repère les biais et les erreurs dans le questionnaire suivant, puis modifie-le pour les supprimer.\par\smallskip
+\begin{tcolorbox}[colback=white,colframe=encre!45,boxrule=0.6pt,arc=2pt]
+\small\centerline{\textbf{Sondage sur le centre commercial}}
+Sexe : \rule{2cm}{0.4pt} \quad Âge : \rule{2cm}{0.4pt} \quad Date : \rule{3cm}{0.4pt}\par\smallskip
+1. Dans quel magasin êtes-vous allé aujourd'hui ? \quad Sears \quad Boathouse \quad Bootlegger \quad Mappins\par
+2. Quel montant avez-vous dépensé ? \quad 10 \$ \quad 20 \$ \quad 30 \$ \quad 60 \$\par
+3. Encerclez les autres catégories de magasins que vous aimeriez trouver dans ce centre commercial :\par
+\quad Magasin d'équipement de pêche \quad ou \quad Magasin d'articles de sport
+\end{tcolorbox}
+\rep{80pt}{Biais de réponse : les questions 1, 2 et 3 sont fermées et n'offrent pas l'option « Autre : \_\_\_\_ ». À la question 2, les montants ne couvrent pas toutes les possibilités : utiliser des intervalles (0 à 9 \$, 10 à 19 \$, …, 60 \$ ou plus). Il manque une introduction (objectif, confidentialité) et une conclusion. Modification : ajouter « Autre » à chaque question et laisser un espace pour une réponse ouverte.}
+\end{question}
+
+\begin{question}Énumère cinq considérations qui entrent en jeu lors de l'élaboration d'un questionnaire.
+\rep{50pt}{Ex. : une introduction (sujet, objectif, confidentialité) ; des questions pertinentes et intéressantes ; pas d'abréviations ni d'acronymes ; pas de terminologie trop complexe ; un cadre de référence ; pas de questions doubles ou tendancieuses ; une conclusion qui remercie.}
+\end{question}
+
+\begin{question}Indique la méthode d'échantillonnage utilisée dans chaque situation.\par
+a) Une école choisit au hasard quatre classes et pose des questions à chaque élève de ces classes. \hfill\blanc{3.4cm}{en grappes}\par
+b) Une personne tire des noms d'un chapeau. \hfill\blanc{3.4cm}{aléatoire simple}\par
+c) Un collectionneur ouvre un tiroir de cartes de hockey classées, choisit un point de départ au hasard et retire une carte sur cinq. \hfill\blanc{3.4cm}{systématique}\par
+d) On répartit les travaux de la classe en quatre piles selon le niveau de rendement (1, 2, 3 et 4), puis on tire au hasard trois travaux dans chaque pile. \hfill\blanc{3.4cm}{stratifié}
+\end{question}
+
+\begin{question}Selon les groupes de noms suivants, trouve une méthode d'échantillonnage qui aurait pu être utilisée pour choisir chaque échantillon.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.05}\begin{tabular}{|l|l|l|l|}\hline
+1. Sammy & 2. Paul & 3. Caroline & 4. Rod\\ 5. Fred & 6. John & 7. Reynald & 8. Agathe\\ 9. Scooby & 10. George & 11. Réjean & 12. Arthur\\
+13. Thelma & 14. Ringo & 15. Lison & 16. Délima\\ 17. Daphnée & 18. Jim & 19. Thérèse & \\ 20. Martin & 21. Maria & & \\\hline\end{tabular}}\end{center}
+a) Caroline, Reynald, Fred, Paul, Daphnée \hfill\blanc{3.8cm}{aléatoire simple}\par
+b) Rod, Agathe, Arthur, Délima \hfill\blanc{3.8cm}{en grappes}\par
+c) Paul, Scooby, Délima \hfill\blanc{3.8cm}{systématique (pas de 7)}\par
+d) John, George, Maria \hfill\blanc{3.8cm}{aléatoire simple}\par
+e) Sammy, Fred, George, John, Caroline, Lison, Rod, Arthur \hfill\blanc{3.8cm}{stratifié (2 par colonne)}
+\end{question}
+
+\begin{question}Voici les numéros de série de quatre modèles de téléphone cellulaire.\par\smallskip
+\begin{center}{\small\renewcommand{\arraystretch}{1.05}\begin{tabular}{|c|c|c|c|}\hline
+\textbf{Modèle BL} & \textbf{Modèle BX} & \textbf{Modèle GS} & \textbf{Modèle GF}\\\hline
+L501 & X315 & B771 & P032\\ L502 & X316 & B772 & P033\\ L503 & X317 & B773 & P034\\ L504 & X318 & B774 & P035\\
+L505 & X319 & B775 & P036\\ L506 & X320 & B776 & P037\\ L507 & X321 & B777 & P038\\ L508 & X322 & B778 & P039\\\hline\end{tabular}}\end{center}
+a) Sélectionne 12 téléphones par échantillonnage aléatoire simple.\rep{24pt}{Ex. : B774, X315, X322, P035, L506, L501, P032, X320, B777, P039, B771, L507 (12 au hasard parmi les 32).}
+b) Sélectionne 8 téléphones par échantillonnage aléatoire systématique.\rep{24pt}{Pas : $32\div8=4$. Ex. : départ au 3\textsuperscript{e} : L503, L507, X317, X321, B773, B777, P034, P038.}
+c) Sélectionne 12 téléphones par échantillonnage aléatoire stratifié.\rep{24pt}{Trois au hasard dans chaque modèle. Ex. : L504, L503, L501, X316, X318, X315, B771, B774, B773, P032, P033, P034.}
+\end{question}
+
+\begin{question}Donne deux exemples de chaque type de variable.\par
+a) qualitative nominale \quad b) qualitative ordinale \quad c) quantitative discrète \quad d) quantitative continue
+\rep{40pt}{Les réponses vont varier. Ex. : a) couleur préférée, langue parlée ; b) niveau scolaire, degré de satisfaction ; c) nombre de frères et sœurs, nombre de buts ; d) taille, temps de trajet.}
+\end{question}
+
+\begin{question}Voici le sujet préféré de 27 élèves de 12\textsuperscript{e} année.\par\smallskip
+{\small Math, Français, Éducation physique, English, English, English, Éducation physique, Éducation physique, Math, Éducation physique, Math, Français, Éducation physique, Math, Éducation physique, Éducation physique, Français, Éducation physique, Math, Math, Français, Math, Math, English, Éducation physique, Éducation physique, Français}\par\smallskip
+a) Quel type de diagramme serait utile pour représenter ces données ? \rep{14pt}{Un diagramme circulaire (ou à bandes) : variable qualitative.}
+b) Dresse un tableau d'effectifs. \quad c) Représente les données à l'aide du diagramme choisi en a).
+\rep{150pt}{\begin{tabular}{|l|c|}\hline Sujet & Effectif\\\hline Éducation physique & 10\\ Math & 8\\ Français & 5\\ English & 4\\\hline Total & 27\\\hline\end{tabular}\hfill
+\begin{tikzpicture}[scale=1,baseline=(c.center)]\coordinate (c) at (0,0);
+\fill[reponse!70] (0,0)--(90:1.5) arc(90:-43.3:1.5)--cycle;\fill[reponse!45] (0,0)--(-43.3:1.5) arc(-43.3:-150:1.5)--cycle;
+\fill[reponse!20] (0,0)--(-150:1.5) arc(-150:-216.7:1.5)--cycle;\fill[reponse!8] (0,0)--(-216.7:1.5) arc(-216.7:-270:1.5)--cycle;\draw[reponse] (0,0) circle (1.5);
+\node[font=\scriptsize,text=encre,anchor=west] at (23:1.6) {Éd. physique 37 \%};\node[font=\scriptsize,text=encre,anchor=north] at (-97:1.6) {Math 30 \%};
+\node[font=\scriptsize,text=encre,anchor=east] at (-183:1.6) {Français 19 \%};\node[font=\scriptsize,text=encre,anchor=south east] at (-243:1.55) {English 15 \%};
+\end{tikzpicture}\hspace*{1.5cm}}
+\end{question}
+
+\begin{question}Voici les magnitudes de 40 tremblements de terre survenus au Canada entre 1960 et 1965.\par\smallskip
+{\footnotesize\centering\renewcommand{\arraystretch}{1.05}\begin{tabular}{|*{10}{c|}}\hline
+5{,}0 & 5{,}0 & 6{,}4 & 5{,}0 & 6{,}0 & 5{,}6 & 6{,}5 & 6{,}5 & 5{,}0 & 5{,}5\\
+6{,}4 & 7{,}2 & 5{,}0 & 5{,}7 & 5{,}6 & 5{,}0 & 5{,}0 & 5{,}0 & 5{,}0 & 5{,}7\\
+5{,}0 & 7{,}0 & 5{,}5 & 5{,}2 & 4{,}6 & 6{,}3 & 7{,}2 & 6{,}0 & 5{,}4 & 5{,}8\\
+6{,}0 & 5{,}7 & 6{,}5 & 5{,}0 & 5{,}7 & 5{,}0 & 5{,}6 & 6{,}0 & 5{,}6 & 6{,}2\\\hline\end{tabular}\par}
+a) Quel type de diagramme serait utile ? \rep{14pt}{Un histogramme : variable quantitative continue.}
+b) Représente ces données à l'aide du diagramme choisi en a), avec des intervalles de 0,5.
+\rep{150pt}{\begin{center}\begin{tikzpicture}\begin{axis}[barres,ybar interval,width=9cm,height=4.8cm,ymax=16,xtick={4.5,5,...,7.5},xticklabel style={/pgf/number format/use comma,/pgf/number format/fixed,/pgf/number format/precision=1},xlabel={Magnitude},ylabel={Effectif},title={Magnitudes des tremblements de terre au Canada, 1960–1965},nodes near coords,nodes near coords style={font=\scriptsize,color=reponse}]
+\addplot[fill=reponse!25,draw=reponse] coordinates {(4.5,1)(5,14)(5.5,11)(6,8)(6.5,3)(7,3)(7.5,0)};\end{axis}\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{question}Voici les moyennes générales de 40 élèves de 12\textsuperscript{e} année qui ont fait une demande d'admission à l'université.\par\smallskip
+{\footnotesize\centering\renewcommand{\arraystretch}{1.05}\begin{tabular}{|*{10}{c|}}\hline
+75 & 72 & 76 & 63 & 64 & 66 & 70 & 82 & 76 & 72\\
+53 & 48 & 81 & 77 & 64 & 79 & 71 & 75 & 78 & 72\\
+78 & 67 & 63 & 90 & 87 & 77 & 75 & 70 & 59 & 75\\
+76 & 78 & 55 & 74 & 71 & 73 & 69 & 85 & 63 & 54\\\hline\end{tabular}\par}
+a) Quel type de diagramme serait utile ? \rep{14pt}{Un histogramme.}
+b) Représente ces données avec des intervalles de 5 unités sur l'axe horizontal.
+\rep{150pt}{\begin{center}\begin{tikzpicture}\begin{axis}[barres,ybar interval,width=10cm,height=4.8cm,ymax=15,xtick={45,50,...,95},xlabel={Moyenne (\%)},ylabel={Effectif},title={Moyennes des élèves de 12\textsuperscript{e} année (demandes à l'université)},nodes near coords,nodes near coords style={font=\scriptsize,color=reponse}]
+\addplot[fill=reponse!25,draw=reponse] coordinates {(45,1)(50,2)(55,2)(60,5)(65,3)(70,9)(75,13)(80,2)(85,2)(90,1)(95,0)};\end{axis}\end{tikzpicture}\end{center}}
+\end{question}
+
+\begin{reponses}
+\item a) élèves de 9\textsuperscript{e} b) femmes adultes c) conducteurs ados avec contravention d) enfants d'âge scolaire
+\item a) non-réponse b) échantillonnage c) échantillonnage d) réponse
+\item a) et c)
+\item non-réponse
+\item questions fermées sans « Autre », montants incomplets
+\item voir la leçon 1.4
+\item a) grappes b) simple c) systématique d) stratifié
+\item a) simple b) grappes c) systématique d) simple e) stratifié
+\item Les réponses vont varier.
+\item Les réponses vont varier.
+\item a) circulaire b) 10, 8, 5, 4
+\item a) histogramme ; effectifs 1, 14, 11, 8, 3, 3
+\item a) histogramme ; effectifs 1, 2, 2, 5, 3, 9, 13, 2, 2, 1
+\end{reponses}
+
+\newpage
+{\fontsize{15}{18}\selectfont\titrefont\color{sarcelle}Lexique de l'unité 1}\par\vspace{6pt}
+{\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\bfseries\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.69\linewidth}@{}}
+Statistique & Branche des mathématiques qui s'intéresse à la collecte, à la représentation et à l'étude des données recueillies au cours d'enquêtes.\\
+Gestion des données & Ensemble des disciplines qui gèrent et traitent les données ; la statistique en fait partie.\\
+Statistique Canada & Organisme central qui recueille des données au Canada pour permettre aux Canadiens de mieux connaître leur pays.\\
+Population & Ensemble du groupe que l'on étudie.\\
+Échantillon & Sous-groupe de la population à l'étude.\\
+Recensement & Enquête qui porte sur tous les éléments de la population.\\
+Méthode d'échantillonnage & Façon de sélectionner l'échantillon dans la population.\\
+Hypothèse & Réponse que l'on pense obtenir à la question de recherche après l'analyse statistique.\\
+Biais & Fait susceptible de rendre une statistique non représentative de la population.\\
+Diagramme à bandes & Compare des résultats qualitatifs ou quantitatifs discrets ; les bandes ont la même largeur et leur longueur est proportionnelle à l'effectif.\\
+Histogramme & Montre la distribution de résultats quantitatifs continus groupés en intervalles égaux ; les rectangles se touchent.\\
+Diagramme circulaire & Cercle divisé en secteurs qui montre la répartition d'un tout ; l'angle de chaque secteur est proportionnel à l'effectif.\\
+Diagramme à ligne brisée & Montre l'évolution de résultats quantitatifs dans le temps ; les points sont reliés par des segments.\\
+Sources primaires & Données obtenues directement des sujets par ceux qui les traiteront.\\
+Sources secondaires & Données déjà recueillies auprès des sujets, auxquelles on peut se reporter.\\
+Données brutes (microdonnées) & Réponses individuelles à chaque question d'une enquête, pas encore traitées.\\
+Question ouverte & Question à laquelle on répond dans ses propres mots.\\
+Question fermée & Question qui offre un choix de réponses.\\
+Sondage & Démarche qui consiste à interroger des sujets d'une population ou d'un échantillon pour recueillir des données.\\
+\end{tabular}}
+\end{document}

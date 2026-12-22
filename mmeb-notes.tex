@@ -1,0 +1,15 @@
+% mmeb-notes.tex — à charger après la classe mmebernatchez pour les notes de cours tirées d'un fichier N.N_lecon.tex.
+% Chaque diapositive devient un bloc des notes, dans le même ordre, avec les mêmes espaces à compléter.
+\newif\ifdiapos\diaposfalse
+\renewcommand{\partie}[2]{\par\Needspace{14\baselineskip}\vspace{8pt}{\fontsize{15}{18}\selectfont\titrefont\color{sarcelle}Partie #1 — #2}\par\nobreak\vspace{2pt}\nobreak\global\apresPartietrue}
+\newenvironment{diapo}[1]{\par\Needspace{8\baselineskip}\vspace{10pt}{\titrefont\large\color{sarcelle}#1}\par\nobreak\vspace{3pt}\nobreak}{\par}
+\newcommand{\notesseulement}[1]{#1}
+\newcommand{\diaposeulement}[1]{}
+\newcommand{\montre}[1]{#1}
+\let\pause\relax
+\newcommand{\onslide}{}\renewcommand{\onslide}[1]{}
+
+% ---------- Deux colonnes (notes et diapos) ----------
+\newenvironment{deuxcol}[1][0.48]{\par\noindent\begin{minipage}[t]{#1\linewidth}\raggedright}{\end{minipage}\par}
+\newcommand{\autrecol}[1][0.48]{\end{minipage}\hfill\begin{minipage}[t]{#1\linewidth}\raggedright}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
