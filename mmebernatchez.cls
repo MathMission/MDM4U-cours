@@ -62,16 +62,31 @@
 \newcommand{\typedoc}[1]{\def\@typedoc{#1}}
 \cours{MDM4U}\lecon{X.X}\titrelecon{Titre}\typedoc{Notes de cours}
 
+% ---------- Nom du cours et titres des unités (en-tête) ----------
+\newcommand{\nomcours}[1]{\def\@nomcours{#1}}
+\newcommand{\nomunite}[2]{\@namedef{unite@#1}{Unité #1 : #2}\@namedef{unite@Unité #1}{Unité #1 : #2}}
+\nomcours{Gestion des données}
+\nomunite{1}{Les données}
+\nomunite{2}{Statistiques à une et à deux variables}
+\nomunite{3}{Probabilités}
+\nomunite{4}{Dénombrement, permutations et combinaisons}
+\nomunite{5}{Distributions de probabilité discrètes}
+\def\@avantpoint#1.#2\@nil{#1}
+\def\@nomunite{}
+\newcommand{\trouveunite}{\edef\@cleunite{\expandafter\@avantpoint\@lecon.\@nil}%
+  \@ifundefined{unite@\@cleunite}{\def\@nomunite{}}{\expandafter\let\expandafter\@nomunite\csname unite@\@cleunite\endcsname}}
+
 % ---------- En-tête : bande sarcelle ----------
-\newcommand{\bande}{%
+\newcommand{\bande}{\trouveunite%
   \begin{tikzpicture}[remember picture,overlay]
     % En-tête économe en encre : pas de bande pleine, seulement une ligne sarcelle
     \node[anchor=west] (logo) at ([xshift=0.75in,yshift=-0.45in]current page.north west)
       {\includegraphics[height=0.42in]{logo-trait.png}};
-    \node[anchor=west,text=sarcelle,font=\titrefont\large] (marque) at ([xshift=4pt]logo.east) {Mme Bernatchez};
+    \node[anchor=base west,text=sarcelle,font=\titrefont\fontsize{13}{15}\selectfont] (marque) at ([xshift=4pt,yshift=3pt]logo.east) {\@nomcours};
+    \node[anchor=base west,text=encre,font=\sffamily\small] at ([xshift=4pt,yshift=-12pt]logo.east) {\ifx\@nomunite\@empty\@typedoc\else\@nomunite\fi};
     \node[anchor=west,draw=indigo,text=indigo,line width=0.8pt,rounded corners=3pt,inner sep=3pt,font=\sffamily\bfseries\footnotesize]
-      (tag) at ([xshift=10pt]marque.east) {\@cours};
-    \node[anchor=west,text=encre,font=\sffamily\normalsize] at ([xshift=8pt]tag.east) {\@typedoc};
+      (tag) at ([xshift=8pt]marque.east) {\@cours};
+    \ifx\@nomunite\@empty\else\node[anchor=west,text=encre,font=\sffamily\small] at ([xshift=6pt]tag.east) {\@typedoc};\fi
     \ifenseignant
     \node[anchor=east,draw=reponse,text=reponse,line width=0.8pt,rounded corners=3pt,inner sep=4pt,font=\sffamily\bfseries\footnotesize]
       at ([xshift=-0.75in,yshift=-0.45in]current page.north east) {Version enseignante};
